@@ -467,6 +467,27 @@ async function submitIndexNow(urls) {
   return allBatchesOk
 }
 
+function orderBaiduUrls(urls) {
+  if (urls.length <= 1) return urls
+  const dayNumber = Math.floor(Date.now() / 86400000)
+  const offset = (dayNumber * 10) % urls.length
+  return [...urls.slice(offset), ...urls.slice(0, offset)]
+}
+
+async function postBaiduBatch(endpoint, batch) {
+  const res = await fetch(endpoint, {
+    method: 'POST',
+    signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
+    headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+    body: batch.join('\n'),
+  })
+  const text = await res.text()
+  let parsed = null
+  try { parsed = JSON.parse(text) } catch {}
+  console.log(`Baidu Push → HTTP ${res.status} (${batch.length} urls): ${text.slice(0, 180)}`)
+  return { res, parsed, text }
+}
+
 async function submitBaidu(urls) {
   const token = (process.env.BAIDU_PUSH_TOKEN || '').trim()
   if (!token) return { skipped: true, ok: true }
@@ -475,35 +496,39 @@ async function submitBaidu(urls) {
     console.error(`Invalid BAIDU_PUSH_SITE: ${baiduSite}`)
     return { skipped: false, ok: false }
   }
+  if (!urls.length) return { skipped: false, ok: false }
   const endpoint = `http://data.zz.baidu.com/urls?site=${baiduSite}&token=${encodeURIComponent(token)}`
-  let allOk = urls.length > 0
-  for (let i = 0; i < urls.length; i += 2000) {
-    const batch = urls.slice(i, i + 2000)
-    try {
-      const res = await fetch(endpoint, {
-        method: 'POST',
-        signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
-        headers: { 'Content-Type': 'text/plain; charset=utf-8' },
-        body: batch.join('\n'),
-      })
-      const text = await res.text()
-      let parsed = null
-      try { parsed = JSON.parse(text) } catch {}
-      const hasRejectedSite = Array.isArray(parsed?.not_same_site) && parsed.not_same_site.length > 0
-      const batchOk =
-        res.ok &&
-        parsed !== null &&
-        !parsed.error &&
-        !hasRejectedSite &&
-        (Number(parsed.success || 0) > 0 || parsed.remain === 0)
-      if (!batchOk) allOk = false
-      console.log(`Baidu Push → HTTP ${res.status} (${batch.length} urls): ${text.slice(0, 180)}`)
-    } catch (err) {
-      allOk = false
-      console.warn(`Baidu Push failed: ${err.message}`)
+  const ordered = orderBaiduUrls(urls)
+
+  try {
+    // 先发 1 条探测当日真实配额 remain，避免新站 10 条/日配额下整批触发 HTTP 400 over quota
+    const probe = await postBaiduBatch(endpoint, [ordered[0]])
+    if (probe.res.status === 400 && probe.parsed?.error === 400 && /over quota/i.test(String(probe.parsed?.message || ''))) {
+      console.log('Baidu Push: 今日配额已用尽（over quota），跳过剩余推送')
+      return { skipped: false, ok: true, quotaExhausted: true }
     }
+    const probeRejected = Array.isArray(probe.parsed?.not_same_site) && probe.parsed.not_same_site.length > 0
+    if (!probe.res.ok || probe.parsed === null || probe.parsed.error || probeRejected || Number(probe.parsed.success || 0) <= 0) {
+      return { skipped: false, ok: false }
+    }
+    const remain = Number.isFinite(Number(probe.parsed.remain)) ? Math.max(0, Number(probe.parsed.remain)) : 0
+    if (remain === 0 || ordered.length <= 1) return { skipped: false, ok: true }
+
+    const toPush = ordered.slice(1, 1 + remain)
+    let allOk = true
+    for (let i = 0; i < toPush.length; i += 1000) {
+      const batch = toPush.slice(i, i + 1000)
+      const { res, parsed } = await postBaiduBatch(endpoint, batch)
+      const hasRejectedSite = Array.isArray(parsed?.not_same_site) && parsed.not_same_site.length > 0
+      const batchOk = res.ok && parsed !== null && !parsed.error && !hasRejectedSite && (Number(parsed.success || 0) > 0 || parsed.remain === 0)
+      if (!batchOk) allOk = false
+      if (parsed?.remain === 0) break
+    }
+    return { skipped: false, ok: allOk }
+  } catch (err) {
+    console.warn(`Baidu Push failed: ${err.message}`)
+    return { skipped: false, ok: false }
   }
-  return { skipped: false, ok: allOk }
 }
 
 async function submitBingWebmaster(urls) {
