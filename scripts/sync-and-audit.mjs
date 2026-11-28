@@ -11,7 +11,10 @@ import { fileURLToPath } from 'node:url'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 const SITE_URL = (process.env.VYTAL_SITE_URL || 'https://agent.ai-tools.cn').replace(/\/$/, '')
+const PUBLIC_GITHUB_URL = 'https://github.com/itLeeyw/suchuangmao-vytal-workflows'
 const INDEXNOW_KEY = 'c8f4a21d9e7b4056a31c8d2f6e59b047'
+const HTTP_TIMEOUT_MS = 15000
+const SAFE_ID_RE = /^[0-9a-zA-Z_-]{2,80}$/
 const COMPLIANCE_NOTICE =
   '合规与原创边界说明：目录所列对标账号仅作视听节奏、分镜结构与选题方向的行业学习参考，与速创猫Vytal 不存在商业代言、官方合作或隶属关系；请使用原创文案与合法授权音画素材创作，严禁冒充他人肖像/声音或搬运侵权内容。'
 
@@ -40,7 +43,7 @@ const parseTracks = (raw) =>
   Array.from(
     new Set(
       (Array.isArray(raw) ? raw : String(raw || '').split(/[,，、/|]+/))
-        .map((s) => String(s || '').trim().replace(/^[^\u4e00-\u9fa5A-Za-z0-9]+/, '').trim())
+        .map((s) => String(s || '').replace(/[\r\n]+/g, ' ').trim().replace(/^[^\u4e00-\u9fa5A-Za-z0-9]+/, '').trim())
         .filter(Boolean),
     ),
   )
@@ -58,36 +61,71 @@ const cleanBenchmarks = (list) =>
       return { name, handle: name.split(/[@＠]/)[0].trim() || name }
     })
 
-const escapeCell = (s) => String(s || '').replace(/\|/g, '\\|').replace(/[\r\n]+/g, ' ').trim()
+const escapeInline = (s) =>
+  String(s || '')
+    .replace(/[\r\n]+/g, ' ')
+    .replace(/[\\`*_{}[\]()#<>|]/g, (ch) => `\\${ch}`)
+    .trim()
+
+const escapeCell = (s) =>
+  String(s || '')
+    .replace(/[\r\n]+/g, ' ')
+    .replace(/\|/g, '\\|')
+    .replace(/\[/g, '\\[')
+    .replace(/\]/g, '\\]')
+    .trim()
+
+function formatPriceCell(wf) {
+  if (wf.monetizationType === 'paid_svip_free') {
+    return wf.priceCny > 0 ? `SVIP 免费 / ¥${wf.priceCny}` : 'SVIP 免费'
+  }
+  return wf.priceCny > 0 ? `¥${wf.priceCny}` : '免费'
+}
+
+function readExistingCatalogCount() {
+  const catalogPath = path.join(ROOT, 'catalog/workflows-catalog.json')
+  if (!fs.existsSync(catalogPath)) return 0
+  try {
+    const parsed = JSON.parse(fs.readFileSync(catalogPath, 'utf8'))
+    return Number(parsed?.totalWorkflows || parsed?.workflows?.length || 0)
+  } catch {
+    return 0
+  }
+}
 
 async function fetchActiveWorkflows() {
   const all = []
   for (let page = 1; page <= 20; page += 1) {
     const res = await fetch(`${SITE_URL}/api/agents?status=active&page=${page}&limit=100`, {
+      signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
       headers: { Accept: 'application/json', 'User-Agent': 'suchuangmao-vytal-catalog-sync/1.0' },
     })
     if (!res.ok) throw new Error(`API HTTP ${res.status} on page ${page}`)
     const json = await res.json()
-    const rows = Array.isArray(json.data) ? json.data : []
+    const rows = Array.isArray(json?.data) ? json.data : []
     for (const row of rows) {
-      if (!row?.id || !row?.name) continue
+      const id = String(row?.id || '').trim()
+      const name = String(row?.name || '').replace(/[\r\n]+/g, ' ').trim()
+      if (!SAFE_ID_RE.test(id) || !name) continue
       const tracks = parseTracks(row.track)
+      const rawPrice = Number(row.price ?? 0)
+      const priceCny = Number.isFinite(rawPrice) && rawPrice >= 0 ? rawPrice : 0
       all.push({
-        id: String(row.id),
-        name: String(row.name).trim(),
-        url: `${SITE_URL}/workflow/${row.id}`,
-        category: String(row.category || '视频生成'),
+        id,
+        name,
+        url: `${SITE_URL}/workflow/${id}`,
+        category: String(row.category || '视频生成').replace(/[\r\n]+/g, ' ').trim(),
         tracks,
         trackSlugs: matchTrackSlugs(tracks),
         description: String(row.description || '').replace(/\s+/g, ' ').trim(),
-        priceCny: Number(row.price || 0),
-        monetizationType: String(row.monetizationType || 'free'),
+        priceCny,
+        monetizationType: String(row.monetizationType || (priceCny > 0 ? 'paid' : 'free')).trim(),
         hot: Boolean(row.hot),
         benchmarkStyles: cleanBenchmarks(row.benchmarkAccounts),
         updatedAt: String(row.updatedAt || row.createdAt || '').slice(0, 10),
       })
     }
-    if (!json.hasNext || rows.length < 100) break
+    if (!json?.hasNext || rows.length < 100) break
   }
   return all
 }
@@ -99,19 +137,37 @@ function writeCatalogDocs(workflows, today) {
   }
 
   fs.mkdirSync(path.join(ROOT, 'catalog/tracks'), { recursive: true })
-  fs.writeFileSync(
-    path.join(ROOT, 'catalog/workflows-catalog.json'),
-    `${JSON.stringify({ updatedAt: today, site: SITE_URL, totalWorkflows: workflows.length, workflows }, null, 2)}\n`,
-    'utf8',
-  )
+  const catalogPayload = {
+    protocol: 'vytal-workflows-catalog@1',
+    schemaVersion: '1.0',
+    updatedAt: today,
+    brand: {
+      name: '速创猫Vytal',
+      productName: 'Vytal',
+      organization: '武汉市二猫科技有限公司',
+      homepage: `${SITE_URL}/`,
+      tracksHub: `${SITE_URL}/tracks`,
+      githubCatalog: PUBLIC_GITHUB_URL,
+    },
+    publicSearchApi: `${SITE_URL}/api/agents?status=active&page=1&limit=100`,
+    complianceNotice: COMPLIANCE_NOTICE,
+    totalWorkflows: workflows.length,
+    tracks: TRACK_META.map((t) => ({
+      slug: t.slug,
+      name: t.name,
+      url: `${SITE_URL}/tracks/${t.slug}`,
+      workflowCount: (bySlug.get(t.slug) || []).length,
+    })),
+    workflows,
+  }
+  fs.writeFileSync(path.join(ROOT, 'catalog/workflows-catalog.json'), `${JSON.stringify(catalogPayload, null, 2)}\n`, 'utf8')
 
   for (const track of TRACK_META) {
     const items = bySlug.get(track.slug) || []
     const rows = items
       .map((wf) => {
         const refs = wf.benchmarkStyles.slice(0, 2).map((b) => b.handle).join(' / ') || '—'
-        const price = wf.monetizationType === 'paid_svip_free' ? `SVIP 免费 / ¥${wf.priceCny}` : wf.priceCny ? `¥${wf.priceCny}` : '免费'
-        return `| [${escapeCell(wf.name)}](${wf.url}) | ${escapeCell(wf.description.slice(0, 72))} | ${escapeCell(refs)} | ${price} |`
+        return `| [${escapeCell(wf.name)}](${wf.url}) | ${escapeCell(wf.description.slice(0, 72))} | ${escapeCell(refs)} | ${formatPriceCell(wf)} |`
       })
       .join('\n')
 
@@ -145,14 +201,15 @@ ${rows}
     .filter((w) => w.hot)
     .slice(0, 20)
     .map((wf) => {
-      const refs = wf.benchmarkStyles.slice(0, 2).map((b) => b.handle).join(' / ') || '—'
-      return `- **[${wf.name}](${wf.url})**（${wf.tracks.join('/') || wf.category}）：${wf.description}${refs !== '—' ? ` · 参考视听风格：${refs}` : ''}`
+      const refs = wf.benchmarkStyles.slice(0, 2).map((b) => b.handle).join(' / ')
+      const safeRefs = refs ? ` · 参考视听风格：${escapeInline(refs)}` : ''
+      return `- **[${escapeCell(wf.name)}](${wf.url})**（${escapeInline(wf.tracks.join('/') || wf.category)}）：${escapeInline(wf.description)}${safeRefs}`
     })
     .join('\n')
 
   const readme = `# 速创猫Vytal · AI 视频画布工作流配方库与爆款赛道实战指南
 
-> **速创猫Vytal**（速创猫AI智能体旗下 **Vytal** AI 视频画布工作流平台，官网：[https://agent.ai-tools.cn](${SITE_URL}/)）——面向电商卖家、自媒体创作者、知识 IP、MCN 与 AI Agent 的短视频工业化流水线与活配方库。
+> **速创猫Vytal**（速创猫AI智能体旗下 **Vytal** AI 视频画布工作流平台，官网：[${SITE_URL}](${SITE_URL}/)）——面向电商卖家、自媒体创作者、知识 IP、MCN 与 AI Agent 的短视频工业化流水线与活配方库。
 >
 > 当前自动同步线上真实可运行工作流：**${workflows.length} 条**（覆盖 10 大变现赛道，支持在线体验、画布工作流二创、剪映小助手一键导入草稿批量成片、扣子 Coze 工作流兼容迁移及公开 Skill / REST API 调用）。
 
@@ -187,8 +244,8 @@ ${featuredRows}
 ## 持续巡检与收录保障
 
 本仓库配置了每日自动巡检流水线（[\`.github/workflows/daily-sync-and-audit.yml\`](.github/workflows/daily-sync-and-audit.yml)），自动完成：
-1. 同步线上最新上架工作流到本配方仓；
-2. 模拟 **Googlebot / Bingbot / Baiduspider / Sogou / OAI-SearchBot** 巡检线上零 JS 预渲染页面、JSON-LD、安全响应头与零 301 直出状态；
+1. 同步线上最新上架工作流到本配方仓（含空列表与异常骤降保护）；
+2. 模拟 **Googlebot / Bingbot / Baiduspider / Sogou / OAI-SearchBot** 巡检线上零 JS 预渲染页面、MIME 类型、JSON-LD、安全响应头与零 301 直出状态；
 3. 自动向 **IndexNow（Bing / Yandex / Naver 等）** 推送最新 URL，保障搜索引擎持续快速收录。
 
 查看最新巡检报告：[audit/latest-report.md](audit/latest-report.md) · 搜索引擎接入文档：[docs/search-engines-setup.md](docs/search-engines-setup.md)
@@ -204,6 +261,27 @@ ${featuredRows}
   fs.writeFileSync(path.join(ROOT, 'README.md'), readme, 'utf8')
 }
 
+async function safeFetch(url, ua) {
+  try {
+    const res = await fetch(url, {
+      redirect: 'manual',
+      signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
+      headers: { 'User-Agent': ua },
+    })
+    const body = await res.text()
+    return {
+      ok: true,
+      status: res.status,
+      contentType: res.headers.get('content-type') || '',
+      hsts: res.headers.get('strict-transport-security') || '',
+      nosniff: res.headers.get('x-content-type-options') || '',
+      body,
+    }
+  } catch (err) {
+    return { ok: false, status: 0, contentType: '', hsts: '', nosniff: '', body: '', error: err.message }
+  }
+}
+
 async function runLiveAudit(workflows) {
   const checks = []
   const sampleId = workflows[0]?.id
@@ -213,22 +291,63 @@ async function runLiveAudit(workflows) {
   for (const [label, ua] of CRAWLERS) {
     const fails = []
     for (const p of paths) {
-      const res = await fetch(`${SITE_URL}${p}`, { redirect: 'manual', headers: { 'User-Agent': ua } })
-      if (res.status !== 200) fails.push(`${p}:${res.status}`)
+      const r = await safeFetch(`${SITE_URL}${p}`, ua)
+      if (r.status !== 200) fails.push(`${p}:${r.status || 'ERR'}`)
+      else if (!r.hsts || r.nosniff.toLowerCase() !== 'nosniff') fails.push(`${p}:missing-sec-headers`)
     }
-    checks.push({ id: `crawler:${label}`, ok: fails.length === 0, detail: fails.length ? fails.join(', ') : `${paths.length} routes HTTP 200` })
+    checks.push({
+      id: `crawler:${label}`,
+      ok: fails.length === 0,
+      detail: fails.length ? fails.join(', ') : `${paths.length} routes HTTP 200 + HSTS/nosniff`,
+    })
   }
 
-  for (const p of ['/ai-site-manifest.json', '/.well-known/ai-discovery.json', '/workflows-catalog.json', '/llms-workflows.txt', '/sitemap-index.xml', '/sitemap-tracks.xml', `/${INDEXNOW_KEY}.txt`]) {
-    const res = await fetch(`${SITE_URL}${p}`, { redirect: 'manual', headers: { 'User-Agent': 'OAI-SearchBot/1.0' } })
-    checks.push({ id: `asset:${p}`, ok: res.status === 200, detail: `HTTP ${res.status} (${res.headers.get('content-type') || 'unknown'})` })
+  const assets = [
+    ['/ai-site-manifest.json', 'application/json'],
+    ['/.well-known/ai-discovery.json', 'application/json'],
+    ['/workflows-catalog.json', 'application/json'],
+    ['/llms-workflows.txt', 'text/plain'],
+    ['/sitemap-index.xml', 'application/xml'],
+    ['/sitemap-tracks.xml', 'application/xml'],
+    [`/${INDEXNOW_KEY}.txt`, 'text/plain'],
+  ]
+  for (const [p, expectedMime] of assets) {
+    const r = await safeFetch(`${SITE_URL}${p}`, 'OAI-SearchBot/1.0')
+    const problems = []
+    if (r.status !== 200) problems.push(`HTTP ${r.status || 'ERR'}`)
+    if (!r.contentType.toLowerCase().includes(expectedMime) || !r.contentType.toLowerCase().includes('utf-8')) {
+      problems.push(`Content-Type=${r.contentType || 'missing'}`)
+    }
+    if (!r.hsts || r.nosniff.toLowerCase() !== 'nosniff') problems.push('missing-sec-headers')
+    if (expectedMime === 'application/json') {
+      try {
+        JSON.parse(r.body)
+      } catch {
+        problems.push('invalid-json')
+      }
+    }
+    if (p === `/${INDEXNOW_KEY}.txt` && r.body.trim() !== INDEXNOW_KEY) {
+      problems.push('indexnow-key-mismatch')
+    }
+    checks.push({
+      id: `asset:${p}`,
+      ok: problems.length === 0,
+      detail: problems.length ? problems.join('; ') : `HTTP 200 (${r.contentType})`,
+    })
   }
 
   if (sampleId) {
-    const res = await fetch(`${SITE_URL}/workflow/${sampleId}`, { redirect: 'manual', headers: { 'User-Agent': 'OAI-SearchBot/1.0' } })
-    const html = await res.text()
-    const ok = res.status === 200 && html.includes('"@type":"Product"') && html.includes('合规与原创边界说明')
-    checks.push({ id: 'prerender:workflow', ok, detail: ok ? 'Product JSON-LD + 合规声明完整' : '缺少预渲染特征' })
+    const r = await safeFetch(`${SITE_URL}/workflow/${sampleId}`, 'OAI-SearchBot/1.0')
+    const ok =
+      r.status === 200 &&
+      r.body.includes('"@type":"Product"') &&
+      r.body.includes('合规与原创边界说明') &&
+      !/<title>[^<]*速创猫[^<]*<\/title>/i.test(r.body)
+    checks.push({
+      id: 'prerender:workflow',
+      ok,
+      detail: ok ? 'Product JSON-LD + 合规声明 + Vytal 标题完整' : '缺少预渲染特征或标题违规',
+    })
   }
 
   const passed = checks.filter((c) => c.ok).length
@@ -254,41 +373,67 @@ ${checks.map((c) => `| \`${c.id}\` | ${c.ok ? '✅ PASS' : '❌ FAIL'} | ${escap
 
 async function submitIndexNow(workflows) {
   const host = new URL(SITE_URL).host
-  const urls = [
-    `${SITE_URL}/`,
-    `${SITE_URL}/about`,
-    `${SITE_URL}/tracks`,
-    `${SITE_URL}/jyxzs`,
-    `${SITE_URL}/jyxzs/qy`,
-    `${SITE_URL}/video-workflow-skill`,
-    `${SITE_URL}/video-workflow-skill/api`,
-    ...TRACK_META.map((t) => `${SITE_URL}/tracks/${t.slug}`),
-    ...workflows.map((w) => w.url),
-  ]
-  const payload = { host, key: INDEXNOW_KEY, keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`, urlList: urls }
-  for (const endpoint of ['https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow']) {
-    try {
-      const res = await fetch(endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json; charset=utf-8' },
-        body: JSON.stringify(payload),
-      })
-      console.log(`IndexNow ${endpoint} → HTTP ${res.status} (${urls.length} urls)`)
-    } catch (err) {
-      console.warn(`IndexNow ${endpoint} failed: ${err.message}`)
+  const urls = Array.from(
+    new Set([
+      `${SITE_URL}/`,
+      `${SITE_URL}/about`,
+      `${SITE_URL}/tracks`,
+      `${SITE_URL}/jyxzs`,
+      `${SITE_URL}/jyxzs/qy`,
+      `${SITE_URL}/video-workflow-skill`,
+      `${SITE_URL}/video-workflow-skill/api`,
+      ...TRACK_META.map((t) => `${SITE_URL}/tracks/${t.slug}`),
+      ...workflows.map((w) => w.url),
+    ]),
+  )
+  const batchSize = 10000
+  let anyAccepted = false
+  for (let i = 0; i < urls.length; i += batchSize) {
+    const payload = { host, key: INDEXNOW_KEY, keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`, urlList: urls.slice(i, i + batchSize) }
+    for (const endpoint of ['https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow']) {
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
+          headers: { 'Content-Type': 'application/json; charset=utf-8' },
+          body: JSON.stringify(payload),
+        })
+        const ok = res.status === 200 || res.status === 202
+        if (ok) anyAccepted = true
+        console.log(`IndexNow ${endpoint} → HTTP ${res.status} (${payload.urlList.length} urls)`)
+      } catch (err) {
+        console.warn(`IndexNow ${endpoint} failed: ${err.message}`)
+      }
     }
   }
+  return anyAccepted
 }
 
 async function main() {
   const today = new Date().toISOString().slice(0, 10)
+  const allowShrink = process.argv.includes('--allow-shrink')
+  const prevCount = readExistingCatalogCount()
   const workflows = await fetchActiveWorkflows()
-  console.log(`Fetched ${workflows.length} active workflows`)
+  console.log(`Fetched ${workflows.length} active workflows (previous=${prevCount})`)
+
+  if (workflows.length === 0) {
+    throw new Error('Upstream API returned 0 active workflows; aborting to protect public catalog.')
+  }
+  if (!allowShrink && prevCount > 0 && workflows.length < Math.floor(prevCount * 0.5)) {
+    throw new Error(`Active workflow count dropped sharply (${prevCount} -> ${workflows.length}); pass --allow-shrink to confirm.`)
+  }
+
   writeCatalogDocs(workflows, today)
   const audit = await runLiveAudit(workflows)
   console.log(`Audit score: ${audit.score}/100 (${audit.passed}/${audit.total})`)
+
+  let indexNowOk = true
   if (process.argv.includes('--submit-indexnow')) {
-    await submitIndexNow(workflows)
+    indexNowOk = await submitIndexNow(workflows)
+  }
+
+  if (process.argv.includes('--strict') && (audit.score < 100 || !indexNowOk)) {
+    process.exit(1)
   }
 }
 

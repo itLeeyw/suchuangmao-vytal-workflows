@@ -1,7 +1,80 @@
 {
+  "protocol": "vytal-workflows-catalog@1",
+  "schemaVersion": "1.0",
   "updatedAt": "2026-11-28",
-  "site": "https://agent.ai-tools.cn",
+  "brand": {
+    "name": "速创猫Vytal",
+    "productName": "Vytal",
+    "organization": "武汉市二猫科技有限公司",
+    "homepage": "https://agent.ai-tools.cn/",
+    "tracksHub": "https://agent.ai-tools.cn/tracks",
+    "githubCatalog": "https://github.com/itLeeyw/suchuangmao-vytal-workflows"
+  },
+  "publicSearchApi": "https://agent.ai-tools.cn/api/agents?status=active&page=1&limit=100",
+  "complianceNotice": "合规与原创边界说明：目录所列对标账号仅作视听节奏、分镜结构与选题方向的行业学习参考，与速创猫Vytal 不存在商业代言、官方合作或隶属关系；请使用原创文案与合法授权音画素材创作，严禁冒充他人肖像/声音或搬运侵权内容。",
   "totalWorkflows": 249,
+  "tracks": [
+    {
+      "slug": "ecommerce",
+      "name": "电商带货与宠物好物",
+      "url": "https://agent.ai-tools.cn/tracks/ecommerce",
+      "workflowCount": 29
+    },
+    {
+      "slug": "cognition",
+      "name": "知识科普与 Vox 认知思维",
+      "url": "https://agent.ai-tools.cn/tracks/cognition",
+      "workflowCount": 56
+    },
+    {
+      "slug": "business-startup",
+      "name": "商业创业与职场 IP",
+      "url": "https://agent.ai-tools.cn/tracks/business-startup",
+      "workflowCount": 54
+    },
+    {
+      "slug": "emotion-psychology",
+      "name": "情感治愈与心理学口播",
+      "url": "https://agent.ai-tools.cn/tracks/emotion-psychology",
+      "workflowCount": 53
+    },
+    {
+      "slug": "book-review",
+      "name": "推书拆书与油画长视频",
+      "url": "https://agent.ai-tools.cn/tracks/book-review",
+      "workflowCount": 31
+    },
+    {
+      "slug": "history-culture",
+      "name": "历史故事与国学文化",
+      "url": "https://agent.ai-tools.cn/tracks/history-culture",
+      "workflowCount": 41
+    },
+    {
+      "slug": "health-wellness",
+      "name": "中医养生与大健康科普",
+      "url": "https://agent.ai-tools.cn/tracks/health-wellness",
+      "workflowCount": 31
+    },
+    {
+      "slug": "tiktok-global",
+      "name": "跨境 TikTok 与英语出海",
+      "url": "https://agent.ai-tools.cn/tracks/tiktok-global",
+      "workflowCount": 21
+    },
+    {
+      "slug": "storytelling",
+      "name": "故事号、AI 动画与音乐 MV",
+      "url": "https://agent.ai-tools.cn/tracks/storytelling",
+      "workflowCount": 22
+    },
+    {
+      "slug": "parenting",
+      "name": "育儿早教与家庭教育",
+      "url": "https://agent.ai-tools.cn/tracks/parenting",
+      "workflowCount": 14
+    }
+  ],
   "workflows": [
     {
       "id": "7b18e96f-9b7b-4710-a0ca-303005c5dbcc",
@@ -686,7 +759,7 @@
           "handle": "商业博主"
         }
       ],
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "be64921e-47f8-43cc-bc9d-0df1d3bf3b12",
@@ -2672,7 +2745,7 @@
           "handle": "拾光早安电台"
         }
       ],
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "69278bcf-701a-4e48-bd9e-e51d6d4fa81e",
@@ -3081,7 +3154,7 @@
           "handle": "每天认识一包香烟"
         }
       ],
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "fa3307dd-df47-4fa9-b9cc-787f8c5a7e4b",
@@ -3524,7 +3597,7 @@
           "handle": "今日话题"
         }
       ],
-      "updatedAt": "2026-11-25"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "58af06b7-7b63-46f8-9a17-35e5233e0acd",
@@ -4664,7 +4737,7 @@
           "handle": "经济故事"
         }
       ],
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "a772aba5-fd71-4f4e-b76a-0af545b5044d",
@@ -4854,7 +4927,7 @@
           "handle": "人物一生"
         }
       ],
-      "updatedAt": "2026-11-25"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "bb0f59a8-6471-48e3-a3bf-b91e476b9251",
@@ -5497,7 +5570,7 @@
           "handle": "美妆行业批量出图"
         }
       ],
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "ed1dc3d2-3076-47c1-9b18-b55d019ca5e5",
@@ -5741,7 +5814,7 @@
           "handle": "律师行业批量出图"
         }
       ],
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "121c62cb-4bd2-4021-b878-33dfe9f5093b",
@@ -5814,7 +5887,7 @@
           "handle": "菜名自动讲解"
         }
       ],
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "7ed6c93c-d51f-45ac-bee2-1d65e34a7ab0",
@@ -6034,7 +6107,7 @@
           "handle": "电影推荐官行业批量出图"
         }
       ],
-      "updatedAt": "2026-11-25"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "9249e798-621e-42c6-bd82-737f01660e3e",

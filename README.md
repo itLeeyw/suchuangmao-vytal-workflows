@@ -35,7 +35,7 @@
 - **[S193视频工作流：人生副本](https://agent.ai-tools.cn/workflow/b8f9dd11-262d-4a99-9e52-66d3ba560564)**（故事号/口播视频/视频生成）：人生副本，体验一万种人生。面向 8-9 分钟人生体验、社会观察、第一视角故事、职业处境和消费警示类长口播视频 · 参考视听风格：赛博夫子 / 百变人生
 - **[认知便利店](https://agent.ai-tools.cn/workflow/e84115cf-e7e9-4819-9fc5-dc610459b11e)**（财经）：一键生成认知便利店爆款短视频 · 参考视听风格：认知便利店M! / 灰质迷宫
 - **[情绪放大镜](https://agent.ai-tools.cn/workflow/caca8448-7cd6-4019-bfb2-51bc8cc31f55)**（认知/情感）：一键生成情绪放大镜爆款短视频 · 参考视听风格：情绪放大镜
-- **[听故事学中药_最新版](https://agent.ai-tools.cn/workflow/77270129-4be3-40c2-ad6e-b3a1ae33d499)**（历史/养生）：【封面帧】一键生成听故事学中药_最新版爆款短视频 · 参考视听风格：药嬢嬢 / 望叔
+- **[听故事学中药_最新版](https://agent.ai-tools.cn/workflow/77270129-4be3-40c2-ad6e-b3a1ae33d499)**（历史/养生）：【封面帧】一键生成听故事学中药\_最新版爆款短视频 · 参考视听风格：药嬢嬢 / 望叔
 - **[仙尊语录](https://agent.ai-tools.cn/workflow/53c4bb1c-5741-45c7-b944-0e81e0425399)**（认知/心理学/情感/创业/商业）：一键生成仙尊语录爆款短视频，适合任何语录，可上传任何配音，情感 / 语录 / 狠话 / 葬系 / 清醒 / 创业 / 心理 · 参考视听风格：江悸 / 花街
 - **[葬经人](https://agent.ai-tools.cn/workflow/c8838a7b-fe2f-439f-a1c1-11cf225cc1ec)**（认知/情感）：一键生成葬经人爆款短视频 · 参考视听风格：葬经人 / 画经人
 - **[全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b)**（推书/育儿/历史/英语/认知/养生/心理学/情感/创业/玄学/职场/法律/商业/TK）：【0.003一张图，成本扣子的1/75】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 · 参考视听风格：耶～ / 柠檬老师
@@ -63,8 +63,8 @@
 ## 持续巡检与收录保障
 
 本仓库配置了每日自动巡检流水线（[`.github/workflows/daily-sync-and-audit.yml`](.github/workflows/daily-sync-and-audit.yml)），自动完成：
-1. 同步线上最新上架工作流到本配方仓；
-2. 模拟 **Googlebot / Bingbot / Baiduspider / Sogou / OAI-SearchBot** 巡检线上零 JS 预渲染页面、JSON-LD、安全响应头与零 301 直出状态；
+1. 同步线上最新上架工作流到本配方仓（含空列表与异常骤降保护）；
+2. 模拟 **Googlebot / Bingbot / Baiduspider / Sogou / OAI-SearchBot** 巡检线上零 JS 预渲染页面、MIME 类型、JSON-LD、安全响应头与零 301 直出状态；
 3. 自动向 **IndexNow（Bing / Yandex / Naver 等）** 推送最新 URL，保障搜索引擎持续快速收录。
 
 查看最新巡检报告：[audit/latest-report.md](audit/latest-report.md) · 搜索引擎接入文档：[docs/search-engines-setup.md](docs/search-engines-setup.md)

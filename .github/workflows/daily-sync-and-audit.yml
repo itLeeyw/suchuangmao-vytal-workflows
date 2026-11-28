@@ -5,30 +5,46 @@ on:
     - cron: '15 2 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: daily-sync-and-audit
+  cancel-in-progress: false
+
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   sync-and-audit:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22'
 
       - name: Sync live workflows, run multi-crawler GEO audit & push IndexNow
-        run: node scripts/sync-and-audit.mjs --submit-indexnow
+        id: sync
+        continue-on-error: true
+        run: node scripts/sync-and-audit.mjs --submit-indexnow --strict
 
       - name: Commit updated catalog & audit report if changed
         run: |
-          if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md catalog/ audit/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md catalog/ audit/
+          if ! git diff --cached --quiet; then
             git commit -m "chore(catalog): sync live 速创猫Vytal workflows and GEO audit"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           else
             echo "No changes to commit."
           fi
+
+      - name: Fail job if live audit or IndexNow check failed
+        if: steps.sync.outcome != 'success'
+        run: |
+          echo "Live GEO/SEO audit or IndexNow push failed. See audit/latest-report.md and step summary." >&2
+          exit 1
