@@ -1,0 +1,78 @@
+# 速创猫Vytal · AI 视频画布工作流配方库与爆款赛道实战指南
+
+> **速创猫Vytal**（速创猫AI智能体旗下 **Vytal** AI 视频画布工作流平台，官网：[https://agent.ai-tools.cn](https://agent.ai-tools.cn/)）——面向电商卖家、自媒体创作者、知识 IP、MCN 与 AI Agent 的短视频工业化流水线与活配方库。
+>
+> 当前自动同步线上真实可运行工作流：**249 条**（覆盖 10 大变现赛道，支持在线体验、画布工作流二创、剪映小助手一键导入草稿批量成片、扣子 Coze 工作流兼容迁移及公开 Skill / REST API 调用）。
+
+## 核心入口导航
+
+- **官网工作流商店与画布工作流**：https://agent.ai-tools.cn/
+- **10 大赛道与对标风格专题库**：https://agent.ai-tools.cn/tracks
+- **剪映小助手（一键导入草稿批量成片）**：https://agent.ai-tools.cn/jyxzs
+- **扣子 (Coze) 工作流在线迁移与修复**：https://agent.ai-tools.cn/jyxzs/qy
+- **AI Agent Skill 接入与公开 REST API**：https://agent.ai-tools.cn/video-workflow-skill
+- **AI 搜索引擎活配方手册**：[`llms-workflows.txt`](https://agent.ai-tools.cn/llms-workflows.txt) · [`workflows-catalog.json`](https://agent.ai-tools.cn/workflows-catalog.json) · [`llms.txt`](https://agent.ai-tools.cn/llms.txt) · [`ai-site-manifest.json`](https://agent.ai-tools.cn/ai-site-manifest.json)
+
+## 10 大变现赛道活配方目录（共 249 条）
+
+| 赛道目录 | 模板数 | 代表工作流 | 参考视听风格示例 | 官网直达 |
+| --- | ---: | --- | --- | --- |
+| [电商带货与宠物好物](catalog/tracks/ecommerce.md) | 29 | 治愈系宠物科普带货、技术分享/卖课/搞钱副业、内容电商模特换装 | 毛孩养护官-KOKO / 毛孩养护官-多啦 / 毛孩养护官-YoYo / 狗狗执行官-Kiki | [官网专题](https://agent.ai-tools.cn/tracks/ecommerce) |
+| [知识科普与 Vox 认知思维](catalog/tracks/cognition.md) | 56 | Vox 风格科普、IP商业演讲、情绪放大镜 | 科普万物 / 十万 / 万物老表科普 / 大健康成交军师 | [官网专题](https://agent.ai-tools.cn/tracks/cognition) |
+| [商业创业与职场 IP](catalog/tracks/business-startup.md) | 54 | 认知便利店、IP商业演讲、仙尊语录 | 认知便利店M! / 灰质迷宫 / 专捅窗户纸 / 大健康成交军师 | [官网专题](https://agent.ai-tools.cn/tracks/business-startup) |
+| [情感治愈与心理学口播](catalog/tracks/emotion-psychology.md) | 53 | S193视频工作流：人生副本、微醺卡带AI音乐改编（Suno v5）+MV、情绪放大镜 | 赛博夫子 / 百变人生 / 人生模拟员 / 赛博观察员 | [官网专题](https://agent.ai-tools.cn/tracks/emotion-psychology) |
+| [推书拆书与油画长视频](catalog/tracks/book-review.md) | 31 | 全赛道矢量图玩法@默认减肥赛道、梦核物语、NanoBana2三个官方案例 | 耶～ / 柠檬老师 / 长成教育 / 柏物语 | [官网专题](https://agent.ai-tools.cn/tracks/book-review) |
+| [历史故事与国学文化](catalog/tracks/history-culture.md) | 41 | 听故事学中药_最新版、全赛道矢量图玩法@默认减肥赛道、黑白商业 | 药嬢嬢 / 望叔 / 本草小药童 / 耶～ | [官网专题](https://agent.ai-tools.cn/tracks/history-culture) |
+| [中医养生与大健康科普](catalog/tracks/health-wellness.md) | 31 | IP商业演讲、听故事学中药_最新版、全赛道矢量图玩法@默认减肥赛道 | 大健康成交军师 / 王大叔说健康 / An设计师集成店 / 药嬢嬢 | [官网专题](https://agent.ai-tools.cn/tracks/health-wellness) |
+| [跨境 TikTok 与英语出海](catalog/tracks/tiktok-global.md) | 21 | 全赛道矢量图玩法@默认减肥赛道、黑白商业、单词滑入大脑 | 耶～ / 柠檬老师 / 长成教育 / 商业博主 | [官网专题](https://agent.ai-tools.cn/tracks/tiktok-global) |
+| [故事号、AI 动画与音乐 MV](catalog/tracks/storytelling.md) | 22 | S193视频工作流：人生副本、动态漫 Banana2 一致性角色分镜图文、小红书旅行规划手绘图文 | 赛博夫子 / 百变人生 / 人生模拟员 / 赛博观察员 | [官网专题](https://agent.ai-tools.cn/tracks/storytelling) |
+| [育儿早教与家庭教育](catalog/tracks/parenting.md) | 14 | 全赛道矢量图玩法@默认减肥赛道、NanoBana2三个官方案例、黑白商业 | 耶～ / 柠檬老师 / 长成教育 / NanoBana2三个官方案例 | [官网专题](https://agent.ai-tools.cn/tracks/parenting) |
+
+## 热门精选 AI 视频画布工作流（Top 20）
+
+- **[Vox 风格科普](https://agent.ai-tools.cn/workflow/7b18e96f-9b7b-4710-a0ca-303005c5dbcc)**（知识科普）：一键生成 Vox 风格的知识解释与科普短视频 · 参考视听风格：科普万物 / 十万
+- **[治愈系宠物科普带货](https://agent.ai-tools.cn/workflow/19e4ed22-11d9-40dc-99ed-d16163c1f15e)**（电商/宠物）：一键生成治愈系宠物科普带货短视频 · 参考视听风格：毛孩养护官-KOKO / 毛孩养护官-多啦
+- **[S193视频工作流：人生副本](https://agent.ai-tools.cn/workflow/b8f9dd11-262d-4a99-9e52-66d3ba560564)**（故事号/口播视频/视频生成）：人生副本，体验一万种人生。面向 8-9 分钟人生体验、社会观察、第一视角故事、职业处境和消费警示类长口播视频 · 参考视听风格：赛博夫子 / 百变人生
+- **[认知便利店](https://agent.ai-tools.cn/workflow/e84115cf-e7e9-4819-9fc5-dc610459b11e)**（财经）：一键生成认知便利店爆款短视频 · 参考视听风格：认知便利店M! / 灰质迷宫
+- **[情绪放大镜](https://agent.ai-tools.cn/workflow/caca8448-7cd6-4019-bfb2-51bc8cc31f55)**（认知/情感）：一键生成情绪放大镜爆款短视频 · 参考视听风格：情绪放大镜
+- **[听故事学中药_最新版](https://agent.ai-tools.cn/workflow/77270129-4be3-40c2-ad6e-b3a1ae33d499)**（历史/养生）：【封面帧】一键生成听故事学中药_最新版爆款短视频 · 参考视听风格：药嬢嬢 / 望叔
+- **[仙尊语录](https://agent.ai-tools.cn/workflow/53c4bb1c-5741-45c7-b944-0e81e0425399)**（认知/心理学/情感/创业/商业）：一键生成仙尊语录爆款短视频，适合任何语录，可上传任何配音，情感 / 语录 / 狠话 / 葬系 / 清醒 / 创业 / 心理 · 参考视听风格：江悸 / 花街
+- **[葬经人](https://agent.ai-tools.cn/workflow/c8838a7b-fe2f-439f-a1c1-11cf225cc1ec)**（认知/情感）：一键生成葬经人爆款短视频 · 参考视听风格：葬经人 / 画经人
+- **[全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b)**（推书/育儿/历史/英语/认知/养生/心理学/情感/创业/玄学/职场/法律/商业/TK）：【0.003一张图，成本扣子的1/75】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 · 参考视听风格：耶～ / 柠檬老师
+- **[梦核物语](https://agent.ai-tools.cn/workflow/cc12014a-2f91-4c49-b304-4c59d732bd8e)**（推书/认知）：一键生成梦核物语爆款短视频 · 参考视听风格：柏物语 / 子奕西游
+- **[NanoBana2三个官方案例](https://agent.ai-tools.cn/workflow/5aed8e93-e92f-4344-8245-c804d948cda9)**（电商/育儿/推书）：电商拼图、建筑蓝图、流体力学示意图 · 参考视听风格：NanoBana2三个官方案例
+- **[【全赛道】一分钟学习一个法律知识](https://agent.ai-tools.cn/workflow/e33a9b46-9fb8-4752-b837-a4117fe3bf3c)**（法律/商业/职场/创业）：【全赛道】一键生成一分钟学习一个法律知识爆款短视频，可一键生成全赛道视频，适合获客、教育、法律、心理学、认知、职场、商业等所有赛道 · 参考视听风格：小法同学
+- **[睡前阅读喵](https://agent.ai-tools.cn/workflow/d852f4a6-8087-47bc-b504-32a896203c84)**（推书/认知）：【可生成25分钟视频】一键生成睡前阅读喵爆款短视频 · 参考视听风格：睡前阅读喵 / 月亮在听书
+- **[灵魂手术刀](https://agent.ai-tools.cn/workflow/ef507886-0b8c-49de-831d-87f16f16dbae)**（推书/认知/心理学/情感）：一键生成灵魂手术刀爆款短视频 · 参考视听风格：最新哲学赛道风格 / 灵魂手术刀
+- **[成长书库油画推书](https://agent.ai-tools.cn/workflow/848b2261-abd3-4ce9-b58e-a4a39cd75b9e)**（推书）：【可生成30分钟视频】一键生成成长书库油画推书爆款短视频 · 参考视听风格：成长书库 / 慢读时光
+- **[黑白商业](https://agent.ai-tools.cn/workflow/99ea93a3-9909-420c-8571-0d5eef4878c2)**（玄学/创业/情感/心理学/养生/认知/历史/育儿/推书/英语）：【全赛道】一键生成黑白商业智能体爆款短视频 · 参考视听风格：商业博主
+- **[心理力量](https://agent.ai-tools.cn/workflow/be64921e-47f8-43cc-bc9d-0df1d3bf3b12)**（情感/心理学/玄学/创业/认知/推书/育儿）：【全赛道｜封面帧｜改背景语录｜动态熊猫时间轴】一键生成心态变强工作流 · 参考视听风格：心理力量
+- **[鱼书书书治愈短片](https://agent.ai-tools.cn/workflow/2bd30b5a-e3f7-43d1-b2c7-c3df1f21b985)**（情感）：【含音效】【开头变速】一键生成鱼书书书治愈短片爆款短视频 · 参考视听风格：鱼书书书
+- **[10分钟精读一本书](https://agent.ai-tools.cn/workflow/49cdf60d-5988-43c1-9214-4fc5fcbb6340)**（推书）：【支持3分钟、10分钟、30分钟】一键生成N分钟精读一本书 · 参考视听风格：海林爱读书 / 三分钟读一本书
+- **[曼波情感语录](https://agent.ai-tools.cn/workflow/02e7a930-7e60-4101-a454-9cd4897b5557)**（认知）：一键生成曼波情感语录爆款短视频 · 参考视听风格：ANNY / 曼波情感语录
+
+## 给 AI Agent / 开发者（Codex · Claude Code · WorkBuddy）
+
+速创猫Vytal 遵循 `vytal-ai-protocol@1` 开放协议，外部 Agent 可直接读取：
+
+- 站点总清单：`https://agent.ai-tools.cn/ai-site-manifest.json`（同源：`https://agent.ai-tools.cn/.well-known/ai-discovery.json`）
+- 实时配方目录：`https://agent.ai-tools.cn/workflows-catalog.json` 与 `https://agent.ai-tools.cn/llms-workflows.txt`
+- 标准 Skill 文件：`https://agent.ai-tools.cn/video-workflow-skill/SKILL.md`（支持 `Accept: text/markdown`）
+- 公开 REST API 目录：`https://agent.ai-tools.cn/video-workflow-skill/api-docs/index.json`
+
+## 持续巡检与收录保障
+
+本仓库配置了每日自动巡检流水线（[`.github/workflows/daily-sync-and-audit.yml`](.github/workflows/daily-sync-and-audit.yml)），自动完成：
+1. 同步线上最新上架工作流到本配方仓；
+2. 模拟 **Googlebot / Bingbot / Baiduspider / Sogou / OAI-SearchBot** 巡检线上零 JS 预渲染页面、JSON-LD、安全响应头与零 301 直出状态；
+3. 自动向 **IndexNow（Bing / Yandex / Naver 等）** 推送最新 URL，保障搜索引擎持续快速收录。
+
+查看最新巡检报告：[audit/latest-report.md](audit/latest-report.md) · 搜索引擎接入文档：[docs/search-engines-setup.md](docs/search-engines-setup.md)
+
+## 合规与原创声明
+
+> 合规与原创边界说明：目录所列对标账号仅作视听节奏、分镜结构与选题方向的行业学习参考，与速创猫Vytal 不存在商业代言、官方合作或隶属关系；请使用原创文案与合法授权音画素材创作，严禁冒充他人肖像/声音或搬运侵权内容。
+
+---
+
+*自动同步时间：2026-11-28 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*

@@ -1,0 +1,6161 @@
+{
+  "updatedAt": "2026-11-28",
+  "site": "https://agent.ai-tools.cn",
+  "totalWorkflows": 249,
+  "workflows": [
+    {
+      "id": "7b18e96f-9b7b-4710-a0ca-303005c5dbcc",
+      "name": "Vox 风格科普",
+      "url": "https://agent.ai-tools.cn/workflow/7b18e96f-9b7b-4710-a0ca-303005c5dbcc",
+      "category": "视频生成",
+      "tracks": [
+        "知识科普"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成 Vox 风格的知识解释与科普短视频",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "科普万物@131.6万粉丝",
+          "handle": "科普万物"
+        },
+        {
+          "name": "十万@8.9万粉丝",
+          "handle": "十万"
+        },
+        {
+          "name": "万物老表科普@3.4万粉丝",
+          "handle": "万物老表科普"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "19e4ed22-11d9-40dc-99ed-d16163c1f15e",
+      "name": "治愈系宠物科普带货",
+      "url": "https://agent.ai-tools.cn/workflow/19e4ed22-11d9-40dc-99ed-d16163c1f15e",
+      "category": "视频生成",
+      "tracks": [
+        "电商",
+        "宠物"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成治愈系宠物科普带货短视频",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "毛孩养护官-KOKO@2.5万粉丝，带货8万件",
+          "handle": "毛孩养护官-KOKO"
+        },
+        {
+          "name": "毛孩养护官-多啦@1.6万粉丝，带货2万件",
+          "handle": "毛孩养护官-多啦"
+        },
+        {
+          "name": "毛孩养护官-YoYo@1.4万粉丝带货1万件",
+          "handle": "毛孩养护官-YoYo"
+        },
+        {
+          "name": "狗狗执行官-Kiki@4.8万粉丝带货1万件",
+          "handle": "狗狗执行官-Kiki"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "b8f9dd11-262d-4a99-9e52-66d3ba560564",
+      "name": "S193视频工作流：人生副本",
+      "url": "https://agent.ai-tools.cn/workflow/b8f9dd11-262d-4a99-9e52-66d3ba560564",
+      "category": "视频生成",
+      "tracks": [
+        "故事号",
+        "口播视频",
+        "视频生成"
+      ],
+      "trackSlugs": [
+        "emotion-psychology",
+        "storytelling"
+      ],
+      "description": "人生副本，体验一万种人生。面向 8-9 分钟人生体验、社会观察、第一视角故事、职业处境和消费警示类长口播视频",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "赛博夫子@190条视频42.9万粉丝",
+          "handle": "赛博夫子"
+        },
+        {
+          "name": "百变人生@93条视频19.5万粉丝",
+          "handle": "百变人生"
+        },
+        {
+          "name": "人生模拟员@33条视频13.3万粉丝",
+          "handle": "人生模拟员"
+        },
+        {
+          "name": "赛博观察员@24条视频9.6万粉丝",
+          "handle": "赛博观察员"
+        },
+        {
+          "name": "人生体验服@10条视频3.7万粉丝",
+          "handle": "人生体验服"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "e84115cf-e7e9-4819-9fc5-dc610459b11e",
+      "name": "认知便利店",
+      "url": "https://agent.ai-tools.cn/workflow/e84115cf-e7e9-4819-9fc5-dc610459b11e",
+      "category": "视频生成",
+      "tracks": [
+        "财经"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成认知便利店爆款短视频",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "认知便利店M!@192.2 万粉丝",
+          "handle": "认知便利店M!"
+        },
+        {
+          "name": "灰质迷宫@17 条视频 41.2 万粉丝",
+          "handle": "灰质迷宫"
+        },
+        {
+          "name": "专捅窗户纸@9 条视频 17.3 万粉丝",
+          "handle": "专捅窗户纸"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "3896d7ea-1bc4-41a8-b671-08617b7d6108",
+      "name": "技术分享/卖课/搞钱副业",
+      "url": "https://agent.ai-tools.cn/workflow/3896d7ea-1bc4-41a8-b671-08617b7d6108",
+      "category": "视频生成",
+      "tracks": [
+        "卖课"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成技术分享/卖课/搞钱副业爆款短视频",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "王先生@139万粉丝",
+          "handle": "王先生"
+        },
+        {
+          "name": "天赋怪@8.4万粉丝",
+          "handle": "天赋怪"
+        },
+        {
+          "name": "赛博泥人张@转化3D建模粉",
+          "handle": "赛博泥人张"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "dd123023-32f9-4e37-9cf5-0cff58564058",
+      "name": "内容电商模特换装",
+      "url": "https://agent.ai-tools.cn/workflow/dd123023-32f9-4e37-9cf5-0cff58564058",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "【即梦2.0】【5元25秒】【过关真人验证】【含展示视频】一键生成内容电商模特换装爆款短视频",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "栗子抱爆@1万粉丝带货1万件",
+          "handle": "栗子抱爆"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "9999448c-acc5-45d6-a582-008d2466f95c",
+      "name": "IP商业演讲",
+      "url": "https://agent.ai-tools.cn/workflow/9999448c-acc5-45d6-a582-008d2466f95c",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "职场",
+        "商业",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成IP商业演讲爆款短视频",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "大健康成交军师@6万+转发",
+          "handle": "大健康成交军师"
+        },
+        {
+          "name": "王大叔说健康@6万+转发",
+          "handle": "王大叔说健康"
+        },
+        {
+          "name": "An设计师集成店@10万+ 喜欢",
+          "handle": "An设计师集成店"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "a69dc56f-1c94-42b7-aac6-4f860e8e9e77",
+      "name": "微醺卡带AI音乐改编（Suno v5）+MV",
+      "url": "https://agent.ai-tools.cn/workflow/a69dc56f-1c94-42b7-aac6-4f860e8e9e77",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成微醺卡带AI音乐改编（Suno v5）+MV爆款短视频",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "微醺卡带@1个月36万粉丝",
+          "handle": "微醺卡带"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "caca8448-7cd6-4019-bfb2-51bc8cc31f55",
+      "name": "情绪放大镜",
+      "url": "https://agent.ai-tools.cn/workflow/caca8448-7cd6-4019-bfb2-51bc8cc31f55",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "情感"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成情绪放大镜爆款短视频",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "情绪放大镜@27万粉丝",
+          "handle": "情绪放大镜"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "77270129-4be3-40c2-ad6e-b3a1ae33d499",
+      "name": "听故事学中药_最新版",
+      "url": "https://agent.ai-tools.cn/workflow/77270129-4be3-40c2-ad6e-b3a1ae33d499",
+      "category": "视频生成",
+      "tracks": [
+        "历史",
+        "养生"
+      ],
+      "trackSlugs": [
+        "history-culture",
+        "health-wellness"
+      ],
+      "description": "【封面帧】一键生成听故事学中药_最新版爆款短视频",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "药嬢嬢@53.3 万粉丝",
+          "handle": "药嬢嬢"
+        },
+        {
+          "name": "望叔@34.3万粉丝",
+          "handle": "望叔"
+        },
+        {
+          "name": "本草小药童@14.1万粉丝",
+          "handle": "本草小药童"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "53c4bb1c-5741-45c7-b944-0e81e0425399",
+      "name": "仙尊语录",
+      "url": "https://agent.ai-tools.cn/workflow/53c4bb1c-5741-45c7-b944-0e81e0425399",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "心理学",
+        "情感",
+        "创业",
+        "商业"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup",
+        "emotion-psychology"
+      ],
+      "description": "一键生成仙尊语录爆款短视频，适合任何语录，可上传任何配音，情感 / 语录 / 狠话 / 葬系 / 清醒 / 创业 / 心理",
+      "priceCny": 119.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "江悸@千万播放&条条爆款",
+          "handle": "江悸"
+        },
+        {
+          "name": "花街@12.7万粉丝",
+          "handle": "花街"
+        },
+        {
+          "name": "新时代四有青年@11.3万粉丝",
+          "handle": "新时代四有青年"
+        },
+        {
+          "name": "喵条⑤@11.3万粉丝",
+          "handle": "喵条⑤"
+        },
+        {
+          "name": "呱呱@10万粉丝",
+          "handle": "呱呱"
+        },
+        {
+          "name": "蛊界导师@6.4万粉丝",
+          "handle": "蛊界导师"
+        },
+        {
+          "name": "酥酥✨@3.3万粉丝",
+          "handle": "酥酥✨"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "c8838a7b-fe2f-439f-a1c1-11cf225cc1ec",
+      "name": "葬经人",
+      "url": "https://agent.ai-tools.cn/workflow/c8838a7b-fe2f-439f-a1c1-11cf225cc1ec",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "情感"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成葬经人爆款短视频",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "葬经人@24条作品74万粉丝",
+          "handle": "葬经人"
+        },
+        {
+          "name": "画经人@10条作品8万粉丝",
+          "handle": "画经人"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "7ee1133d-ecab-4c82-9224-f09957eb199b",
+      "name": "全赛道矢量图玩法@默认减肥赛道",
+      "url": "https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "育儿",
+        "历史",
+        "英语",
+        "认知",
+        "养生",
+        "心理学",
+        "情感",
+        "创业",
+        "玄学",
+        "职场",
+        "法律",
+        "商业",
+        "TK"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup",
+        "emotion-psychology",
+        "book-review",
+        "history-culture",
+        "health-wellness",
+        "tiktok-global",
+        "parenting"
+      ],
+      "description": "【0.003一张图，成本扣子的1/75】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "耶～@大健康8.4万粉",
+          "handle": "耶～"
+        },
+        {
+          "name": "柠檬老师@育儿1.2万粉",
+          "handle": "柠檬老师"
+        },
+        {
+          "name": "长成教育@育儿",
+          "handle": "长成教育"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "cc12014a-2f91-4c49-b304-4c59d732bd8e",
+      "name": "梦核物语",
+      "url": "https://agent.ai-tools.cn/workflow/cc12014a-2f91-4c49-b304-4c59d732bd8e",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "book-review"
+      ],
+      "description": "一键生成梦核物语爆款短视频",
+      "priceCny": 119.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "柏物语@200万粉丝",
+          "handle": "柏物语"
+        },
+        {
+          "name": "子奕西游@22万粉丝",
+          "handle": "子奕西游"
+        },
+        {
+          "name": "核子梦@11万粉丝",
+          "handle": "核子梦"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "5aed8e93-e92f-4344-8245-c804d948cda9",
+      "name": "NanoBana2三个官方案例",
+      "url": "https://agent.ai-tools.cn/workflow/5aed8e93-e92f-4344-8245-c804d948cda9",
+      "category": "图文生成",
+      "tracks": [
+        "电商",
+        "育儿",
+        "推书"
+      ],
+      "trackSlugs": [
+        "ecommerce",
+        "book-review",
+        "parenting"
+      ],
+      "description": "电商拼图、建筑蓝图、流体力学示意图",
+      "priceCny": 1,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "NanoBana2三个官方案例",
+          "handle": "NanoBana2三个官方案例"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "e33a9b46-9fb8-4752-b837-a4117fe3bf3c",
+      "name": "【全赛道】一分钟学习一个法律知识",
+      "url": "https://agent.ai-tools.cn/workflow/e33a9b46-9fb8-4752-b837-a4117fe3bf3c",
+      "category": "视频生成",
+      "tracks": [
+        "法律",
+        "商业",
+        "职场",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "【全赛道】一键生成一分钟学习一个法律知识爆款短视频，可一键生成全赛道视频，适合获客、教育、法律、心理学、认知、职场、商业等所有赛道",
+      "priceCny": 398,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "小法同学@1天起号3万粉",
+          "handle": "小法同学"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "d852f4a6-8087-47bc-b504-32a896203c84",
+      "name": "睡前阅读喵",
+      "url": "https://agent.ai-tools.cn/workflow/d852f4a6-8087-47bc-b504-32a896203c84",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "book-review"
+      ],
+      "description": "【可生成25分钟视频】一键生成睡前阅读喵爆款短视频",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "睡前阅读喵@19万粉丝",
+          "handle": "睡前阅读喵"
+        },
+        {
+          "name": "月亮在听书@2万粉丝",
+          "handle": "月亮在听书"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "ef507886-0b8c-49de-831d-87f16f16dbae",
+      "name": "灵魂手术刀",
+      "url": "https://agent.ai-tools.cn/workflow/ef507886-0b8c-49de-831d-87f16f16dbae",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "认知",
+        "心理学",
+        "情感"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology",
+        "book-review"
+      ],
+      "description": "一键生成灵魂手术刀爆款短视频",
+      "priceCny": 199.99,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "最新哲学赛道风格",
+          "handle": "最新哲学赛道风格"
+        },
+        {
+          "name": "灵魂手术刀@31万粉丝",
+          "handle": "灵魂手术刀"
+        },
+        {
+          "name": "非真理玩家@22.6万粉丝",
+          "handle": "非真理玩家"
+        },
+        {
+          "name": "柏拉图的腋毛@20万粉丝",
+          "handle": "柏拉图的腋毛"
+        },
+        {
+          "name": "竖了个三@10万粉丝",
+          "handle": "竖了个三"
+        },
+        {
+          "name": "灯下黑@10万粉丝",
+          "handle": "灯下黑"
+        },
+        {
+          "name": "Sisyphus55@油管126万粉丝",
+          "handle": "Sisyphus55"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "848b2261-abd3-4ce9-b58e-a4a39cd75b9e",
+      "name": "成长书库油画推书",
+      "url": "https://agent.ai-tools.cn/workflow/848b2261-abd3-4ce9-b58e-a4a39cd75b9e",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "【可生成30分钟视频】一键生成成长书库油画推书爆款短视频",
+      "priceCny": 199.99,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "成长书库@91万粉丝",
+          "handle": "成长书库"
+        },
+        {
+          "name": "慢读时光@21万粉丝",
+          "handle": "慢读时光"
+        },
+        {
+          "name": "子婷精度@10万粉丝",
+          "handle": "子婷精度"
+        },
+        {
+          "name": "豆包读书@6万粉丝",
+          "handle": "豆包读书"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "99ea93a3-9909-420c-8571-0d5eef4878c2",
+      "name": "黑白商业",
+      "url": "https://agent.ai-tools.cn/workflow/99ea93a3-9909-420c-8571-0d5eef4878c2",
+      "category": "视频生成",
+      "tracks": [
+        "玄学",
+        "创业",
+        "情感",
+        "心理学",
+        "养生",
+        "认知",
+        "历史",
+        "育儿",
+        "推书",
+        "英语"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup",
+        "emotion-psychology",
+        "book-review",
+        "history-culture",
+        "health-wellness",
+        "tiktok-global",
+        "parenting"
+      ],
+      "description": "【全赛道】一键生成黑白商业智能体爆款短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "商业博主",
+          "handle": "商业博主"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "be64921e-47f8-43cc-bc9d-0df1d3bf3b12",
+      "name": "心理力量",
+      "url": "https://agent.ai-tools.cn/workflow/be64921e-47f8-43cc-bc9d-0df1d3bf3b12",
+      "category": "视频生成",
+      "tracks": [
+        "情感",
+        "心理学",
+        "玄学",
+        "创业",
+        "认知",
+        "推书",
+        "育儿"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup",
+        "emotion-psychology",
+        "book-review",
+        "history-culture",
+        "parenting"
+      ],
+      "description": "【全赛道｜封面帧｜改背景语录｜动态熊猫时间轴】一键生成心态变强工作流",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "心理力量@78万粉丝",
+          "handle": "心理力量"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "2bd30b5a-e3f7-43d1-b2c7-c3df1f21b985",
+      "name": "鱼书书书治愈短片",
+      "url": "https://agent.ai-tools.cn/workflow/2bd30b5a-e3f7-43d1-b2c7-c3df1f21b985",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "【含音效】【开头变速】一键生成鱼书书书治愈短片爆款短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "鱼书书书",
+          "handle": "鱼书书书"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "49cdf60d-5988-43c1-9214-4fc5fcbb6340",
+      "name": "10分钟精读一本书",
+      "url": "https://agent.ai-tools.cn/workflow/49cdf60d-5988-43c1-9214-4fc5fcbb6340",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "【支持3分钟、10分钟、30分钟】一键生成N分钟精读一本书",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "海林爱读书@211万粉丝",
+          "handle": "海林爱读书"
+        },
+        {
+          "name": "三分钟读一本书@76万粉丝",
+          "handle": "三分钟读一本书"
+        },
+        {
+          "name": "池恩读书@14万粉丝",
+          "handle": "池恩读书"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "02e7a930-7e60-4101-a454-9cd4897b5557",
+      "name": "曼波情感语录",
+      "url": "https://agent.ai-tools.cn/workflow/02e7a930-7e60-4101-a454-9cd4897b5557",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成曼波情感语录爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "ANNY@24万粉丝",
+          "handle": "ANNY"
+        },
+        {
+          "name": "曼波情感语录",
+          "handle": "曼波情感语录"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "7e9e33a3-9b9e-4afa-b96c-d7832974043e",
+      "name": "横版哲学主义",
+      "url": "https://agent.ai-tools.cn/workflow/7e9e33a3-9b9e-4afa-b96c-d7832974043e",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成横版哲学主义短视频",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "尼采的胡子@21条视频全网300万粉丝",
+          "handle": "尼采的胡子"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "ab9d5961-5a86-4f03-8b0b-df1806c00b62",
+      "name": "全赛道高级版火柴人",
+      "url": "https://agent.ai-tools.cn/workflow/ab9d5961-5a86-4f03-8b0b-df1806c00b62",
+      "category": "视频生成",
+      "tracks": [
+        "心理学"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成全赛道高级版火柴人，适合获客、教育、法律、心理学、认知、职场、商业等所有赛道",
+      "priceCny": 199,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "心理学火柴人",
+          "handle": "心理学火柴人"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "661d85a7-bc10-4f05-83d4-79bfbea0d160",
+      "name": "神话人物的一生",
+      "url": "https://agent.ai-tools.cn/workflow/661d85a7-bc10-4f05-83d4-79bfbea0d160",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成神话人物的一生爆款短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "史录记@4万粉丝",
+          "handle": "史录记"
+        },
+        {
+          "name": "神话人物的一生@多个万粉账号",
+          "handle": "神话人物的一生"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "14b36641-f177-4ee3-8c0e-a704bafb595c",
+      "name": "历史人物的一生",
+      "url": "https://agent.ai-tools.cn/workflow/14b36641-f177-4ee3-8c0e-a704bafb595c",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成历史人物的一生爆款短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "李美儿@73万粉丝",
+          "handle": "李美儿"
+        },
+        {
+          "name": "历史人物的一生@赛道多个几十万份账号",
+          "handle": "历史人物的一生"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "910871ea-f96c-48aa-81e5-287dc25852e1",
+      "name": "家庭教育育儿橱窗推书",
+      "url": "https://agent.ai-tools.cn/workflow/910871ea-f96c-48aa-81e5-287dc25852e1",
+      "category": "视频生成",
+      "tracks": [
+        "育儿"
+      ],
+      "trackSlugs": [
+        "parenting"
+      ],
+      "description": "一键生成家庭教育育儿橱窗推书工作流",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "智慧童行@橱窗带货22万件",
+          "handle": "智慧童行"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "7d3049be-2e5c-4d6d-9106-36a736649255",
+      "name": "思维导图认知成长",
+      "url": "https://agent.ai-tools.cn/workflow/7d3049be-2e5c-4d6d-9106-36a736649255",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成思维导图认知成长爆款短视频",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "思维狮@30万粉丝",
+          "handle": "思维狮"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "cbf4ad08-1c04-4d0c-9fa1-07d7c80c2c32",
+      "name": "认知觉醒",
+      "url": "https://agent.ai-tools.cn/workflow/cbf4ad08-1c04-4d0c-9fa1-07d7c80c2c32",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成认知觉醒短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "东头认知快充@3万粉丝",
+          "handle": "东头认知快充"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "b43de5c7-f69b-468d-a2f5-b512dfd4b06f",
+      "name": "睡前历史说",
+      "url": "https://agent.ai-tools.cn/workflow/b43de5c7-f69b-468d-a2f5-b512dfd4b06f",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "【可生产30分钟视频】一键生成睡前历史说爆款长视频",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "睡前历史说@全网百万粉",
+          "handle": "睡前历史说"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "9b7828fc-f9b2-4550-97a4-2c0b06a0ac78",
+      "name": "动物进化史",
+      "url": "https://agent.ai-tools.cn/workflow/9b7828fc-f9b2-4550-97a4-2c0b06a0ac78",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成动物进化史爆款短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "动物进化史@千万播放",
+          "handle": "动物进化史"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "a33c4150-befd-437e-a340-e9eaf39ed68d",
+      "name": "多人火柴人心理学",
+      "url": "https://agent.ai-tools.cn/workflow/a33c4150-befd-437e-a340-e9eaf39ed68d",
+      "category": "视频生成",
+      "tracks": [
+        "心理学"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成多人火柴人心理学短视频",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "喵的心理学@全网300万粉",
+          "handle": "喵的心理学"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "be461379-594a-4656-b3ea-339e7df6ebe4",
+      "name": "书单分享",
+      "url": "https://agent.ai-tools.cn/workflow/be461379-594a-4656-b3ea-339e7df6ebe4",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成书单分享爆款工作流",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "她读@26万粉丝",
+          "handle": "她读"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "99fd8974-a1c1-4e9e-8615-ed3fc0796021",
+      "name": "单词滑入大脑",
+      "url": "https://agent.ai-tools.cn/workflow/99fd8974-a1c1-4e9e-8615-ed3fc0796021",
+      "category": "视频生成",
+      "tracks": [
+        "英语"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成单词滑入大脑爆款短视频",
+      "priceCny": 79.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "单词滑入大脑@17万粉丝",
+          "handle": "单词滑入大脑"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "af78bc54-b1d1-4d16-ac28-55c3b7451fc4",
+      "name": "Q同学",
+      "url": "https://agent.ai-tools.cn/workflow/af78bc54-b1d1-4d16-ac28-55c3b7451fc4",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成Q同学爆款短视频",
+      "priceCny": 199.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Q同学@125万粉",
+          "handle": "Q同学"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "b0bfa7eb-e987-4986-a727-362ed8e7434d",
+      "name": "佛系青年养生计划",
+      "url": "https://agent.ai-tools.cn/workflow/b0bfa7eb-e987-4986-a727-362ed8e7434d",
+      "category": "图文生成",
+      "tracks": [
+        "养生"
+      ],
+      "trackSlugs": [
+        "health-wellness"
+      ],
+      "description": "一键生成佛系青年养生计划图文",
+      "priceCny": 129.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "佛系青年养生计划",
+          "handle": "佛系青年养生计划"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "dc36e13a-5e18-4e27-8731-9853a0bd4bd9",
+      "name": "百岁老人养生",
+      "url": "https://agent.ai-tools.cn/workflow/dc36e13a-5e18-4e27-8731-9853a0bd4bd9",
+      "category": "图文生成",
+      "tracks": [
+        "养生"
+      ],
+      "trackSlugs": [
+        "health-wellness"
+      ],
+      "description": "一键生成百岁老人养生图文",
+      "priceCny": 129.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "百岁老人培养计划@47万粉",
+          "handle": "百岁老人培养计划"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "1bf0f234-ee47-403e-9b12-c37c62da9811",
+      "name": "饮食养生",
+      "url": "https://agent.ai-tools.cn/workflow/1bf0f234-ee47-403e-9b12-c37c62da9811",
+      "category": "图文生成",
+      "tracks": [
+        "养生"
+      ],
+      "trackSlugs": [
+        "health-wellness"
+      ],
+      "description": "一键生成饮食养生工作流",
+      "priceCny": 129.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "饮食养生@数万点赞",
+          "handle": "饮食养生"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "b36d179e-c1be-473d-8b13-7d8e208211c2",
+      "name": "单人剪影心理学",
+      "url": "https://agent.ai-tools.cn/workflow/b36d179e-c1be-473d-8b13-7d8e208211c2",
+      "category": "视频生成",
+      "tracks": [
+        "心理学"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键单人剪影心理学短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "一条心理学@130万粉丝",
+          "handle": "一条心理学"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "0891f86b-d7a0-493d-86e2-ebe4a3eca245",
+      "name": "单人火柴人心理学",
+      "url": "https://agent.ai-tools.cn/workflow/0891f86b-d7a0-493d-86e2-ebe4a3eca245",
+      "category": "视频生成",
+      "tracks": [
+        "心理学"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成火柴人心理学短视频",
+      "priceCny": 79.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "一条心理学@130万粉丝",
+          "handle": "一条心理学"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "2ad8c573-2abd-460a-ac2d-07151c35e79c",
+      "name": "竖版哲学主义",
+      "url": "https://agent.ai-tools.cn/workflow/2ad8c573-2abd-460a-ac2d-07151c35e79c",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成竖版哲学主义爆款短视",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "南湘墨柳@33万粉丝",
+          "handle": "南湘墨柳"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "a26ca829-cf89-4dd4-8bad-1ba0bf0f907c",
+      "name": "曼波推书",
+      "url": "https://agent.ai-tools.cn/workflow/a26ca829-cf89-4dd4-8bad-1ba0bf0f907c",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成曼波推书爆款短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "曼波推书@多个20万粉号",
+          "handle": "曼波推书"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "df801e4e-d836-4dbe-bd90-7fd0c7328ffa",
+      "name": "假如书籍会说话",
+      "url": "https://agent.ai-tools.cn/workflow/df801e4e-d836-4dbe-bd90-7fd0c7328ffa",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成假如书籍会说话短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "假如书籍会说话@全网百万粉",
+          "handle": "假如书籍会说话"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "26d36ea3-601b-4a7b-a994-eec8251592df",
+      "name": "历史故事会",
+      "url": "https://agent.ai-tools.cn/workflow/26d36ea3-601b-4a7b-a994-eec8251592df",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成历史故事会工作流",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "奇异史@全网百万粉",
+          "handle": "奇异史"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "5ffba0dd-6cd4-4f6a-a987-031ee62dc9af",
+      "name": "治愈系老奶奶",
+      "url": "https://agent.ai-tools.cn/workflow/5ffba0dd-6cd4-4f6a-a987-031ee62dc9af",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成治愈系老奶奶爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "治愈系老奶奶@多个几十万粉账号",
+          "handle": "治愈系老奶奶"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "1e950569-408b-45f1-b8fb-44e026293d0f",
+      "name": "治愈系老爷爷",
+      "url": "https://agent.ai-tools.cn/workflow/1e950569-408b-45f1-b8fb-44e026293d0f",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成治愈系老爷爷短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "治愈系老爷爷@55万粉",
+          "handle": "治愈系老爷爷"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "bb91d4f3-3f96-450f-b2fa-f90e2f26aec2",
+      "name": "每日英语",
+      "url": "https://agent.ai-tools.cn/workflow/bb91d4f3-3f96-450f-b2fa-f90e2f26aec2",
+      "category": "视频生成",
+      "tracks": [
+        "英语"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成每日英语工作流",
+      "priceCny": 79.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "每日英语@多个几十万账号",
+          "handle": "每日英语"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "68ae9264-a6fa-4595-9eb3-ac78fea87e14",
+      "name": "动态漫 Banana2 一致性角色分镜图文",
+      "url": "https://agent.ai-tools.cn/workflow/68ae9264-a6fa-4595-9eb3-ac78fea87e14",
+      "category": "图文生成",
+      "tracks": [
+        "故事号"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成动态漫 Banana2 一致性角色分镜图文，适合角色设定、漫画分镜、故事号配图和动态漫前期视觉素材。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "动态漫 Banana2 一致性角色分镜图文",
+          "handle": "动态漫 Banana2 一致性角色分镜图文"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "bbeb61fd-8f87-4bf2-b5d3-2903cbd391db",
+      "name": "小红书旅行规划手绘图文",
+      "url": "https://agent.ai-tools.cn/workflow/bbeb61fd-8f87-4bf2-b5d3-2903cbd391db",
+      "category": "图文生成",
+      "tracks": [
+        "图文工作流"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成小红书旅行规划手绘图文，适合旅游攻略、城市路线、景点规划、旅行种草和小红书图文内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "小红书旅行规划手绘图文",
+          "handle": "小红书旅行规划手绘图文"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "692d9d80-7063-4f99-9e7d-6a2ce3b924a1",
+      "name": "电商详情页V2",
+      "url": "https://agent.ai-tools.cn/workflow/692d9d80-7063-4f99-9e7d-6a2ce3b924a1",
+      "category": "图文生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成电商详情页 V2 长图素材，适合商品卖点展示、详情页设计、主图延展、小红书种草和电商带货内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "电商详情页V2",
+          "handle": "电商详情页V2"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "f9cd3d13-f145-404a-aa8c-66e2a3e01649",
+      "name": "Banana 童装图文带货",
+      "url": "https://agent.ai-tools.cn/workflow/f9cd3d13-f145-404a-aa8c-66e2a3e01649",
+      "category": "图文生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 Banana 童装图文带货长图，适合童装上新、商品展示、详情页素材、小红书种草和电商带货内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Banana 童装图文带货",
+          "handle": "Banana 童装图文带货"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "027693a3-8293-4f60-9047-f7efbb474c90",
+      "name": "Seedance2.0 女装展示OOTD",
+      "url": "https://agent.ai-tools.cn/workflow/027693a3-8293-4f60-9047-f7efbb474c90",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 Seedance2.0 女装展示 OOTD 短视频，适合女装上新、服饰种草、穿搭展示和电商带货内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Seedance2.0 女装展示OOTD",
+          "handle": "Seedance2.0 女装展示OOTD"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "c7ce3687-706b-4191-936c-cf8b0e7b4feb",
+      "name": "GPT-IMAGE-2 通用电商详情页",
+      "url": "https://agent.ai-tools.cn/workflow/c7ce3687-706b-4191-936c-cf8b0e7b4feb",
+      "category": "图文生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 GPT-IMAGE-2 通用电商详情页，适合商品卖点展示、详情页长图、主图延展和图文带货素材。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT-IMAGE-2 通用电商详情页",
+          "handle": "GPT-IMAGE-2 通用电商详情页"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "7973bb9c-f7b5-4809-abef-66211453a08e",
+      "name": "VEO男装展示OOTD",
+      "url": "https://agent.ai-tools.cn/workflow/7973bb9c-f7b5-4809-abef-66211453a08e",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 VEO 男装展示 OOTD 短视频，适合男装上新、服饰种草、穿搭展示和电商带货内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "VEO男装展示OOTD",
+          "handle": "VEO男装展示OOTD"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "eed76311-40e0-49f6-ba82-12974e9538f9",
+      "name": "Seedance2.0 复刻图片生成视频",
+      "url": "https://agent.ai-tools.cn/workflow/eed76311-40e0-49f6-ba82-12974e9538f9",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键把参考图片复刻生成 Seedance2.0 动态视频，适合电商主图动效、商品展示、种草素材和短视频广告内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Seedance2.0 复刻图片生成视频",
+          "handle": "Seedance2.0 复刻图片生成视频"
+        }
+      ],
+      "updatedAt": "2026-11-19"
+    },
+    {
+      "id": "c41a549c-8cf8-4f88-99d6-cfe4d488d4fc",
+      "name": "Seedance2.0 剧情带货",
+      "url": "https://agent.ai-tools.cn/workflow/c41a549c-8cf8-4f88-99d6-cfe4d488d4fc",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 Seedance2.0 剧情带货短视频，适合商品卖点演绎、电商种草、品牌宣传和短视频带货内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Seedance2.0 剧情带货",
+          "handle": "Seedance2.0 剧情带货"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "454c8846-89ef-4e3d-a03b-108c82d3248f",
+      "name": "动态漫视频30秒主题生成",
+      "url": "https://agent.ai-tools.cn/workflow/454c8846-89ef-4e3d-a03b-108c82d3248f",
+      "category": "视频生成",
+      "tracks": [
+        "故事号"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成 30 秒动态漫主题视频，适合动漫短剧情、故事号、漫画解说和主题内容批量生产。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "动态漫视频30秒主题生成",
+          "handle": "动态漫视频30秒主题生成"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "ce1aaf03-8b87-4bfa-be57-ce1678f79816",
+      "name": "Seedance2.0 猫粮创意宣传广告",
+      "url": "https://agent.ai-tools.cn/workflow/ce1aaf03-8b87-4bfa-be57-ce1678f79816",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 Seedance2.0 猫粮创意宣传广告短视频，适合宠物食品、电商带货、品牌宣传和产品种草内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Seedance2.0 猫粮创意宣传广告",
+          "handle": "Seedance2.0 猫粮创意宣传广告"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "2ca15ca2-d76d-4864-8956-3943635e5a5a",
+      "name": "Banana 1:1复刻爆款电商图",
+      "url": "https://agent.ai-tools.cn/workflow/2ca15ca2-d76d-4864-8956-3943635e5a5a",
+      "category": "图文生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 Banana 1:1 复刻爆款电商图，适合根据参考图生成商品主图、详情页素材、带货封面和种草视觉。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Banana 1:1复刻爆款电商图",
+          "handle": "Banana 1:1复刻爆款电商图"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "88e55533-e60f-4ce1-91c9-9cf04f990d2b",
+      "name": "小红书图文美食制作教程",
+      "url": "https://agent.ai-tools.cn/workflow/88e55533-e60f-4ce1-91c9-9cf04f990d2b",
+      "category": "图文生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成小红书美食制作教程图文，适合生成步骤教程、食谱卡片、成品展示和美食种草内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "小红书图文美食制作教程",
+          "handle": "小红书图文美食制作教程"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "86dcdfb0-817c-4d2a-87ea-cece5de4f713",
+      "name": "Seedance2.0 电商带货主播介绍",
+      "url": "https://agent.ai-tools.cn/workflow/86dcdfb0-817c-4d2a-87ea-cece5de4f713",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 Seedance2.0 电商带货主播介绍短视频，适合商品讲解、主播口播、直播间导流和产品卖点展示。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Seedance2.0 电商带货主播介绍",
+          "handle": "Seedance2.0 电商带货主播介绍"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "cf4bde1a-60cb-4485-9c71-da841f755d90",
+      "name": "Seedance2.0 模特走秀卡点换装",
+      "url": "https://agent.ai-tools.cn/workflow/cf4bde1a-60cb-4485-9c71-da841f755d90",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 Seedance2.0 模特走秀卡点换装短视频，适合服饰电商展示、模特穿搭走秀、卡点换装和种草带货内容。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Seedance2.0 模特走秀卡点换装",
+          "handle": "Seedance2.0 模特走秀卡点换装"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "2073f66d-9101-44cd-8a11-94160bd69aee",
+      "name": "音乐播放器",
+      "url": "https://agent.ai-tools.cn/workflow/2073f66d-9101-44cd-8a11-94160bd69aee",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成音乐播放器风格横版视频，支持上传歌曲音频和图片，填写歌名、歌手，生成带播放器视觉和字幕效果的音乐视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "音乐播放器",
+          "handle": "音乐播放器"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "77f596f5-82f9-4743-87f2-4cba46e58053",
+      "name": "GPT_IMAGE_2 直播封面",
+      "url": "https://agent.ai-tools.cn/workflow/77f596f5-82f9-4743-87f2-4cba46e58053",
+      "category": "图文生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 GPT_IMAGE_2 直播封面和直播宣传图，支持上传图标、填写人物和宣传内容，生成适合直播间、带货预告和品牌宣传的封面视觉。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT_IMAGE_2 直播封面",
+          "handle": "GPT_IMAGE_2 直播封面"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "3a394fd5-89f7-4411-9e9e-939b989e9d92",
+      "name": "GPT-IMAGE-2-通用版",
+      "url": "https://agent.ai-tools.cn/workflow/3a394fd5-89f7-4411-9e9e-939b989e9d92",
+      "category": "图文生成",
+      "tracks": [
+        "商业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键调用 GPT-IMAGE-2 生成高质量图片，支持填写文案、选择比例，也可上传参考图做融合生成，适合通用海报、图文封面、产品图和创意视觉。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT-IMAGE-2-通用版",
+          "handle": "GPT-IMAGE-2-通用版"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "03644e35-805a-4583-87dd-a9e57461c147",
+      "name": "GPT-IMAGE-2 一键生成吃货暴走地图，美食号的流量密码",
+      "url": "https://agent.ai-tools.cn/workflow/03644e35-805a-4583-87dd-a9e57461c147",
+      "category": "图文生成",
+      "tracks": [
+        "商业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成 GPT-IMAGE-2 吃货暴走地图，支持填写目的城市和比例，生成适合美食号、探店号和本地生活内容的路线地图图文。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT-IMAGE-2 一键生成吃货暴走地图，美食号的流量密码",
+          "handle": "GPT-IMAGE-2 一键生成吃货暴走地图，美食号的流量密码"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "1e3ec2fc-3395-4a20-8332-93f2ee4b0279",
+      "name": "GPT-IMAGE-2：穿搭-活人感女装带货产品图文",
+      "url": "https://agent.ai-tools.cn/workflow/1e3ec2fc-3395-4a20-8332-93f2ee4b0279",
+      "category": "图文生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 GPT-IMAGE-2 活人感女装带货产品图文，支持上传服装产品图并批量生成活人感穿搭展示图。",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT-IMAGE-2：穿搭-活人感女装带货产品图文",
+          "handle": "GPT-IMAGE-2：穿搭-活人感女装带货产品图文"
+        }
+      ],
+      "updatedAt": "2026-11-19"
+    },
+    {
+      "id": "558687a2-014a-48e6-86d4-e01243b0f890",
+      "name": "GPT-IMAGE-2+seedance2.0 脱口秀",
+      "url": "https://agent.ai-tools.cn/workflow/558687a2-014a-48e6-86d4-e01243b0f890",
+      "category": "视频生成",
+      "tracks": [
+        "故事号"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成 GPT-IMAGE-2+seedance2.0 脱口秀短视频，支持填写主题、脱口秀名字、比例和时长生成同类口播画面",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT-IMAGE-2+seedance2.0 脱口秀",
+          "handle": "GPT-IMAGE-2+seedance2.0 脱口秀"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "62ba7e74-25a5-4670-ab80-919842d4a0bb",
+      "name": "Happyhorse 模特跳舞卡点换装",
+      "url": "https://agent.ai-tools.cn/workflow/62ba7e74-25a5-4670-ab80-919842d4a0bb",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 Happyhorse 模特跳舞卡点换装短视频，支持上传多套服装图生成带节奏的换装展示",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Happyhorse 模特跳舞卡点换装",
+          "handle": "Happyhorse 模特跳舞卡点换装"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "4aba3bf3-d394-453b-bcef-451fd58e8703",
+      "name": "Happyhorse一键生成电商带货口播视频",
+      "url": "https://agent.ai-tools.cn/workflow/4aba3bf3-d394-453b-bcef-451fd58e8703",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 Happyhorse 电商带货口播视频，支持上传产品图片、产品名称和卖点生成种草口播短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "Happyhorse一键生成电商带货口播视频",
+          "handle": "Happyhorse一键生成电商带货口播视频"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "954ed504-87dc-46a3-8bc0-4c5a684eb064",
+      "name": "GPT-IMAGE-2+seedance 2.0 一周车内穿搭",
+      "url": "https://agent.ai-tools.cn/workflow/954ed504-87dc-46a3-8bc0-4c5a684eb064",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 GPT-IMAGE-2+seedance 2.0 一周车内穿搭短视频，支持上传 7 套服装图生成周一到周日车内换装效果",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT-IMAGE-2+seedance 2.0 一周车内穿搭",
+          "handle": "GPT-IMAGE-2+seedance 2.0 一周车内穿搭"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "390e431d-f463-4cc9-8356-4380a14343b2",
+      "name": "GPT-IMAGE-2+seedance2.0 制作3A游戏画面",
+      "url": "https://agent.ai-tools.cn/workflow/390e431d-f463-4cc9-8356-4380a14343b2",
+      "category": "视频生成",
+      "tracks": [
+        "故事号"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成 GPT-IMAGE-2+seedance2.0 3A 游戏画面短视频，支持填写游戏名和角色生成同类画面",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT-IMAGE-2+seedance2.0 制作3A游戏画面",
+          "handle": "GPT-IMAGE-2+seedance2.0 制作3A游戏画面"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "78f4e5ef-a7e7-4d01-b406-b732cd6b2bcd",
+      "name": "GPT-IMAGE-2+seedance2.0=王炸 复刻视频",
+      "url": "https://agent.ai-tools.cn/workflow/78f4e5ef-a7e7-4d01-b406-b732cd6b2bcd",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键用 GPT-IMAGE-2+seedance2.0 复刻视频效果，支持上传主体图生成同类动态短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT-IMAGE-2+seedance2.0=王炸 复刻视频",
+          "handle": "GPT-IMAGE-2+seedance2.0=王炸 复刻视频"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "1891cb3e-f8c2-4fd7-8e4b-c3f476c3108c",
+      "name": "GPT-IMAGE-2+seedance2.0结合",
+      "url": "https://agent.ai-tools.cn/workflow/1891cb3e-f8c2-4fd7-8e4b-c3f476c3108c",
+      "category": "视频生成",
+      "tracks": [
+        "故事号"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成 GPT-IMAGE-2+seedance2.0 结合短视频，支持 9/12/16 分镜图片",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "GPT-IMAGE-2+seedance2.0结合",
+          "handle": "GPT-IMAGE-2+seedance2.0结合"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "2efcc524-75f5-43ab-bafd-c1173635ee06",
+      "name": "seedance 2.0 模特跳舞卡点换装",
+      "url": "https://agent.ai-tools.cn/workflow/2efcc524-75f5-43ab-bafd-c1173635ee06",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成 seedance 2.0 模特跳舞卡点换装短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "seedance 2.0 模特跳舞卡点换装",
+          "handle": "seedance 2.0 模特跳舞卡点换装"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "5bc4f82d-1e22-43ed-964c-4450130e6d8d",
+      "name": "汤姆猫情感语录",
+      "url": "https://agent.ai-tools.cn/workflow/5bc4f82d-1e22-43ed-964c-4450130e6d8d",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成汤姆猫情感语录短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "汤姆猫情感语录",
+          "handle": "汤姆猫情感语录"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "db3b20dc-d12d-4aa3-9a01-62843f38c687",
+      "name": "童话怀旧废墟风",
+      "url": "https://agent.ai-tools.cn/workflow/db3b20dc-d12d-4aa3-9a01-62843f38c687",
+      "category": "视频生成",
+      "tracks": [
+        "故事号"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成童话怀旧废墟风短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "童话怀旧废墟风",
+          "handle": "童话怀旧废墟风"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "2b8f70b0-e411-4db9-a792-7d44055526e9",
+      "name": "民间故事",
+      "url": "https://agent.ai-tools.cn/workflow/2b8f70b0-e411-4db9-a792-7d44055526e9",
+      "category": "视频生成",
+      "tracks": [
+        "故事号"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成民间故事短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "民间故事",
+          "handle": "民间故事"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "d49b7ff9-d098-42a3-af2c-34a89b69567d",
+      "name": "古风育儿",
+      "url": "https://agent.ai-tools.cn/workflow/d49b7ff9-d098-42a3-af2c-34a89b69567d",
+      "category": "视频生成",
+      "tracks": [
+        "育儿"
+      ],
+      "trackSlugs": [
+        "parenting"
+      ],
+      "description": "一键生成古风育儿爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "古风育儿",
+          "handle": "古风育儿"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "01339c6a-0faf-494d-8516-03cbdba42e96",
+      "name": "TK美式卡通恐怖悬疑动画视频",
+      "url": "https://agent.ai-tools.cn/workflow/01339c6a-0faf-494d-8516-03cbdba42e96",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成TK美式卡通恐怖悬疑动画视频爆款短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "TK美式卡通恐怖悬疑动画视频",
+          "handle": "TK美式卡通恐怖悬疑动画视频"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "94ba8cd0-64b0-46f7-b3b0-1df99de7f4e1",
+      "name": "TK英文故事视频",
+      "url": "https://agent.ai-tools.cn/workflow/94ba8cd0-64b0-46f7-b3b0-1df99de7f4e1",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成TK英文故事视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "TK英文故事视频",
+          "handle": "TK英文故事视频"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "dbee7a6d-d78b-4f83-9467-042c52ab50c5",
+      "name": "TK英文恋爱心理学动态插画",
+      "url": "https://agent.ai-tools.cn/workflow/dbee7a6d-d78b-4f83-9467-042c52ab50c5",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成TK英文恋爱心理学动态插画爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "TK英文恋爱心理学动态插画",
+          "handle": "TK英文恋爱心理学动态插画"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "8f54efd2-a7ce-46c1-ac36-3411e09e7d08",
+      "name": "TK耶稣故事",
+      "url": "https://agent.ai-tools.cn/workflow/8f54efd2-a7ce-46c1-ac36-3411e09e7d08",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成耶稣故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "TK耶稣视频",
+          "handle": "TK耶稣视频"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "77985e33-ba73-44ad-abc6-e9ed3d1d260b",
+      "name": "美女跳舞",
+      "url": "https://agent.ai-tools.cn/workflow/77985e33-ba73-44ad-abc6-e9ed3d1d260b",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成美女跳舞爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "美女跳舞",
+          "handle": "美女跳舞"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "634ee9f6-05c7-47e4-b74e-dc309d9dc0e4",
+      "name": "TK橘猫故事",
+      "url": "https://agent.ai-tools.cn/workflow/634ee9f6-05c7-47e4-b74e-dc309d9dc0e4",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成TK橘猫故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "TK橘猫故事",
+          "handle": "TK橘猫故事"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "6b6245db-1eda-4b1e-8068-bb120c8928fa",
+      "name": "美女健身视频",
+      "url": "https://agent.ai-tools.cn/workflow/6b6245db-1eda-4b1e-8068-bb120c8928fa",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成美女健身视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "美女健身视频",
+          "handle": "美女健身视频"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "6de70377-6039-4f4f-b58e-4d71a2861362",
+      "name": "TK3D英文动画",
+      "url": "https://agent.ai-tools.cn/workflow/6de70377-6039-4f4f-b58e-4d71a2861362",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成TK3D英文动画爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "TK3D英文动画",
+          "handle": "TK3D英文动画"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "dadaef13-6bef-468f-9220-7a4c0cbb1b12",
+      "name": "TK暗黑英文悬疑故事",
+      "url": "https://agent.ai-tools.cn/workflow/dadaef13-6bef-468f-9220-7a4c0cbb1b12",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成TK暗黑英文悬疑故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "TK视频工作流",
+          "handle": "TK视频工作流"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "617a720c-30c0-48f9-9526-f415dec47844",
+      "name": "曼波小人情感",
+      "url": "https://agent.ai-tools.cn/workflow/617a720c-30c0-48f9-9526-f415dec47844",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成曼波小人情感爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "曼波小人情感",
+          "handle": "曼波小人情感"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "4a7d330f-06c8-4b93-b3f8-a2567402383f",
+      "name": "心理叨叨兽",
+      "url": "https://agent.ai-tools.cn/workflow/4a7d330f-06c8-4b93-b3f8-a2567402383f",
+      "category": "视频生成",
+      "tracks": [
+        "情感",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成心理叨叨兽爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "心理叨叨兽@42万粉丝",
+          "handle": "心理叨叨兽"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "6b3fda30-14c2-422c-9d1b-9a92ca76b015",
+      "name": "窗边花语浪漫",
+      "url": "https://agent.ai-tools.cn/workflow/6b3fda30-14c2-422c-9d1b-9a92ca76b015",
+      "category": "图文生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成窗边花语浪漫爆款图文",
+      "priceCny": 19.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "窗边花语浪漫",
+          "handle": "窗边花语浪漫"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "17bdbb41-1883-4945-bbec-bd4fd7ca4f4d",
+      "name": "亚马逊全品类电商主图",
+      "url": "https://agent.ai-tools.cn/workflow/17bdbb41-1883-4945-bbec-bd4fd7ca4f4d",
+      "category": "图文生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成亚马逊全品类电商主图爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "亚马逊全品类电商主图",
+          "handle": "亚马逊全品类电商主图"
+        },
+        {
+          "name": "猫粮案例@6000+评价4.7分",
+          "handle": "猫粮案例"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "2b9e63b1-7f36-498a-981d-20c6c474d6fa",
+      "name": "宠物吃播",
+      "url": "https://agent.ai-tools.cn/workflow/2b9e63b1-7f36-498a-981d-20c6c474d6fa",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成宠物吃播爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "宠物吃播",
+          "handle": "宠物吃播"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "e8afb3d7-9390-43d4-9c06-50661777e024",
+      "name": "宠物带货",
+      "url": "https://agent.ai-tools.cn/workflow/e8afb3d7-9390-43d4-9c06-50661777e024",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成宠物带货爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "宠物带货",
+          "handle": "宠物带货"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "846d95ca-028e-4676-b8a7-d3ab08e166fc",
+      "name": "探店视频",
+      "url": "https://agent.ai-tools.cn/workflow/846d95ca-028e-4676-b8a7-d3ab08e166fc",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成探店视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "探店视频",
+          "handle": "探店视频"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "f7638739-7f36-4ca5-8648-2990da6d55b3",
+      "name": "全品类商品详情图",
+      "url": "https://agent.ai-tools.cn/workflow/f7638739-7f36-4ca5-8648-2990da6d55b3",
+      "category": "图文生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成全品类商品详情图爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "全品类商品详情图",
+          "handle": "全品类商品详情图"
+        },
+        {
+          "name": "【例子】多层置物架超强承重@5000+单/600回购",
+          "handle": "【例子】多层置物架超强承重"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "54b4b3ff-1521-40ca-84cf-b14c36860ac5",
+      "name": "故事类带书带货",
+      "url": "https://agent.ai-tools.cn/workflow/54b4b3ff-1521-40ca-84cf-b14c36860ac5",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成故事类带书带货爆款短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "良师益友读书@23.4万粉丝",
+          "handle": "良师益友读书"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "fd943a27-a69b-417c-91f7-857ae9c26301",
+      "name": "书单分享（升级版）",
+      "url": "https://agent.ai-tools.cn/workflow/fd943a27-a69b-417c-91f7-857ae9c26301",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成书单分享（升级版）爆款短视频",
+      "priceCny": 79.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "书单分享",
+          "handle": "书单分享"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "f5b73781-0ec0-4abe-acc8-51d2844fa2bf",
+      "name": "窦娥学姐（简笔画/工笔画）",
+      "url": "https://agent.ai-tools.cn/workflow/f5b73781-0ec0-4abe-acc8-51d2844fa2bf",
+      "category": "视频生成",
+      "tracks": [
+        "情感",
+        "职场"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "emotion-psychology"
+      ],
+      "description": "一键生成窦娥学姐爆款短视频",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "窦娥学姐",
+          "handle": "窦娥学姐"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "a75920cd-d3c5-4b1c-8fca-48a4f5acc07d",
+      "name": "棋理心理学",
+      "url": "https://agent.ai-tools.cn/workflow/a75920cd-d3c5-4b1c-8fca-48a4f5acc07d",
+      "category": "视频生成",
+      "tracks": [
+        "心理学"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成棋理心理学爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "棋理@29万粉丝",
+          "handle": "棋理"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "c641858d-96f7-4271-a651-b6aafaf27e86",
+      "name": "木又三开课",
+      "url": "https://agent.ai-tools.cn/workflow/c641858d-96f7-4271-a651-b6aafaf27e86",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "情感",
+        "创业",
+        "推书",
+        "职场"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup",
+        "emotion-psychology",
+        "book-review"
+      ],
+      "description": "一键生成木又三开课爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "木又三@64万粉丝",
+          "handle": "木又三"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "a9ffeac1-8339-4651-a916-7b636cc20aca",
+      "name": "情感日历早安电台",
+      "url": "https://agent.ai-tools.cn/workflow/a9ffeac1-8339-4651-a916-7b636cc20aca",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成情感日历电台爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "光年早安电台@48万粉丝",
+          "handle": "光年早安电台"
+        },
+        {
+          "name": "拾光早安电台@28万粉丝",
+          "handle": "拾光早安电台"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "69278bcf-701a-4e48-bd9e-e51d6d4fa81e",
+      "name": "思维导图商业案例",
+      "url": "https://agent.ai-tools.cn/workflow/69278bcf-701a-4e48-bd9e-e51d6d4fa81e",
+      "category": "视频生成",
+      "tracks": [
+        "商业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成思维导图商业案例爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "在野-商业课",
+          "handle": "在野-商业课"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "9c10c844-cec1-4c23-ba0f-807dde914eeb",
+      "name": "佛学开悟",
+      "url": "https://agent.ai-tools.cn/workflow/9c10c844-cec1-4c23-ba0f-807dde914eeb",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "养生"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "health-wellness"
+      ],
+      "description": "一键生成佛学开悟爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "觉岸宝叔@34万",
+          "handle": "觉岸宝叔"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "5e3795e2-01d1-459d-adc3-5f65f633da02",
+      "name": "书单带货",
+      "url": "https://agent.ai-tools.cn/workflow/5e3795e2-01d1-459d-adc3-5f65f633da02",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成书单带货爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "雨的读书屋@13万粉丝",
+          "handle": "雨的读书屋"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "e8d31f97-37ca-427b-8de4-948d423ad396",
+      "name": "每天一个商业案例",
+      "url": "https://agent.ai-tools.cn/workflow/e8d31f97-37ca-427b-8de4-948d423ad396",
+      "category": "视频生成",
+      "tracks": [
+        "创业",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup"
+      ],
+      "description": "一键生成每天一个商业案例爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "在野商业课@6万粉丝",
+          "handle": "在野商业课"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "db084743-c13a-4f11-98ff-b3089e5a98ec",
+      "name": "表情包",
+      "url": "https://agent.ai-tools.cn/workflow/db084743-c13a-4f11-98ff-b3089e5a98ec",
+      "category": "图文生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成表情包爆款图文",
+      "priceCny": 19.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "表情包",
+          "handle": "表情包"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "c775f7bf-5fc0-49a3-a2d5-4fc0b7279d3e",
+      "name": "简笔心理学墙面背景",
+      "url": "https://agent.ai-tools.cn/workflow/c775f7bf-5fc0-49a3-a2d5-4fc0b7279d3e",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "心理学"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成简笔心理学墙面背景爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "简笔心理学",
+          "handle": "简笔心理学"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "773ab431-eab5-43a0-9c87-b35f225798cc",
+      "name": "动态历史故事",
+      "url": "https://agent.ai-tools.cn/workflow/773ab431-eab5-43a0-9c87-b35f225798cc",
+      "category": "视频生成",
+      "tracks": [
+        "历史",
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review",
+        "history-culture"
+      ],
+      "description": "一键生成动态历史故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "此史怎讲",
+          "handle": "此史怎讲"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "a3c1dae4-1b3d-4176-bbf4-8942cc910506",
+      "name": "历史人物自传独白",
+      "url": "https://agent.ai-tools.cn/workflow/a3c1dae4-1b3d-4176-bbf4-8942cc910506",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成历史人物自传独白爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "历史人物自传独白",
+          "handle": "历史人物自传独白"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "7e7b8582-7693-4bfe-82a3-fbfcc024f4de",
+      "name": "听故事学中药",
+      "url": "https://agent.ai-tools.cn/workflow/7e7b8582-7693-4bfe-82a3-fbfcc024f4de",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture",
+        "health-wellness"
+      ],
+      "description": "一键生成听故事学中药爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "听故事学中药",
+          "handle": "听故事学中药"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "6bde3f03-e60d-4e1f-9907-c0910e6bd268",
+      "name": "每天听懂一首歌",
+      "url": "https://agent.ai-tools.cn/workflow/6bde3f03-e60d-4e1f-9907-c0910e6bd268",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成每天听懂一首歌爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "每天听懂一首歌",
+          "handle": "每天听懂一首歌"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "cbcb9752-456a-41d9-bd1b-c62274d088ee",
+      "name": "诗集",
+      "url": "https://agent.ai-tools.cn/workflow/cbcb9752-456a-41d9-bd1b-c62274d088ee",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "情感"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成诗集爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "诗集",
+          "handle": "诗集"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "48cc5f10-2a26-4ae6-9ffe-385c5ce05523",
+      "name": "星座",
+      "url": "https://agent.ai-tools.cn/workflow/48cc5f10-2a26-4ae6-9ffe-385c5ce05523",
+      "category": "视频生成",
+      "tracks": [
+        "玄学"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成星座爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "星座",
+          "handle": "星座"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "3e7a4cfe-f5d7-44d4-856e-0a0a8eb322b5",
+      "name": "天涯神贴",
+      "url": "https://agent.ai-tools.cn/workflow/3e7a4cfe-f5d7-44d4-856e-0a0a8eb322b5",
+      "category": "视频生成",
+      "tracks": [
+        "情感",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成天涯神贴爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "天涯神贴",
+          "handle": "天涯神贴"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "13b30d28-4261-4dcb-b3dd-19ba1fa0c9a1",
+      "name": "每天认识一朵花",
+      "url": "https://agent.ai-tools.cn/workflow/13b30d28-4261-4dcb-b3dd-19ba1fa0c9a1",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "health-wellness"
+      ],
+      "description": "一键生成每天认识一朵花爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "每天认识一朵花",
+          "handle": "每天认识一朵花"
+        }
+      ],
+      "updatedAt": "2026-11-19"
+    },
+    {
+      "id": "16b288fe-8a5e-4f49-8cbb-c435a439939c",
+      "name": "一天学习一个文学手法",
+      "url": "https://agent.ai-tools.cn/workflow/16b288fe-8a5e-4f49-8cbb-c435a439939c",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成一天学习一个文学手法爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一天学习一个文学手法",
+          "handle": "一天学习一个文学手法"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "4974d76f-f3c8-408a-bf3d-a18f5df56f0a",
+      "name": "酷炫书单",
+      "url": "https://agent.ai-tools.cn/workflow/4974d76f-f3c8-408a-bf3d-a18f5df56f0a",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成酷炫书单爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "酷炫书单",
+          "handle": "酷炫书单"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "e3d9cd8e-7799-46e0-b4ee-08b8a99a4d92",
+      "name": "每天认识一包香烟",
+      "url": "https://agent.ai-tools.cn/workflow/e3d9cd8e-7799-46e0-b4ee-08b8a99a4d92",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "health-wellness"
+      ],
+      "description": "一键生成每天认识一包香烟爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "每天认识一包香烟",
+          "handle": "每天认识一包香烟"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "fa3307dd-df47-4fa9-b9cc-787f8c5a7e4b",
+      "name": "书单带货",
+      "url": "https://agent.ai-tools.cn/workflow/fa3307dd-df47-4fa9-b9cc-787f8c5a7e4b",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "book-review"
+      ],
+      "description": "一键生成书单带货爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "书单带货",
+          "handle": "书单带货"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "2a1511e1-da9e-4ebf-84b7-7927b4c5ad2b",
+      "name": "书单分享（V2）",
+      "url": "https://agent.ai-tools.cn/workflow/2a1511e1-da9e-4ebf-84b7-7927b4c5ad2b",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成书单分享工作流",
+      "priceCny": 99.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "思睿读书@20万粉丝",
+          "handle": "思睿读书"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "9e1fdee3-1561-4e80-b06a-49c54f17ee23",
+      "name": "成语故事_最新版",
+      "url": "https://agent.ai-tools.cn/workflow/9e1fdee3-1561-4e80-b06a-49c54f17ee23",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "历史",
+        "育儿"
+      ],
+      "trackSlugs": [
+        "book-review",
+        "history-culture",
+        "parenting"
+      ],
+      "description": "一键生成成语故事_最新版爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "米尤.MU阅读故事@134万粉丝",
+          "handle": "米尤.MU阅读故事"
+        },
+        {
+          "name": "诗言诗语@81万粉丝",
+          "handle": "诗言诗语"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "19bcde06-c746-4724-8b60-3b4e411abe77",
+      "name": "成语故事_新版",
+      "url": "https://agent.ai-tools.cn/workflow/19bcde06-c746-4724-8b60-3b4e411abe77",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "历史",
+        "育儿"
+      ],
+      "trackSlugs": [
+        "book-review",
+        "history-culture",
+        "parenting"
+      ],
+      "description": "一键生成成语故事_新版爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "米尤.MU阅读故事@134万粉丝",
+          "handle": "米尤.MU阅读故事"
+        },
+        {
+          "name": "诗言诗语@81万粉丝",
+          "handle": "诗言诗语"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "384d8c4c-bab3-4f73-8994-4698cfec7050",
+      "name": "成语故事",
+      "url": "https://agent.ai-tools.cn/workflow/384d8c4c-bab3-4f73-8994-4698cfec7050",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "历史",
+        "育儿"
+      ],
+      "trackSlugs": [
+        "book-review",
+        "history-culture",
+        "parenting"
+      ],
+      "description": "一键生成成语故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "米尤.MU阅读故事@134万粉丝",
+          "handle": "米尤.MU阅读故事"
+        },
+        {
+          "name": "诗言诗语@81万粉丝",
+          "handle": "诗言诗语"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "9fd3f0ef-a70b-43f0-85bd-b0a764e45b85",
+      "name": "女生心眼子训练",
+      "url": "https://agent.ai-tools.cn/workflow/9fd3f0ef-a70b-43f0-85bd-b0a764e45b85",
+      "category": "视频生成",
+      "tracks": [
+        "情感",
+        "心理学"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成女生心眼子训练爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "女生心眼子训练",
+          "handle": "女生心眼子训练"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "dd32884b-891e-46ed-b92a-ff0bfb5bc043",
+      "name": "老黄历钦天监V2",
+      "url": "https://agent.ai-tools.cn/workflow/dd32884b-891e-46ed-b92a-ff0bfb5bc043",
+      "category": "视频生成",
+      "tracks": [
+        "玄学"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成老黄历钦天监V2爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "老黄历钦天监V2",
+          "handle": "老黄历钦天监V2"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "17596bf1-1c97-47bc-b1ab-cad7f907e83e",
+      "name": "老黄历钦天监",
+      "url": "https://agent.ai-tools.cn/workflow/17596bf1-1c97-47bc-b1ab-cad7f907e83e",
+      "category": "视频生成",
+      "tracks": [
+        "玄学"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成老黄历钦天监爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "老黄历钦天监",
+          "handle": "老黄历钦天监"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "8841de24-f42c-4471-aa2f-6e92a73b71f9",
+      "name": "今日话题-情感类",
+      "url": "https://agent.ai-tools.cn/workflow/8841de24-f42c-4471-aa2f-6e92a73b71f9",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成今日话题-情感类爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "今日话题-情感类",
+          "handle": "今日话题-情感类"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "da08c08b-6edd-4b25-94cd-a3875016df4a",
+      "name": "道教玄学视频",
+      "url": "https://agent.ai-tools.cn/workflow/da08c08b-6edd-4b25-94cd-a3875016df4a",
+      "category": "视频生成",
+      "tracks": [
+        "玄学"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成道教玄学视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "道教玄学视频",
+          "handle": "道教玄学视频"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "3fc6bcd4-da9a-44b9-814d-5af719bdae9c",
+      "name": "三分钟精度一本书",
+      "url": "https://agent.ai-tools.cn/workflow/3fc6bcd4-da9a-44b9-814d-5af719bdae9c",
+      "category": "视频生成",
+      "tracks": [
+        "推书"
+      ],
+      "trackSlugs": [
+        "book-review"
+      ],
+      "description": "一键生成三分钟精度一本书爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "三分钟精度一本书",
+          "handle": "三分钟精度一本书"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "44fe5538-a29b-4cf7-a563-749fc5cff43f",
+      "name": "动物奥运会",
+      "url": "https://agent.ai-tools.cn/workflow/44fe5538-a29b-4cf7-a563-749fc5cff43f",
+      "category": "视频生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成动物奥运会爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "动物奥运会",
+          "handle": "动物奥运会"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "e839cc3a-dd60-4283-9ef8-0d314fb59c56",
+      "name": "微观立体",
+      "url": "https://agent.ai-tools.cn/workflow/e839cc3a-dd60-4283-9ef8-0d314fb59c56",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成微观立体爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "微观立体",
+          "handle": "微观立体"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "3f82d0a4-1fc8-42b3-9ff4-3e8e75803e42",
+      "name": "橘猫",
+      "url": "https://agent.ai-tools.cn/workflow/3f82d0a4-1fc8-42b3-9ff4-3e8e75803e42",
+      "category": "视频生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成橘猫爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "橘猫",
+          "handle": "橘猫"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "3e96c86f-f41e-4842-a975-668e5edbdc2e",
+      "name": "书单分享（铅笔画）",
+      "url": "https://agent.ai-tools.cn/workflow/3e96c86f-f41e-4842-a975-668e5edbdc2e",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "book-review"
+      ],
+      "description": "一键生成书单分享（铅笔画）爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "书单分享（铅笔画）",
+          "handle": "书单分享（铅笔画）"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "db1bf0f5-128f-4f99-ae17-b0af9735dfbb",
+      "name": "毛选开头",
+      "url": "https://agent.ai-tools.cn/workflow/db1bf0f5-128f-4f99-ae17-b0af9735dfbb",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成毛选开头爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "@皮坨加飞jio",
+          "handle": "@皮坨加飞jio"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "c6471420-5d7b-4556-b07d-7ffa74bd98b4",
+      "name": "小人国",
+      "url": "https://agent.ai-tools.cn/workflow/c6471420-5d7b-4556-b07d-7ffa74bd98b4",
+      "category": "视频生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成小人国爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "小人国",
+          "handle": "小人国"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "664dd571-6ae2-45cc-b5bd-b2496c7addc1",
+      "name": "今日语录 滚动特效",
+      "url": "https://agent.ai-tools.cn/workflow/664dd571-6ae2-45cc-b5bd-b2496c7addc1",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成今日语录 滚动特效爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "今日话题",
+          "handle": "今日话题"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "58af06b7-7b63-46f8-9a17-35e5233e0acd",
+      "name": "今日语录",
+      "url": "https://agent.ai-tools.cn/workflow/58af06b7-7b63-46f8-9a17-35e5233e0acd",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成今日语录爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "今日语录",
+          "handle": "今日语录"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "c3b3fdaf-0059-41aa-b70e-1feb6cddafeb",
+      "name": "古风育儿",
+      "url": "https://agent.ai-tools.cn/workflow/c3b3fdaf-0059-41aa-b70e-1feb6cddafeb",
+      "category": "视频生成",
+      "tracks": [
+        "育儿",
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture",
+        "parenting"
+      ],
+      "description": "一键生成古风育儿爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "古风育儿",
+          "handle": "古风育儿"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "721cc22f-bf25-49f0-9902-012fd9871f64",
+      "name": "励志火柴人",
+      "url": "https://agent.ai-tools.cn/workflow/721cc22f-bf25-49f0-9902-012fd9871f64",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "心理学"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成励志火柴人爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "励志火柴人",
+          "handle": "励志火柴人"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "3da6c58b-4a82-4e7d-b658-04c89bd86c7b",
+      "name": "第一人称",
+      "url": "https://agent.ai-tools.cn/workflow/3da6c58b-4a82-4e7d-b658-04c89bd86c7b",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成第一人称爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "第一人称",
+          "handle": "第一人称"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "1d05560b-40ee-4ccc-93d0-fe2ad0374377",
+      "name": "萌宠",
+      "url": "https://agent.ai-tools.cn/workflow/1d05560b-40ee-4ccc-93d0-fe2ad0374377",
+      "category": "视频生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成萌宠爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "萌宠",
+          "handle": "萌宠"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "d44f8e01-3810-4a86-9c00-0abf22ffbf65",
+      "name": "古风诗词育儿",
+      "url": "https://agent.ai-tools.cn/workflow/d44f8e01-3810-4a86-9c00-0abf22ffbf65",
+      "category": "视频生成",
+      "tracks": [
+        "育儿",
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture",
+        "parenting"
+      ],
+      "description": "一键生成古风诗词育儿爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "古风诗词育儿",
+          "handle": "古风诗词育儿"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "2c903abe-1220-49bc-a74b-e07236140d30",
+      "name": "孙子兵法",
+      "url": "https://agent.ai-tools.cn/workflow/2c903abe-1220-49bc-a74b-e07236140d30",
+      "category": "视频生成",
+      "tracks": [
+        "历史",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "history-culture"
+      ],
+      "description": "一键生成孙子兵法爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "孙子兵法",
+          "handle": "孙子兵法"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "4977e547-3f05-44d6-ad2a-0d1db04814d5",
+      "name": "国学",
+      "url": "https://agent.ai-tools.cn/workflow/4977e547-3f05-44d6-ad2a-0d1db04814d5",
+      "category": "视频生成",
+      "tracks": [
+        "玄学",
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成国学爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "国学",
+          "handle": "国学"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "562f8a17-1560-42a0-8630-e4e08a796cff",
+      "name": "sora2音频和视频一致性",
+      "url": "https://agent.ai-tools.cn/workflow/562f8a17-1560-42a0-8630-e4e08a796cff",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成sora2音频和视频一致性爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "人物一致性",
+          "handle": "人物一致性"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "695eb7eb-5ea3-4980-bcfb-835c51a1792b",
+      "name": "灵魂画手",
+      "url": "https://agent.ai-tools.cn/workflow/695eb7eb-5ea3-4980-bcfb-835c51a1792b",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "情感"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成灵魂画手爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "灵魂画手",
+          "handle": "灵魂画手"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "2f3f0cc2-4ace-42fd-885a-eb4cb3575b1e",
+      "name": "小和尚与师傅",
+      "url": "https://agent.ai-tools.cn/workflow/2f3f0cc2-4ace-42fd-885a-eb4cb3575b1e",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成小和尚与师傅爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": true,
+      "benchmarkStyles": [
+        {
+          "name": "雨桐(一心二门)",
+          "handle": "雨桐(一心二门)"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "73efed91-2c80-4006-bed1-bd01f2985ae5",
+      "name": "veo3.1爆炸盒",
+      "url": "https://agent.ai-tools.cn/workflow/73efed91-2c80-4006-bed1-bd01f2985ae5",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成veo3.1爆炸盒爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "爆炸盒",
+          "handle": "爆炸盒"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "9034a9dc-5fa9-489c-a398-f4ae5efbebc9",
+      "name": "veo3.1食材合成食物",
+      "url": "https://agent.ai-tools.cn/workflow/9034a9dc-5fa9-489c-a398-f4ae5efbebc9",
+      "category": "视频生成",
+      "tracks": [
+        "TK"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成veo3.1食材合成食物爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "食材合成",
+          "handle": "食材合成"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "cf6dc188-91a0-413c-b625-cf958207a014",
+      "name": "sora2哲学主义",
+      "url": "https://agent.ai-tools.cn/workflow/cf6dc188-91a0-413c-b625-cf958207a014",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成sora2哲学主义爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "@尼采的胡子",
+          "handle": "@尼采的胡子"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "8e4fe3fc-ec0a-40d1-a4d6-964d74c6825a",
+      "name": "sora2女士大衣",
+      "url": "https://agent.ai-tools.cn/workflow/8e4fe3fc-ec0a-40d1-a4d6-964d74c6825a",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成sora2女士大衣爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "女士大衣",
+          "handle": "女士大衣"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "bca4c57a-f43f-47cb-8701-56021179a8db",
+      "name": "sora2店铺宣传",
+      "url": "https://agent.ai-tools.cn/workflow/bca4c57a-f43f-47cb-8701-56021179a8db",
+      "category": "视频生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成sora2店铺宣传爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "店铺宣传",
+          "handle": "店铺宣传"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "549cd6c7-696f-469f-a938-a08fed5e7047",
+      "name": "sora2创意广告",
+      "url": "https://agent.ai-tools.cn/workflow/549cd6c7-696f-469f-a938-a08fed5e7047",
+      "category": "视频生成",
+      "tracks": [
+        "电商"
+      ],
+      "trackSlugs": [
+        "ecommerce"
+      ],
+      "description": "一键生成sora2创意广告爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "创意广告",
+          "handle": "创意广告"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "ca087319-3563-400d-93d6-41dcbf1ef9d3",
+      "name": "每天学习英语",
+      "url": "https://agent.ai-tools.cn/workflow/ca087319-3563-400d-93d6-41dcbf1ef9d3",
+      "category": "视频生成",
+      "tracks": [
+        "英语"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成每天学习英语爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "每天学习英语",
+          "handle": "每天学习英语"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "c988023a-7bb0-48ab-b79e-549fcab569a7",
+      "name": "像素",
+      "url": "https://agent.ai-tools.cn/workflow/c988023a-7bb0-48ab-b79e-549fcab569a7",
+      "category": "视频生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成像素爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "像素",
+          "handle": "像素"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "788bbbcc-b7f4-4f39-b895-49ac7a39d957",
+      "name": "独居女孩",
+      "url": "https://agent.ai-tools.cn/workflow/788bbbcc-b7f4-4f39-b895-49ac7a39d957",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成独居女孩爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "独居女孩",
+          "handle": "独居女孩"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "cfceded8-e3e5-45a3-b7b9-634f733d01a8",
+      "name": "美女跳舞",
+      "url": "https://agent.ai-tools.cn/workflow/cfceded8-e3e5-45a3-b7b9-634f733d01a8",
+      "category": "视频生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成美女跳舞爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "美女跳舞",
+          "handle": "美女跳舞"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "f397cb6a-93ae-41bd-a2b4-7af1f46c806b",
+      "name": "育儿绘本",
+      "url": "https://agent.ai-tools.cn/workflow/f397cb6a-93ae-41bd-a2b4-7af1f46c806b",
+      "category": "视频生成",
+      "tracks": [
+        "育儿",
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology",
+        "parenting"
+      ],
+      "description": "一键生成育儿绘本爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "育儿绘本",
+          "handle": "育儿绘本"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "6d5a069c-733b-46bd-863f-bb35c2c4a2a5",
+      "name": "英语教学",
+      "url": "https://agent.ai-tools.cn/workflow/6d5a069c-733b-46bd-863f-bb35c2c4a2a5",
+      "category": "视频生成",
+      "tracks": [
+        "英语",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "tiktok-global"
+      ],
+      "description": "一键生成英语教学爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "英语教学",
+          "handle": "英语教学"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "d3b0b6f4-e988-46d1-88a7-2c41d43f2c02",
+      "name": "食材走秀",
+      "url": "https://agent.ai-tools.cn/workflow/d3b0b6f4-e988-46d1-88a7-2c41d43f2c02",
+      "category": "视频生成",
+      "tracks": [
+        "养生"
+      ],
+      "trackSlugs": [
+        "health-wellness"
+      ],
+      "description": "一键生成食材走秀爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "食材走秀",
+          "handle": "食材走秀"
+        }
+      ],
+      "updatedAt": "2026-11-19"
+    },
+    {
+      "id": "73d03c50-4a35-4648-9736-09f2f8657ffc",
+      "name": "童年零食",
+      "url": "https://agent.ai-tools.cn/workflow/73d03c50-4a35-4648-9736-09f2f8657ffc",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology",
+        "health-wellness"
+      ],
+      "description": "一键生成童年零食爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "童年零食",
+          "handle": "童年零食"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "63f6d404-50f0-4716-948a-eaa6a7ccce5c",
+      "name": "城市文旅",
+      "url": "https://agent.ai-tools.cn/workflow/63f6d404-50f0-4716-948a-eaa6a7ccce5c",
+      "category": "视频生成",
+      "tracks": [
+        "历史",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "history-culture"
+      ],
+      "description": "一键生成城市文旅爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "城市文旅",
+          "handle": "城市文旅"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "5843995d-3548-4945-87f0-991d7c7dfe24",
+      "name": "宠物科普",
+      "url": "https://agent.ai-tools.cn/workflow/5843995d-3548-4945-87f0-991d7c7dfe24",
+      "category": "视频生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成宠物科普爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "宠物科普",
+          "handle": "宠物科普"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "d1dde432-a9a1-4934-9ba5-46bb6ef87fc2",
+      "name": "减肥",
+      "url": "https://agent.ai-tools.cn/workflow/d1dde432-a9a1-4934-9ba5-46bb6ef87fc2",
+      "category": "视频生成",
+      "tracks": [
+        "养生"
+      ],
+      "trackSlugs": [
+        "health-wellness"
+      ],
+      "description": "一键生成减肥爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "减肥",
+          "handle": "减肥"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "066fe5d6-e4a9-4fe6-8431-d411a7f7c0a4",
+      "name": "古诗词",
+      "url": "https://agent.ai-tools.cn/workflow/066fe5d6-e4a9-4fe6-8431-d411a7f7c0a4",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "历史"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "history-culture"
+      ],
+      "description": "一键生成古诗词爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "古诗词",
+          "handle": "古诗词"
+        }
+      ],
+      "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "6dda6341-6435-4060-83a0-9870de99b196",
+      "name": "裸眼3D",
+      "url": "https://agent.ai-tools.cn/workflow/6dda6341-6435-4060-83a0-9870de99b196",
+      "category": "视频生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成裸眼3D爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "裸眼3D",
+          "handle": "裸眼3D"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "a3899025-d43e-46c1-8900-df0ffc8a03d2",
+      "name": "律师可爱动漫",
+      "url": "https://agent.ai-tools.cn/workflow/a3899025-d43e-46c1-8900-df0ffc8a03d2",
+      "category": "视频生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成律师可爱动漫爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "律师可爱动漫",
+          "handle": "律师可爱动漫"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "81827407-9d7f-45d6-a356-57b4b5a44be3",
+      "name": "动漫人物进入现实",
+      "url": "https://agent.ai-tools.cn/workflow/81827407-9d7f-45d6-a356-57b4b5a44be3",
+      "category": "视频生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成动漫人物进入现实爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "动漫人物进入现实",
+          "handle": "动漫人物进入现实"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "c1a3f5a3-584e-4252-9797-2f7e9ef66511",
+      "name": "日漫少女",
+      "url": "https://agent.ai-tools.cn/workflow/c1a3f5a3-584e-4252-9797-2f7e9ef66511",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成日漫少女爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "日漫少女",
+          "handle": "日漫少女"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "f0433aac-d488-4174-9a54-d7894197a639",
+      "name": "手绘水彩风格",
+      "url": "https://agent.ai-tools.cn/workflow/f0433aac-d488-4174-9a54-d7894197a639",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "其他"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "storytelling"
+      ],
+      "description": "一键生成手绘水彩风格爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "手绘水彩风格",
+          "handle": "手绘水彩风格"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "09732ae8-f9b1-4eca-a0da-b9a657393690",
+      "name": "减肥大师",
+      "url": "https://agent.ai-tools.cn/workflow/09732ae8-f9b1-4eca-a0da-b9a657393690",
+      "category": "视频生成",
+      "tracks": [
+        "养生"
+      ],
+      "trackSlugs": [
+        "health-wellness"
+      ],
+      "description": "一键生成减肥大师爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "减肥大师",
+          "handle": "减肥大师"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "fdfe19ee-a2f5-4218-a5a2-458569af8aea",
+      "name": "像素认知",
+      "url": "https://agent.ai-tools.cn/workflow/fdfe19ee-a2f5-4218-a5a2-458569af8aea",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成像素认知爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "像素认知",
+          "handle": "像素认知"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "8e503561-d6e5-46b8-8003-3d09aa470b33",
+      "name": "emo风格故事",
+      "url": "https://agent.ai-tools.cn/workflow/8e503561-d6e5-46b8-8003-3d09aa470b33",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成emo风格故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "emo风格故事",
+          "handle": "emo风格故事"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "93ad29ec-14b6-4b2e-9a1f-aaad5e5ca7cb",
+      "name": "烘焙行业获客",
+      "url": "https://agent.ai-tools.cn/workflow/93ad29ec-14b6-4b2e-9a1f-aaad5e5ca7cb",
+      "category": "视频生成",
+      "tracks": [
+        "创业",
+        "养生"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成烘焙行业获客爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "烘焙行业获客",
+          "handle": "烘焙行业获客"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "f88a6738-6ddd-4291-b67d-4d41e6e8cb8f",
+      "name": "TK西班牙语",
+      "url": "https://agent.ai-tools.cn/workflow/f88a6738-6ddd-4291-b67d-4d41e6e8cb8f",
+      "category": "视频生成",
+      "tracks": [
+        "英语"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成TK西班牙语爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "TK西班牙语",
+          "handle": "TK西班牙语"
+        }
+      ],
+      "updatedAt": "2026-11-02"
+    },
+    {
+      "id": "1507b169-ec49-49d5-a3ef-45c422526122",
+      "name": "TK日文",
+      "url": "https://agent.ai-tools.cn/workflow/1507b169-ec49-49d5-a3ef-45c422526122",
+      "category": "视频生成",
+      "tracks": [
+        "英语"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成TK日文爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "TK日文",
+          "handle": "TK日文"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "1c01d668-3d04-405c-900f-9a3b9de8520e",
+      "name": "波普艺术故事",
+      "url": "https://agent.ai-tools.cn/workflow/1c01d668-3d04-405c-900f-9a3b9de8520e",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成波普艺术故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "波普艺术故事",
+          "handle": "波普艺术故事"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "f8b75424-2f97-4e14-9f4b-a6af5709a4b0",
+      "name": "茶艺行业获客",
+      "url": "https://agent.ai-tools.cn/workflow/f8b75424-2f97-4e14-9f4b-a6af5709a4b0",
+      "category": "视频生成",
+      "tracks": [
+        "创业",
+        "养生"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成茶艺行业获客爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "茶艺行业获客",
+          "handle": "茶艺行业获客"
+        }
+      ],
+      "updatedAt": "2026-11-19"
+    },
+    {
+      "id": "3feb43bf-03af-45cd-b519-6e1eac220ab0",
+      "name": "复古风格故事",
+      "url": "https://agent.ai-tools.cn/workflow/3feb43bf-03af-45cd-b519-6e1eac220ab0",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "历史"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "history-culture"
+      ],
+      "description": "一键生成复古风格故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "复古风格故事",
+          "handle": "复古风格故事"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "0b7c8541-050a-4363-bd39-1e876be0377e",
+      "name": "历史故事",
+      "url": "https://agent.ai-tools.cn/workflow/0b7c8541-050a-4363-bd39-1e876be0377e",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成历史故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "历史故事",
+          "handle": "历史故事"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "702902de-340b-489c-a2ca-4fb43c419943",
+      "name": "国学运势",
+      "url": "https://agent.ai-tools.cn/workflow/702902de-340b-489c-a2ca-4fb43c419943",
+      "category": "视频生成",
+      "tracks": [
+        "玄学",
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成国学运势爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "国学运势",
+          "handle": "国学运势"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "5ae60383-856a-4871-b8d1-69afa257bcc4",
+      "name": "激励",
+      "url": "https://agent.ai-tools.cn/workflow/5ae60383-856a-4871-b8d1-69afa257bcc4",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "心理学"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成激励爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "激励",
+          "handle": "激励"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "05b8653b-8a96-463b-9dc3-6963defb00da",
+      "name": "吉卜力风格故事",
+      "url": "https://agent.ai-tools.cn/workflow/05b8653b-8a96-463b-9dc3-6963defb00da",
+      "category": "视频生成",
+      "tracks": [
+        "认知",
+        "情感"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "emotion-psychology"
+      ],
+      "description": "一键生成吉卜力风格故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "吉卜力风格故事",
+          "handle": "吉卜力风格故事"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "deb74774-2dfc-44ed-a336-7282162e2c05",
+      "name": "经济故事",
+      "url": "https://agent.ai-tools.cn/workflow/deb74774-2dfc-44ed-a336-7282162e2c05",
+      "category": "视频生成",
+      "tracks": [
+        "创业",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup"
+      ],
+      "description": "一键生成经济故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "经济故事",
+          "handle": "经济故事"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "a772aba5-fd71-4f4e-b76a-0af545b5044d",
+      "name": "健康行业获客",
+      "url": "https://agent.ai-tools.cn/workflow/a772aba5-fd71-4f4e-b76a-0af545b5044d",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成健康行业获客爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "健康行业获客",
+          "handle": "健康行业获客"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "e3ed411c-5a21-4e8c-b912-fe7ea3fb9f59",
+      "name": "历史人物传记",
+      "url": "https://agent.ai-tools.cn/workflow/e3ed411c-5a21-4e8c-b912-fe7ea3fb9f59",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成历史人物传记爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "历史人物传记",
+          "handle": "历史人物传记"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "6dd2f88e-bb2c-40f8-bcd9-6a3fc9899839",
+      "name": "小说推文",
+      "url": "https://agent.ai-tools.cn/workflow/6dd2f88e-bb2c-40f8-bcd9-6a3fc9899839",
+      "category": "视频生成",
+      "tracks": [
+        "推书",
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology",
+        "book-review"
+      ],
+      "description": "一键生成小说推文爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "小说推文",
+          "handle": "小说推文"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "454516b1-8d1e-4db1-a105-9fd26556caef",
+      "name": "疗愈行业获客",
+      "url": "https://agent.ai-tools.cn/workflow/454516b1-8d1e-4db1-a105-9fd26556caef",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "心理学"
+      ],
+      "trackSlugs": [
+        "emotion-psychology",
+        "health-wellness"
+      ],
+      "description": "一键生成疗愈行业获客爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "疗愈行业获客",
+          "handle": "疗愈行业获客"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "d98dcf50-762b-4182-8955-cd69c031e8c6",
+      "name": "美甲行业",
+      "url": "https://agent.ai-tools.cn/workflow/d98dcf50-762b-4182-8955-cd69c031e8c6",
+      "category": "视频生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成美甲行业爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "美甲行业",
+          "handle": "美甲行业"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "205e2262-ef35-4e2e-bb4d-e044e194eedf",
+      "name": "治愈萌宠",
+      "url": "https://agent.ai-tools.cn/workflow/205e2262-ef35-4e2e-bb4d-e044e194eedf",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成治愈萌宠爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "治愈萌宠",
+          "handle": "治愈萌宠"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "b7e6cb16-11af-4098-b8a9-ef2609b5fefc",
+      "name": "冷笑话",
+      "url": "https://agent.ai-tools.cn/workflow/b7e6cb16-11af-4098-b8a9-ef2609b5fefc",
+      "category": "视频生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成冷笑话爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "冷笑话",
+          "handle": "冷笑话"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "fc609e15-916b-49d7-81f8-b579b3b3d04e",
+      "name": "人物一生",
+      "url": "https://agent.ai-tools.cn/workflow/fc609e15-916b-49d7-81f8-b579b3b3d04e",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成人物一生爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "人物一生",
+          "handle": "人物一生"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "bb0f59a8-6471-48e3-a3bf-b91e476b9251",
+      "name": "摄影行业",
+      "url": "https://agent.ai-tools.cn/workflow/bb0f59a8-6471-48e3-a3bf-b91e476b9251",
+      "category": "视频生成",
+      "tracks": [
+        "创业",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup"
+      ],
+      "description": "一键生成摄影行业爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "摄影行业",
+          "handle": "摄影行业"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "3a1d5daf-0250-40ec-ab5e-5e6a44610a74",
+      "name": "涂鸦艺术风格",
+      "url": "https://agent.ai-tools.cn/workflow/3a1d5daf-0250-40ec-ab5e-5e6a44610a74",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成涂鸦艺术风格爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "涂鸦艺术风格",
+          "handle": "涂鸦艺术风格"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "2bf90a42-0506-4d58-8745-9ad1d7f899df",
+      "name": "谚语故事",
+      "url": "https://agent.ai-tools.cn/workflow/2bf90a42-0506-4d58-8745-9ad1d7f899df",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成谚语故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "谚语故事",
+          "handle": "谚语故事"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "47a87db7-79b4-44d3-94da-d821bf254096",
+      "name": "赛博朋克风格故事",
+      "url": "https://agent.ai-tools.cn/workflow/47a87db7-79b4-44d3-94da-d821bf254096",
+      "category": "视频生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成赛博朋克风格故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "赛博朋克风格故事",
+          "handle": "赛博朋克风格故事"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "c3a1e099-afaf-4a32-adcf-b59d6eebfbb4",
+      "name": "一键制作健身行业视频",
+      "url": "https://agent.ai-tools.cn/workflow/c3a1e099-afaf-4a32-adcf-b59d6eebfbb4",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成健身行业视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一键制作健身行业视频",
+          "handle": "一键制作健身行业视频"
+        }
+      ],
+      "updatedAt": "2026-11-21"
+    },
+    {
+      "id": "1a0f89e3-dc69-49f4-9a8f-175e8f3b7a56",
+      "name": "一键制作宠物图文视频",
+      "url": "https://agent.ai-tools.cn/workflow/1a0f89e3-dc69-49f4-9a8f-175e8f3b7a56",
+      "category": "视频生成",
+      "tracks": [
+        "创业",
+        "其他"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "storytelling"
+      ],
+      "description": "一键生成宠物图文视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一键制作宠物图文视频",
+          "handle": "一键制作宠物图文视频"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "cc05af0f-4f0c-4a1b-a51e-eedf7929ccce",
+      "name": "一键制作教育行业视频",
+      "url": "https://agent.ai-tools.cn/workflow/cc05af0f-4f0c-4a1b-a51e-eedf7929ccce",
+      "category": "视频生成",
+      "tracks": [
+        "育儿",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "parenting"
+      ],
+      "description": "一键生成教育行业视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一键制作教育行业视频",
+          "handle": "一键制作教育行业视频"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "3c312d6c-1844-42e3-8c07-60a140e7e167",
+      "name": "一键制作金融行业视频",
+      "url": "https://agent.ai-tools.cn/workflow/3c312d6c-1844-42e3-8c07-60a140e7e167",
+      "category": "视频生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成金融行业视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一键制作金融行业视频",
+          "handle": "一键制作金融行业视频"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "cdd383d9-290d-499c-93d2-2f8bc2d3d56d",
+      "name": "一键制作旅行行业视频",
+      "url": "https://agent.ai-tools.cn/workflow/cdd383d9-290d-499c-93d2-2f8bc2d3d56d",
+      "category": "视频生成",
+      "tracks": [
+        "历史",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "history-culture"
+      ],
+      "description": "一键生成旅行行业视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一键制作旅行行业视频",
+          "handle": "一键制作旅行行业视频"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "23e5c526-17f3-427b-b67e-ba6f6ee05d56",
+      "name": "一键制作美妆行业视频",
+      "url": "https://agent.ai-tools.cn/workflow/23e5c526-17f3-427b-b67e-ba6f6ee05d56",
+      "category": "视频生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成美妆行业视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一键制作美妆行业视频",
+          "handle": "一键制作美妆行业视频"
+        }
+      ],
+      "updatedAt": "2026-11-12"
+    },
+    {
+      "id": "c9271aa1-3d67-4817-894b-4ccf09022d4b",
+      "name": "一键制作牙医视频",
+      "url": "https://agent.ai-tools.cn/workflow/c9271aa1-3d67-4817-894b-4ccf09022d4b",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成牙医视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一键制作牙医视频",
+          "handle": "一键制作牙医视频"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "e4bd3c85-cb66-4fa9-92fc-aba2423e8917",
+      "name": "一键制作装修建材视频",
+      "url": "https://agent.ai-tools.cn/workflow/e4bd3c85-cb66-4fa9-92fc-aba2423e8917",
+      "category": "视频生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成装修建材视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一键制作装修建材视频",
+          "handle": "一键制作装修建材视频"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "9f76bdcc-b7f4-4797-b962-26d45d4211af",
+      "name": "英语故事",
+      "url": "https://agent.ai-tools.cn/workflow/9f76bdcc-b7f4-4797-b962-26d45d4211af",
+      "category": "视频生成",
+      "tracks": [
+        "英语"
+      ],
+      "trackSlugs": [
+        "tiktok-global"
+      ],
+      "description": "一键生成英语故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "英语故事",
+          "handle": "英语故事"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "8578d3c6-35f9-4088-8282-abbaeaf9195c",
+      "name": "自媒体运营",
+      "url": "https://agent.ai-tools.cn/workflow/8578d3c6-35f9-4088-8282-abbaeaf9195c",
+      "category": "视频生成",
+      "tracks": [
+        "创业",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup"
+      ],
+      "description": "一键生成自媒体运营爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "自媒体运营",
+          "handle": "自媒体运营"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "94469711-0d48-418a-90ae-000c6e7b710e",
+      "name": "9-16故事",
+      "url": "https://agent.ai-tools.cn/workflow/94469711-0d48-418a-90ae-000c6e7b710e",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成9-16故事爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "-16故事",
+          "handle": "-16故事"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "a366478e-eab3-4997-922d-5377d812f545",
+      "name": "电商出图工作流",
+      "url": "https://agent.ai-tools.cn/workflow/a366478e-eab3-4997-922d-5377d812f545",
+      "category": "图文生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成电商出图工作流爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "电商出图工作流",
+          "handle": "电商出图工作流"
+        }
+      ],
+      "updatedAt": "2026-11-11"
+    },
+    {
+      "id": "249f370f-e30f-43b8-ada8-d1dd8c348048",
+      "name": "养生健康批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/249f370f-e30f-43b8-ada8-d1dd8c348048",
+      "category": "图文生成",
+      "tracks": [
+        "养生"
+      ],
+      "trackSlugs": [
+        "health-wellness"
+      ],
+      "description": "一键生成养生健康爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "养生健康批量出图",
+          "handle": "养生健康批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "9d7bf512-1961-4984-be5d-bc0d12a4e404",
+      "name": "国学运势历史行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/9d7bf512-1961-4984-be5d-bc0d12a4e404",
+      "category": "图文生成",
+      "tracks": [
+        "玄学",
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成国学运势历史行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "国学运势历史行业批量出图",
+          "handle": "国学运势历史行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "d4eb67fb-f491-4181-8b96-95ded2a14c20",
+      "name": "宠物批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/d4eb67fb-f491-4181-8b96-95ded2a14c20",
+      "category": "图文生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成宠物爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "宠物批量出图",
+          "handle": "宠物批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "f1490386-2a82-4001-b784-d57385633727",
+      "name": "清醒奶奶批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/f1490386-2a82-4001-b784-d57385633727",
+      "category": "图文生成",
+      "tracks": [
+        "心理学",
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成清醒奶奶爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "清醒奶奶批量出图",
+          "handle": "清醒奶奶批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "f2d9b4f7-1cb9-4624-87b8-7b76225cbf64",
+      "name": "科学家传记批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/f2d9b4f7-1cb9-4624-87b8-7b76225cbf64",
+      "category": "图文生成",
+      "tracks": [
+        "历史",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "history-culture"
+      ],
+      "description": "一键生成科学家传记爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "科学家传记批量出图",
+          "handle": "科学家传记批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "c405170e-5afb-40d8-b2b4-9314a93c0be4",
+      "name": "教育行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/c405170e-5afb-40d8-b2b4-9314a93c0be4",
+      "category": "图文生成",
+      "tracks": [
+        "育儿",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "parenting"
+      ],
+      "description": "一键生成教育行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "教育行业批量出图",
+          "handle": "教育行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "942af1a8-79fe-489b-bd44-73c4e8fcae3a",
+      "name": "艺术巨型手办批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/942af1a8-79fe-489b-bd44-73c4e8fcae3a",
+      "category": "图文生成",
+      "tracks": [
+        "其他"
+      ],
+      "trackSlugs": [
+        "storytelling"
+      ],
+      "description": "一键生成艺术巨型手办爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "艺术巨型手办批量出图",
+          "handle": "艺术巨型手办批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "c87409a5-9974-4b88-8096-e7406fe148e0",
+      "name": "悲伤男人批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/c87409a5-9974-4b88-8096-e7406fe148e0",
+      "category": "图文生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成悲伤男人爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "悲伤男人批量出图",
+          "handle": "悲伤男人批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "8c8b76c0-ea2f-43c6-9f51-21f8d0c187bd",
+      "name": "成语故事图批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/8c8b76c0-ea2f-43c6-9f51-21f8d0c187bd",
+      "category": "图文生成",
+      "tracks": [
+        "认知",
+        "历史"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "history-culture"
+      ],
+      "description": "一键生成成语故事图爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "成语故事图批量出图",
+          "handle": "成语故事图批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "35064da9-5603-4c5c-abd9-b34f8a8b4913",
+      "name": "历史行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/35064da9-5603-4c5c-abd9-b34f8a8b4913",
+      "category": "图文生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成历史行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "历史行业批量出图",
+          "handle": "历史行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "e255211c-a84f-4c02-8df4-5db58e1e2cf8",
+      "name": "美妆行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/e255211c-a84f-4c02-8df4-5db58e1e2cf8",
+      "category": "图文生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成美妆行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "美妆行业批量出图",
+          "handle": "美妆行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "ed1dc3d2-3076-47c1-9b18-b55d019ca5e5",
+      "name": "烘焙师批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/ed1dc3d2-3076-47c1-9b18-b55d019ca5e5",
+      "category": "图文生成",
+      "tracks": [
+        "创业",
+        "养生"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成烘焙师爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "烘焙师批量出图",
+          "handle": "烘焙师批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "a3423499-a414-4cef-ac6f-ec8b43824289",
+      "name": "电影推荐官行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/a3423499-a414-4cef-ac6f-ec8b43824289",
+      "category": "图文生成",
+      "tracks": [
+        "推书",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "book-review"
+      ],
+      "description": "一键生成电影推荐官行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "电影推荐官行业批量出图",
+          "handle": "电影推荐官行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "c5dceed6-5b48-406a-a6cc-f779c22c062c",
+      "name": "冷笑话高手批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/c5dceed6-5b48-406a-a6cc-f779c22c062c",
+      "category": "图文生成",
+      "tracks": [
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成冷笑话高手爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "冷笑话高手批量出图",
+          "handle": "冷笑话高手批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "64d4c91e-7613-4ba1-baef-d81b0d1434ba",
+      "name": "咖啡师批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/64d4c91e-7613-4ba1-baef-d81b0d1434ba",
+      "category": "图文生成",
+      "tracks": [
+        "创业",
+        "养生"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成咖啡师爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "咖啡师批量出图",
+          "handle": "咖啡师批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-12"
+    },
+    {
+      "id": "c75264c4-28fe-4f1e-a609-a84162d31e61",
+      "name": "金融批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/c75264c4-28fe-4f1e-a609-a84162d31e61",
+      "category": "图文生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成金融爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "金融批量出图",
+          "handle": "金融批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-11"
+    },
+    {
+      "id": "019bcf0b-2024-4a37-b42b-16d53de2dd99",
+      "name": "名人名片批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/019bcf0b-2024-4a37-b42b-16d53de2dd99",
+      "category": "图文生成",
+      "tracks": [
+        "历史",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "history-culture"
+      ],
+      "description": "一键生成名人名片爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "名人名片批量出图",
+          "handle": "名人名片批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "eb9336ef-be78-474f-b252-4619e5ebbbb9",
+      "name": "美食批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/eb9336ef-be78-474f-b252-4619e5ebbbb9",
+      "category": "图文生成",
+      "tracks": [
+        "养生",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成美食爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "美食批量出图",
+          "handle": "美食批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "e38fa74c-3f0d-4217-ac43-aecfe9ba14ce",
+      "name": "牙医美白师批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/e38fa74c-3f0d-4217-ac43-aecfe9ba14ce",
+      "category": "图文生成",
+      "tracks": [
+        "养生",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成牙医美白师爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "牙医美白师批量出图",
+          "handle": "牙医美白师批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "1a96dc3d-2240-4b12-a2a1-bf80506ac971",
+      "name": "旅行行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/1a96dc3d-2240-4b12-a2a1-bf80506ac971",
+      "category": "图文生成",
+      "tracks": [
+        "历史",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "history-culture"
+      ],
+      "description": "一键生成旅行行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "旅行行业批量出图",
+          "handle": "旅行行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-11"
+    },
+    {
+      "id": "73f69582-0c72-4dbe-b5b7-4d941ed80a14",
+      "name": "律师行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/73f69582-0c72-4dbe-b5b7-4d941ed80a14",
+      "category": "图文生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成律师行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "律师行业批量出图",
+          "handle": "律师行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "121c62cb-4bd2-4021-b878-33dfe9f5093b",
+      "name": "大健康赛道图文",
+      "url": "https://agent.ai-tools.cn/workflow/121c62cb-4bd2-4021-b878-33dfe9f5093b",
+      "category": "图文生成",
+      "tracks": [
+        "养生",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成大健康赛道图文爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "大健康赛道图文",
+          "handle": "大健康赛道图文"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "1d74862f-372a-43de-b873-b59bb82f67e1",
+      "name": "装修行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/1d74862f-372a-43de-b873-b59bb82f67e1",
+      "category": "图文生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成装修行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "装修行业批量出图",
+          "handle": "装修行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "abc69c38-fb8d-4d73-921e-8c33605bff64",
+      "name": "菜名自动讲解",
+      "url": "https://agent.ai-tools.cn/workflow/abc69c38-fb8d-4d73-921e-8c33605bff64",
+      "category": "图文生成",
+      "tracks": [
+        "养生",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "health-wellness"
+      ],
+      "description": "一键生成菜名自动讲解爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "菜名自动讲解",
+          "handle": "菜名自动讲解"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "7ed6c93c-d51f-45ac-bee2-1d65e34a7ab0",
+      "name": "美甲行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/7ed6c93c-d51f-45ac-bee2-1d65e34a7ab0",
+      "category": "图文生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成美甲行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "美甲行业批量出图",
+          "handle": "美甲行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "5779b217-5bb1-4533-b2ed-b91b9fefb62f",
+      "name": "明星传记批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/5779b217-5bb1-4533-b2ed-b91b9fefb62f",
+      "category": "图文生成",
+      "tracks": [
+        "历史",
+        "情感"
+      ],
+      "trackSlugs": [
+        "emotion-psychology",
+        "history-culture"
+      ],
+      "description": "一键生成明星传记爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "明星传记批量出图",
+          "handle": "明星传记批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "a9a7b918-7433-4303-b158-d8b6ca8004ba",
+      "name": "体重管理师批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/a9a7b918-7433-4303-b158-d8b6ca8004ba",
+      "category": "图文生成",
+      "tracks": [
+        "养生",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成体重管理师爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "体重管理师批量出图",
+          "handle": "体重管理师批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "dfec74cf-b0aa-421c-ad62-3e243a4aebf2",
+      "name": "暖心海报批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/dfec74cf-b0aa-421c-ad62-3e243a4aebf2",
+      "category": "图文生成",
+      "tracks": [
+        "情感",
+        "心理学"
+      ],
+      "trackSlugs": [
+        "emotion-psychology"
+      ],
+      "description": "一键生成暖心海报爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "暖心海报批量出图",
+          "handle": "暖心海报批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "9da65473-31d2-4b30-ab45-aa5f9b57aaea",
+      "name": "书籍推荐官行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/9da65473-31d2-4b30-ab45-aa5f9b57aaea",
+      "category": "图文生成",
+      "tracks": [
+        "推书",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "book-review"
+      ],
+      "description": "一键生成书籍推荐官行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "书籍推荐官行业批量出图",
+          "handle": "书籍推荐官行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "9a8023a8-d71f-41a9-ab49-2b139dab1d0f",
+      "name": "谚语故事图批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/9a8023a8-d71f-41a9-ab49-2b139dab1d0f",
+      "category": "图文生成",
+      "tracks": [
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition"
+      ],
+      "description": "一键生成谚语故事图爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "谚语故事图批量出图",
+          "handle": "谚语故事图批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "f07b835d-81ab-4191-81f9-362f005d854c",
+      "name": "园艺设计师出图",
+      "url": "https://agent.ai-tools.cn/workflow/f07b835d-81ab-4191-81f9-362f005d854c",
+      "category": "图文生成",
+      "tracks": [
+        "养生",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成园艺设计师出图爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "园艺设计师出图",
+          "handle": "园艺设计师出图"
+        }
+      ],
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "72ef513e-ab81-4861-b0c4-e439e9f0d30a",
+      "name": "职场规划师批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/72ef513e-ab81-4861-b0c4-e439e9f0d30a",
+      "category": "图文生成",
+      "tracks": [
+        "认知",
+        "创业"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup"
+      ],
+      "description": "一键生成职场规划师爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "职场规划师批量出图",
+          "handle": "职场规划师批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "0e2ab0f9-96aa-4318-b4a7-ee97cc401a5f",
+      "name": "电影推荐官行业批量出图",
+      "url": "https://agent.ai-tools.cn/workflow/0e2ab0f9-96aa-4318-b4a7-ee97cc401a5f",
+      "category": "图文生成",
+      "tracks": [
+        "推书",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "book-review"
+      ],
+      "description": "一键生成电影推荐官行业爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "电影推荐官行业批量出图",
+          "handle": "电影推荐官行业批量出图"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "9249e798-621e-42c6-bd82-737f01660e3e",
+      "name": "职场漫画",
+      "url": "https://agent.ai-tools.cn/workflow/9249e798-621e-42c6-bd82-737f01660e3e",
+      "category": "视频生成",
+      "tracks": [
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup"
+      ],
+      "description": "一键生成职场漫画爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "职场漫画",
+          "handle": "职场漫画"
+        }
+      ],
+      "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "d1120fd9-9a5e-48af-b8bf-704c69d344a1",
+      "name": "自媒体运营出图",
+      "url": "https://agent.ai-tools.cn/workflow/d1120fd9-9a5e-48af-b8bf-704c69d344a1",
+      "category": "图文生成",
+      "tracks": [
+        "创业",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "business-startup"
+      ],
+      "description": "一键生成自媒体运营出图爆款图文",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "自媒体运营出图",
+          "handle": "自媒体运营出图"
+        }
+      ],
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "dd23c361-a8e7-43e2-ab0d-80c8b8437d6a",
+      "name": "一键制作美食行业视频",
+      "url": "https://agent.ai-tools.cn/workflow/dd23c361-a8e7-43e2-ab0d-80c8b8437d6a",
+      "category": "视频生成",
+      "tracks": [
+        "养生",
+        "创业"
+      ],
+      "trackSlugs": [
+        "business-startup",
+        "health-wellness"
+      ],
+      "description": "一键生成美食行业视频爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "一键制作美食行业视频",
+          "handle": "一键制作美食行业视频"
+        }
+      ],
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "f9eeefb0-640c-43bd-b142-d86e201aa93f",
+      "name": "人物雕像",
+      "url": "https://agent.ai-tools.cn/workflow/f9eeefb0-640c-43bd-b142-d86e201aa93f",
+      "category": "视频生成",
+      "tracks": [
+        "历史",
+        "认知"
+      ],
+      "trackSlugs": [
+        "cognition",
+        "history-culture"
+      ],
+      "description": "一键生成人物雕像爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "人物雕像",
+          "handle": "人物雕像"
+        }
+      ],
+      "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "fba9fb59-a3f3-44cf-a9c0-98170409faf2",
+      "name": "历史故事卡通",
+      "url": "https://agent.ai-tools.cn/workflow/fba9fb59-a3f3-44cf-a9c0-98170409faf2",
+      "category": "视频生成",
+      "tracks": [
+        "历史"
+      ],
+      "trackSlugs": [
+        "history-culture"
+      ],
+      "description": "一键生成历史故事卡通爆款短视频",
+      "priceCny": 49.9,
+      "monetizationType": "paid_svip_free",
+      "hot": false,
+      "benchmarkStyles": [
+        {
+          "name": "历史故事卡通",
+          "handle": "历史故事卡通"
+        }
+      ],
+      "updatedAt": "2026-11-25"
+    }
+  ]
+}

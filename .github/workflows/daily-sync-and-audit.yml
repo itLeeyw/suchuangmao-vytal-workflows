@@ -1,0 +1,34 @@
+name: Daily Catalog Sync, GEO Audit & IndexNow Push
+
+on:
+  schedule:
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync live workflows, run multi-crawler GEO audit & push IndexNow
+        run: node scripts/sync-and-audit.mjs --submit-indexnow
+
+      - name: Commit updated catalog & audit report if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md catalog/ audit/
+            git commit -m "chore(catalog): sync live 速创猫Vytal workflows and GEO audit"
+            git push
+          else
+            echo "No changes to commit."
+          fi
