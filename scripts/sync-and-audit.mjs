@@ -37,6 +37,7 @@ const CRAWLERS = [
   ['Bingbot', 'Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)'],
   ['Baiduspider', 'Mozilla/5.0 (compatible; Baiduspider/2.0; +http://www.baidu.com/search/spider.html)'],
   ['Sogou', 'Sogou web spider/4.0(+http://www.sogou.com/docs/help/webmasters.htm#07)'],
+  ['360Spider', 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36; 360Spider'],
 ]
 
 const parseTracks = (raw) =>
@@ -73,6 +74,8 @@ const escapeCell = (s) =>
     .replace(/\|/g, '\\|')
     .replace(/\[/g, '\\[')
     .replace(/\]/g, '\\]')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
     .trim()
 
 function formatPriceCell(wf) {
@@ -261,6 +264,14 @@ ${featuredRows}
   fs.writeFileSync(path.join(ROOT, 'README.md'), readme, 'utf8')
 }
 
+function extractXmlLocs(xml) {
+  return Array.from(String(xml || '').matchAll(/<loc>([^<]+)<\/loc>/gi)).map((m) => m[1].trim()).filter(Boolean)
+}
+
+function hasValidSecHeaders(r) {
+  return Boolean(r.hsts) && r.nosniff.toLowerCase() === 'nosniff' && r.frameOptions.toUpperCase() === 'SAMEORIGIN'
+}
+
 async function safeFetch(url, ua) {
   try {
     const res = await fetch(url, {
@@ -275,10 +286,11 @@ async function safeFetch(url, ua) {
       contentType: res.headers.get('content-type') || '',
       hsts: res.headers.get('strict-transport-security') || '',
       nosniff: res.headers.get('x-content-type-options') || '',
+      frameOptions: res.headers.get('x-frame-options') || '',
       body,
     }
   } catch (err) {
-    return { ok: false, status: 0, contentType: '', hsts: '', nosniff: '', body: '', error: err.message }
+    return { ok: false, status: 0, contentType: '', hsts: '', nosniff: '', frameOptions: '', body: '', error: err.message }
   }
 }
 
@@ -293,22 +305,22 @@ async function runLiveAudit(workflows) {
     for (const p of paths) {
       const r = await safeFetch(`${SITE_URL}${p}`, ua)
       if (r.status !== 200) fails.push(`${p}:${r.status || 'ERR'}`)
-      else if (!r.hsts || r.nosniff.toLowerCase() !== 'nosniff') fails.push(`${p}:missing-sec-headers`)
+      else if (!hasValidSecHeaders(r)) fails.push(`${p}:missing-sec-headers`)
     }
     checks.push({
       id: `crawler:${label}`,
       ok: fails.length === 0,
-      detail: fails.length ? fails.join(', ') : `${paths.length} routes HTTP 200 + HSTS/nosniff`,
+      detail: fails.length ? fails.join(', ') : `${paths.length} routes HTTP 200 + security headers`,
     })
   }
 
+  let liveCatalogTotal = -1
   const assets = [
     ['/ai-site-manifest.json', 'application/json'],
     ['/.well-known/ai-discovery.json', 'application/json'],
     ['/workflows-catalog.json', 'application/json'],
     ['/llms-workflows.txt', 'text/plain'],
-    ['/sitemap-index.xml', 'application/xml'],
-    ['/sitemap-tracks.xml', 'application/xml'],
+    ['/robots.txt', 'text/plain'],
     [`/${INDEXNOW_KEY}.txt`, 'text/plain'],
   ]
   for (const [p, expectedMime] of assets) {
@@ -318,23 +330,81 @@ async function runLiveAudit(workflows) {
     if (!r.contentType.toLowerCase().includes(expectedMime) || !r.contentType.toLowerCase().includes('utf-8')) {
       problems.push(`Content-Type=${r.contentType || 'missing'}`)
     }
-    if (!r.hsts || r.nosniff.toLowerCase() !== 'nosniff') problems.push('missing-sec-headers')
+    if (!hasValidSecHeaders(r)) problems.push('missing-sec-headers')
     if (expectedMime === 'application/json') {
       try {
-        JSON.parse(r.body)
+        const parsed = JSON.parse(r.body)
+        if (p === '/workflows-catalog.json') liveCatalogTotal = Number(parsed?.totalWorkflows ?? parsed?.workflows?.length ?? -1)
       } catch {
         problems.push('invalid-json')
       }
     }
-    if (p === `/${INDEXNOW_KEY}.txt` && r.body.trim() !== INDEXNOW_KEY) {
-      problems.push('indexnow-key-mismatch')
+    if (p === `/${INDEXNOW_KEY}.txt` && r.body.trim() !== INDEXNOW_KEY) problems.push('indexnow-key-mismatch')
+    if (p === '/robots.txt') {
+      const badAgents = r.body
+        .split(/\r?\n/)
+        .map((line) => line.match(/^\s*User-agent:\s*(.+?)\s*$/i)?.[1])
+        .filter((ua) => ua && !/^(?:\*|[A-Za-z0-9_-]+)$/.test(ua))
+      if (badAgents.length) problems.push(`invalid-ua:${badAgents.slice(0, 3).join(',')}`)
+      if (!r.body.includes(`Sitemap: ${SITE_URL}/sitemap-index.xml`)) problems.push('missing-sitemap-index')
     }
-    checks.push({
-      id: `asset:${p}`,
-      ok: problems.length === 0,
-      detail: problems.length ? problems.join('; ') : `HTTP 200 (${r.contentType})`,
-    })
+    checks.push({ id: `asset:${p}`, ok: problems.length === 0, detail: problems.length ? problems.join('; ') : `HTTP 200 (${r.contentType})` })
   }
+
+  const indexRes = await safeFetch(`${SITE_URL}/sitemap-index.xml`, 'OAI-SearchBot/1.0')
+  const childSitemapUrls = indexRes.status === 200 ? extractXmlLocs(indexRes.body) : []
+  const indexProblems = []
+  if (indexRes.status !== 200) indexProblems.push(`HTTP ${indexRes.status || 'ERR'}`)
+  if (!indexRes.contentType.toLowerCase().includes('application/xml') || !indexRes.contentType.toLowerCase().includes('utf-8')) {
+    indexProblems.push(`Content-Type=${indexRes.contentType || 'missing'}`)
+  }
+  if (!hasValidSecHeaders(indexRes)) indexProblems.push('missing-sec-headers')
+  if (!childSitemapUrls.length) indexProblems.push('empty-sitemap-index')
+  checks.push({
+    id: 'sitemap:/sitemap-index.xml',
+    ok: indexProblems.length === 0,
+    detail: indexProblems.length ? indexProblems.join('; ') : `HTTP 200 (${childSitemapUrls.length} child sitemaps)`,
+  })
+
+  const seenUrls = new Map()
+  const dupUrls = []
+  let sitemapWorkflowCount = 0
+  for (const childUrl of childSitemapUrls) {
+    const childPath = childUrl.startsWith(SITE_URL) ? childUrl.slice(SITE_URL.length) : childUrl
+    const r = await safeFetch(childUrl, 'OAI-SearchBot/1.0')
+    const locs = r.status === 200 ? extractXmlLocs(r.body) : []
+    const probs = []
+    if (r.status !== 200) probs.push(`HTTP ${r.status || 'ERR'}`)
+    if (!r.contentType.toLowerCase().includes('application/xml') || !r.contentType.toLowerCase().includes('utf-8')) {
+      probs.push(`Content-Type=${r.contentType || 'missing'}`)
+    }
+    if (!hasValidSecHeaders(r)) probs.push('missing-sec-headers')
+    if (!r.body.includes('<urlset') || !r.body.includes('</urlset>')) probs.push('invalid-urlset')
+    if (locs.length === 0) probs.push('empty-urlset(0-urls)')
+    for (const loc of locs) {
+      if (seenUrls.has(loc)) dupUrls.push(`${loc} (${seenUrls.get(loc)} & ${childPath})`)
+      else seenUrls.set(loc, childPath)
+      if (loc.startsWith(`${SITE_URL}/workflow/`)) sitemapWorkflowCount += 1
+    }
+    checks.push({ id: `sitemap:${childPath}`, ok: probs.length === 0, detail: probs.length ? probs.join('; ') : `HTTP 200 (${locs.length} urls)` })
+  }
+
+  checks.push({
+    id: 'sitemap:uniqueness',
+    ok: seenUrls.size > 0 && dupUrls.length === 0,
+    detail:
+      seenUrls.size === 0
+        ? 'no URLs collected from child sitemaps'
+        : dupUrls.length
+          ? `duplicate URLs: ${dupUrls.slice(0, 3).join('; ')}`
+          : `${seenUrls.size} unique URLs across all sitemaps`,
+  })
+  const driftOk = liveCatalogTotal === workflows.length && sitemapWorkflowCount === workflows.length
+  checks.push({
+    id: 'freshness:drift',
+    ok: driftOk,
+    detail: `API=${workflows.length}, catalog=${liveCatalogTotal}, sitemap-workflows=${sitemapWorkflowCount}`,
+  })
 
   if (sampleId) {
     const r = await safeFetch(`${SITE_URL}/workflow/${sampleId}`, 'OAI-SearchBot/1.0')
@@ -365,31 +435,18 @@ ${checks.map((c) => `| \`${c.id}\` | ${c.ok ? '✅ PASS' : '❌ FAIL'} | ${escap
 `
   fs.mkdirSync(path.join(ROOT, 'audit'), { recursive: true })
   fs.writeFileSync(path.join(ROOT, 'audit/latest-report.md'), report, 'utf8')
-  if (process.env.GITHUB_STEP_SUMMARY) {
-    fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${report}\n`, 'utf8')
-  }
-  return { score, passed, total: checks.length }
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${report}\n`, 'utf8')
+  return { score, passed, total: checks.length, liveSitemapUrls: Array.from(seenUrls.keys()) }
 }
 
-async function submitIndexNow(workflows) {
+async function submitIndexNow(urls) {
   const host = new URL(SITE_URL).host
-  const urls = Array.from(
-    new Set([
-      `${SITE_URL}/`,
-      `${SITE_URL}/about`,
-      `${SITE_URL}/tracks`,
-      `${SITE_URL}/jyxzs`,
-      `${SITE_URL}/jyxzs/qy`,
-      `${SITE_URL}/video-workflow-skill`,
-      `${SITE_URL}/video-workflow-skill/api`,
-      ...TRACK_META.map((t) => `${SITE_URL}/tracks/${t.slug}`),
-      ...workflows.map((w) => w.url),
-    ]),
-  )
   const batchSize = 10000
-  let anyAccepted = false
+  let allBatchesOk = urls.length > 0
   for (let i = 0; i < urls.length; i += batchSize) {
-    const payload = { host, key: INDEXNOW_KEY, keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`, urlList: urls.slice(i, i + batchSize) }
+    const batch = urls.slice(i, i + batchSize)
+    const payload = { host, key: INDEXNOW_KEY, keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`, urlList: batch }
+    let batchAccepted = false
     for (const endpoint of ['https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow']) {
       try {
         const res = await fetch(endpoint, {
@@ -399,14 +456,83 @@ async function submitIndexNow(workflows) {
           body: JSON.stringify(payload),
         })
         const ok = res.status === 200 || res.status === 202
-        if (ok) anyAccepted = true
-        console.log(`IndexNow ${endpoint} → HTTP ${res.status} (${payload.urlList.length} urls)`)
+        if (ok) batchAccepted = true
+        console.log(`IndexNow ${endpoint} → HTTP ${res.status} (${batch.length} urls)`)
       } catch (err) {
         console.warn(`IndexNow ${endpoint} failed: ${err.message}`)
       }
     }
+    if (!batchAccepted) allBatchesOk = false
   }
-  return anyAccepted
+  return allBatchesOk
+}
+
+async function submitBaidu(urls) {
+  const token = (process.env.BAIDU_PUSH_TOKEN || '').trim()
+  if (!token) return { skipped: true, ok: true }
+  const baiduSite = ((process.env.BAIDU_PUSH_SITE || '').trim() || SITE_URL).replace(/\/$/, '')
+  if (!/^https?:\/\/[a-zA-Z0-9.-]+(?::\d+)?$/.test(baiduSite)) {
+    console.error(`Invalid BAIDU_PUSH_SITE: ${baiduSite}`)
+    return { skipped: false, ok: false }
+  }
+  const endpoint = `http://data.zz.baidu.com/urls?site=${baiduSite}&token=${encodeURIComponent(token)}`
+  let allOk = urls.length > 0
+  for (let i = 0; i < urls.length; i += 2000) {
+    const batch = urls.slice(i, i + 2000)
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
+        headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+        body: batch.join('\n'),
+      })
+      const text = await res.text()
+      let parsed = null
+      try { parsed = JSON.parse(text) } catch {}
+      const hasRejectedSite = Array.isArray(parsed?.not_same_site) && parsed.not_same_site.length > 0
+      const batchOk =
+        res.ok &&
+        parsed !== null &&
+        !parsed.error &&
+        !hasRejectedSite &&
+        (Number(parsed.success || 0) > 0 || parsed.remain === 0)
+      if (!batchOk) allOk = false
+      console.log(`Baidu Push → HTTP ${res.status} (${batch.length} urls): ${text.slice(0, 180)}`)
+    } catch (err) {
+      allOk = false
+      console.warn(`Baidu Push failed: ${err.message}`)
+    }
+  }
+  return { skipped: false, ok: allOk }
+}
+
+async function submitBingWebmaster(urls) {
+  const apiKey = (process.env.BING_WEBMASTER_API_KEY || '').trim()
+  if (!apiKey) return { skipped: true, ok: true }
+  const siteUrl = (process.env.BING_WEBMASTER_SITE_URL || '').trim() || SITE_URL
+  const endpoint = `https://ssl.bing.com/webmaster/api.svc/json/SubmitUrlbatch?apikey=${encodeURIComponent(apiKey)}`
+  let allOk = urls.length > 0
+  for (let i = 0; i < urls.length; i += 500) {
+    const batch = urls.slice(i, i + 500)
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify({ siteUrl, urlList: batch }),
+      })
+      const text = await res.text()
+      let parsed = null
+      try { parsed = JSON.parse(text) } catch {}
+      const batchOk = res.ok && parsed !== null && !parsed.ErrorCode
+      if (!batchOk) allOk = false
+      console.log(`Bing Webmaster API → HTTP ${res.status} (${batch.length} urls): ${text.slice(0, 180)}`)
+    } catch (err) {
+      allOk = false
+      console.warn(`Bing Webmaster API failed: ${err.message}`)
+    }
+  }
+  return { skipped: false, ok: allOk }
 }
 
 async function main() {
@@ -427,12 +553,16 @@ async function main() {
   const audit = await runLiveAudit(workflows)
   console.log(`Audit score: ${audit.score}/100 (${audit.passed}/${audit.total})`)
 
-  let indexNowOk = true
+  let pushOk = true
   if (process.argv.includes('--submit-indexnow')) {
-    indexNowOk = await submitIndexNow(workflows)
+    const pushUrls = audit.liveSitemapUrls.length ? audit.liveSitemapUrls : workflows.map((w) => w.url)
+    const indexNowOk = await submitIndexNow(pushUrls)
+    const baiduRes = await submitBaidu(pushUrls)
+    const bingRes = await submitBingWebmaster(pushUrls)
+    pushOk = indexNowOk && baiduRes.ok && bingRes.ok
   }
 
-  if (process.argv.includes('--strict') && (audit.score < 100 || !indexNowOk)) {
+  if (process.argv.includes('--strict') && (audit.score < 100 || !pushOk)) {
     process.exit(1)
   }
 }

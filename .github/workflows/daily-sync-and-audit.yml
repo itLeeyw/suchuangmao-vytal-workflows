@@ -25,9 +25,14 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Sync live workflows, run multi-crawler GEO audit & push IndexNow
+      - name: Sync live workflows, run multi-crawler GEO audit & push search engines
         id: sync
         continue-on-error: true
+        env:
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
+          BAIDU_PUSH_SITE: ${{ vars.BAIDU_PUSH_SITE }}
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+          BING_WEBMASTER_SITE_URL: ${{ vars.BING_WEBMASTER_SITE_URL }}
         run: node scripts/sync-and-audit.mjs --submit-indexnow --strict
 
       - name: Commit updated catalog & audit report if changed
