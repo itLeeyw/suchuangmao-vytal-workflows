@@ -1,4 +1,4 @@
-# 速创猫Vytal · 故事号、AI 动画与音乐 MV AI 视频画布工作流（22 条）
+# 速创猫Vytal · 故事号、AI 动画与音乐 MV AI 视频画布工作流（23 条）
 
 > 官方专题页：https://agent.ai-tools.cn/tracks/storytelling · 官网主页：https://agent.ai-tools.cn/
 
@@ -6,6 +6,7 @@
 
 | 工作流名称（直达体验） | 配方简介 | 参考视听风格 | 获取方式 |
 | --- | --- | --- | --- |
+| [档案科普](https://agent.ai-tools.cn/workflow/5a780f5e-8b00-44cc-9082-96d48be34ff0) | 一键生成档案科普爆款短视频，适合法律、故事、商业、知识科普等赛道 | 非正常档案 / 大案科普频道 | SVIP 免费 / ¥199 |
 | [S193视频工作流：人生副本](https://agent.ai-tools.cn/workflow/b8f9dd11-262d-4a99-9e52-66d3ba560564) | 人生副本，体验一万种人生。面向 8-9 分钟人生体验、社会观察、第一视角故事、职业处境和消费警示类长口播视频 | 赛博夫子 / 百变人生 | SVIP 免费 / ¥199 |
 | [动态漫 Banana2 一致性角色分镜图文](https://agent.ai-tools.cn/workflow/68ae9264-a6fa-4595-9eb3-ac78fea87e14) | 一键生成动态漫 Banana2 一致性角色分镜图文，适合角色设定、漫画分镜、故事号配图和动态漫前期视觉素材。 | 动态漫 Banana2 一致性角色分镜图文 | SVIP 免费 / ¥49.9 |
 | [小红书旅行规划手绘图文](https://agent.ai-tools.cn/workflow/bbeb61fd-8f87-4bf2-b5d3-2903cbd391db) | 一键生成小红书旅行规划手绘图文，适合旅游攻略、城市路线、景点规划、旅行种草和小红书图文内容。 | 小红书旅行规划手绘图文 | SVIP 免费 / ¥49.9 |
