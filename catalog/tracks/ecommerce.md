@@ -6,7 +6,7 @@
 
 | 工作流名称（直达体验） | 配方简介 | 参考视听风格 | 获取方式 |
 | --- | --- | --- | --- |
-| [治愈系宠物科普带货](https://agent.ai-tools.cn/workflow/19e4ed22-11d9-40dc-99ed-d16163c1f15e) | 一键生成治愈系宠物科普带货短视频 | 毛孩养护官-KOKO / 毛孩养护官-多啦 | SVIP 免费 / ¥199 |
+| [治愈系宠物科普带货（支持中途插商品）](https://agent.ai-tools.cn/workflow/19e4ed22-11d9-40dc-99ed-d16163c1f15e) | 一键生成治愈系宠物科普带货短视频 | 毛孩养护官-KOKO / 毛孩养护官-多啦 | SVIP 免费 / ¥199 |
 | [技术分享/卖课/搞钱副业](https://agent.ai-tools.cn/workflow/3896d7ea-1bc4-41a8-b671-08617b7d6108) | 一键生成技术分享/卖课/搞钱副业爆款短视频 | 王先生 / 天赋怪 | SVIP 免费 / ¥199 |
 | [内容电商模特换装](https://agent.ai-tools.cn/workflow/dd123023-32f9-4e37-9cf5-0cff58564058) | 【即梦2.0】【5元25秒】【过关真人验证】【含展示视频】一键生成内容电商模特换装爆款短视频 | 栗子抱爆 | SVIP 免费 / ¥199 |
 | [NanoBana2三个官方案例](https://agent.ai-tools.cn/workflow/5aed8e93-e92f-4344-8245-c804d948cda9) | 电商拼图、建筑蓝图、流体力学示意图 | NanoBana2三个官方案例 | SVIP 免费 / ¥1 |

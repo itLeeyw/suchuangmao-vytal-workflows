@@ -17,7 +17,7 @@
 
 | 赛道目录 | 模板数 | 代表工作流 | 参考视听风格示例 | 官网直达 |
 | --- | ---: | --- | --- | --- |
-| [电商带货与宠物好物](catalog/tracks/ecommerce.md) | 29 | 治愈系宠物科普带货、技术分享/卖课/搞钱副业、内容电商模特换装 | 毛孩养护官-KOKO / 毛孩养护官-多啦 / 毛孩养护官-YoYo / 狗狗执行官-Kiki | [官网专题](https://agent.ai-tools.cn/tracks/ecommerce) |
+| [电商带货与宠物好物](catalog/tracks/ecommerce.md) | 29 | 治愈系宠物科普带货（支持中途插商品）、技术分享/卖课/搞钱副业、内容电商模特换装 | 毛孩养护官-KOKO / 毛孩养护官-多啦 / 毛孩养护官-YoYo / 狗狗执行官-Kiki | [官网专题](https://agent.ai-tools.cn/tracks/ecommerce) |
 | [知识科普与 Vox 认知思维](catalog/tracks/cognition.md) | 57 | 档案科普、Vox 风格科普、IP商业演讲 | 非正常档案 / 大案科普频道 / 鉴川奇谈 / 阿辰档案 | [官网专题](https://agent.ai-tools.cn/tracks/cognition) |
 | [商业创业与职场 IP](catalog/tracks/business-startup.md) | 55 | 档案科普、认知便利店、IP商业演讲 | 非正常档案 / 大案科普频道 / 鉴川奇谈 / 阿辰档案 | [官网专题](https://agent.ai-tools.cn/tracks/business-startup) |
 | [情感治愈与心理学口播](catalog/tracks/emotion-psychology.md) | 53 | S193视频工作流：人生副本、微醺卡带AI音乐改编（Suno v5）+MV、情绪放大镜 | 赛博夫子 / 百变人生 / 人生模拟员 / 赛博观察员 | [官网专题](https://agent.ai-tools.cn/tracks/emotion-psychology) |
@@ -32,7 +32,7 @@
 
 - **[档案科普](https://agent.ai-tools.cn/workflow/5a780f5e-8b00-44cc-9082-96d48be34ff0)**（故事号/知识科普/法律）：一键生成档案科普爆款短视频，适合法律、故事、商业、知识科普等赛道 · 参考视听风格：非正常档案 / 大案科普频道
 - **[Vox 风格科普](https://agent.ai-tools.cn/workflow/7b18e96f-9b7b-4710-a0ca-303005c5dbcc)**（知识科普）：一键生成 Vox 风格的知识解释与科普短视频 · 参考视听风格：科普万物 / 十万
-- **[治愈系宠物科普带货](https://agent.ai-tools.cn/workflow/19e4ed22-11d9-40dc-99ed-d16163c1f15e)**（电商/宠物）：一键生成治愈系宠物科普带货短视频 · 参考视听风格：毛孩养护官-KOKO / 毛孩养护官-多啦
+- **[治愈系宠物科普带货（支持中途插商品）](https://agent.ai-tools.cn/workflow/19e4ed22-11d9-40dc-99ed-d16163c1f15e)**（电商/宠物）：一键生成治愈系宠物科普带货短视频 · 参考视听风格：毛孩养护官-KOKO / 毛孩养护官-多啦
 - **[S193视频工作流：人生副本](https://agent.ai-tools.cn/workflow/b8f9dd11-262d-4a99-9e52-66d3ba560564)**（故事号/口播视频/视频生成）：人生副本，体验一万种人生。面向 8-9 分钟人生体验、社会观察、第一视角故事、职业处境和消费警示类长口播视频 · 参考视听风格：赛博夫子 / 百变人生
 - **[认知便利店](https://agent.ai-tools.cn/workflow/e84115cf-e7e9-4819-9fc5-dc610459b11e)**（财经）：一键生成认知便利店爆款短视频 · 参考视听风格：认知便利店M! / 灰质迷宫
 - **[情绪放大镜](https://agent.ai-tools.cn/workflow/caca8448-7cd6-4019-bfb2-51bc8cc31f55)**（认知/情感）：一键生成情绪放大镜爆款短视频 · 参考视听风格：情绪放大镜
@@ -75,4 +75,4 @@
 
 ---
 
-*自动同步时间：2026-12-01 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*
+*自动同步时间：2026-12-03 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*
