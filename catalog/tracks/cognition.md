@@ -6,7 +6,7 @@
 
 | 工作流名称（直达体验） | 配方简介 | 参考视听风格 | 获取方式 |
 | --- | --- | --- | --- |
-| [档案科普](https://agent.ai-tools.cn/workflow/5a780f5e-8b00-44cc-9082-96d48be34ff0) | 一键生成档案科普爆款短视频，适合法律、故事、商业、知识科普等赛道 | 非正常档案 / 大案科普频道 | SVIP 免费 / ¥199 |
+| [案件科普工作流](https://agent.ai-tools.cn/workflow/5a780f5e-8b00-44cc-9082-96d48be34ff0) | 一键生成档案科普爆款短视频，适合法律、故事、商业、知识科普等赛道 | 非正常档案 / 大案科普频道 | SVIP 免费 / ¥199 |
 | [Vox 风格科普](https://agent.ai-tools.cn/workflow/7b18e96f-9b7b-4710-a0ca-303005c5dbcc) | 一键生成 Vox 风格的知识解释与科普短视频 | 科普万物 / 十万 | SVIP 免费 / ¥199 |
 | [IP商业演讲](https://agent.ai-tools.cn/workflow/9999448c-acc5-45d6-a582-008d2466f95c) | 一键生成IP商业演讲爆款短视频 | 大健康成交军师 / 王大叔说健康 | SVIP 免费 / ¥199 |
 | [情绪放大镜](https://agent.ai-tools.cn/workflow/caca8448-7cd6-4019-bfb2-51bc8cc31f55) | 一键生成情绪放大镜爆款短视频 | 情绪放大镜 | SVIP 免费 / ¥199 |

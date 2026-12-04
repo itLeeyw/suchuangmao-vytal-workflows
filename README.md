@@ -18,19 +18,19 @@
 | 赛道目录 | 模板数 | 代表工作流 | 参考视听风格示例 | 官网直达 |
 | --- | ---: | --- | --- | --- |
 | [电商带货与宠物好物](catalog/tracks/ecommerce.md) | 29 | 治愈系宠物科普带货（支持中途插商品）、技术分享/卖课/搞钱副业、内容电商模特换装 | 毛孩养护官-KOKO / 毛孩养护官-多啦 / 毛孩养护官-YoYo / 狗狗执行官-Kiki | [官网专题](https://agent.ai-tools.cn/tracks/ecommerce) |
-| [知识科普与 Vox 认知思维](catalog/tracks/cognition.md) | 57 | 档案科普、Vox 风格科普、IP商业演讲 | 非正常档案 / 大案科普频道 / 鉴川奇谈 / 阿辰档案 | [官网专题](https://agent.ai-tools.cn/tracks/cognition) |
-| [商业创业与职场 IP](catalog/tracks/business-startup.md) | 55 | 档案科普、认知便利店、IP商业演讲 | 非正常档案 / 大案科普频道 / 鉴川奇谈 / 阿辰档案 | [官网专题](https://agent.ai-tools.cn/tracks/business-startup) |
+| [知识科普与 Vox 认知思维](catalog/tracks/cognition.md) | 57 | 案件科普工作流、Vox 风格科普、IP商业演讲 | 非正常档案 / 大案科普频道 / 鉴川奇谈 / 阿辰档案 | [官网专题](https://agent.ai-tools.cn/tracks/cognition) |
+| [商业创业与职场 IP](catalog/tracks/business-startup.md) | 55 | 案件科普工作流、认知便利店、IP商业演讲 | 非正常档案 / 大案科普频道 / 鉴川奇谈 / 阿辰档案 | [官网专题](https://agent.ai-tools.cn/tracks/business-startup) |
 | [情感治愈与心理学口播](catalog/tracks/emotion-psychology.md) | 53 | S193视频工作流：人生副本、微醺卡带AI音乐改编（Suno v5）+MV、情绪放大镜 | 赛博夫子 / 百变人生 / 人生模拟员 / 赛博观察员 | [官网专题](https://agent.ai-tools.cn/tracks/emotion-psychology) |
 | [推书拆书与油画长视频](catalog/tracks/book-review.md) | 31 | 全赛道矢量图玩法@默认减肥赛道、梦核物语、NanoBana2三个官方案例 | 耶～ / 柠檬老师 / 长成教育 / 柏物语 | [官网专题](https://agent.ai-tools.cn/tracks/book-review) |
 | [历史故事与国学文化](catalog/tracks/history-culture.md) | 41 | 听故事学中药_最新版、全赛道矢量图玩法@默认减肥赛道、黑白商业 | 药嬢嬢 / 望叔 / 本草小药童 / 耶～ | [官网专题](https://agent.ai-tools.cn/tracks/history-culture) |
 | [中医养生与大健康科普](catalog/tracks/health-wellness.md) | 31 | IP商业演讲、听故事学中药_最新版、全赛道矢量图玩法@默认减肥赛道 | 大健康成交军师 / 王大叔说健康 / An设计师集成店 / 药嬢嬢 | [官网专题](https://agent.ai-tools.cn/tracks/health-wellness) |
 | [跨境 TikTok 与英语出海](catalog/tracks/tiktok-global.md) | 21 | 全赛道矢量图玩法@默认减肥赛道、黑白商业、单词滑入大脑 | 耶～ / 柠檬老师 / 长成教育 / 商业博主 | [官网专题](https://agent.ai-tools.cn/tracks/tiktok-global) |
-| [故事号、AI 动画与音乐 MV](catalog/tracks/storytelling.md) | 23 | 档案科普、S193视频工作流：人生副本、动态漫 Banana2 一致性角色分镜图文 | 非正常档案 / 大案科普频道 / 鉴川奇谈 / 阿辰档案 | [官网专题](https://agent.ai-tools.cn/tracks/storytelling) |
+| [故事号、AI 动画与音乐 MV](catalog/tracks/storytelling.md) | 23 | 案件科普工作流、S193视频工作流：人生副本、动态漫 Banana2 一致性角色分镜图文 | 非正常档案 / 大案科普频道 / 鉴川奇谈 / 阿辰档案 | [官网专题](https://agent.ai-tools.cn/tracks/storytelling) |
 | [育儿早教与家庭教育](catalog/tracks/parenting.md) | 14 | 全赛道矢量图玩法@默认减肥赛道、NanoBana2三个官方案例、黑白商业 | 耶～ / 柠檬老师 / 长成教育 / NanoBana2三个官方案例 | [官网专题](https://agent.ai-tools.cn/tracks/parenting) |
 
 ## 热门精选 AI 视频画布工作流（Top 20）
 
-- **[档案科普](https://agent.ai-tools.cn/workflow/5a780f5e-8b00-44cc-9082-96d48be34ff0)**（故事号/知识科普/法律）：一键生成档案科普爆款短视频，适合法律、故事、商业、知识科普等赛道 · 参考视听风格：非正常档案 / 大案科普频道
+- **[案件科普工作流](https://agent.ai-tools.cn/workflow/5a780f5e-8b00-44cc-9082-96d48be34ff0)**（故事号/知识科普/法律）：一键生成档案科普爆款短视频，适合法律、故事、商业、知识科普等赛道 · 参考视听风格：非正常档案 / 大案科普频道
 - **[Vox 风格科普](https://agent.ai-tools.cn/workflow/7b18e96f-9b7b-4710-a0ca-303005c5dbcc)**（知识科普）：一键生成 Vox 风格的知识解释与科普短视频 · 参考视听风格：科普万物 / 十万
 - **[治愈系宠物科普带货（支持中途插商品）](https://agent.ai-tools.cn/workflow/19e4ed22-11d9-40dc-99ed-d16163c1f15e)**（电商/宠物）：一键生成治愈系宠物科普带货短视频 · 参考视听风格：毛孩养护官-KOKO / 毛孩养护官-多啦
 - **[S193视频工作流：人生副本](https://agent.ai-tools.cn/workflow/b8f9dd11-262d-4a99-9e52-66d3ba560564)**（故事号/口播视频/视频生成）：人生副本，体验一万种人生。面向 8-9 分钟人生体验、社会观察、第一视角故事、职业处境和消费警示类长口播视频 · 参考视听风格：赛博夫子 / 百变人生
@@ -75,4 +75,4 @@
 
 ---
 
-*自动同步时间：2026-12-03 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*
+*自动同步时间：2026-12-04 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*
