@@ -85,14 +85,16 @@ function formatPriceCell(wf) {
   return wf.priceCny > 0 ? `¥${wf.priceCny}` : '免费'
 }
 
-function readExistingCatalogCount() {
+function readExistingCatalogState() {
   const catalogPath = path.join(ROOT, 'catalog/workflows-catalog.json')
-  if (!fs.existsSync(catalogPath)) return 0
+  if (!fs.existsSync(catalogPath)) return { count: 0, ids: new Set() }
   try {
     const parsed = JSON.parse(fs.readFileSync(catalogPath, 'utf8'))
-    return Number(parsed?.totalWorkflows || parsed?.workflows?.length || 0)
+    const list = Array.isArray(parsed?.workflows) ? parsed.workflows : []
+    const ids = new Set(list.map((w) => String(w?.id || '').trim()).filter(Boolean))
+    return { count: Number(parsed?.totalWorkflows || list.length || 0), ids }
   } catch {
-    return 0
+    return { count: 0, ids: new Set() }
   }
 }
 
@@ -221,7 +223,7 @@ ${rows}
 - **官网工作流商店与画布工作流**：${SITE_URL}/
 - **10 大赛道与对标风格专题库**：${SITE_URL}/tracks
 - **剪映小助手（一键导入草稿批量成片）**：${SITE_URL}/jyxzs
-- **扣子 (Coze) 工作流在线迁移与修复**：${SITE_URL}/jyxzs/qy
+- **扣子 (Coze) 工作流在线迁移与修复**：${SITE_URL}/jyxzs/qy（[完整迁移与排障指南](docs/coze-workflow-migration-guide.md)）
 - **AI Agent Skill 接入与公开 REST API**：${SITE_URL}/video-workflow-skill
 - **AI 搜索引擎活配方手册**：[\`llms-workflows.txt\`](${SITE_URL}/llms-workflows.txt) · [\`workflows-catalog.json\`](${SITE_URL}/workflows-catalog.json) · [\`llms.txt\`](${SITE_URL}/llms.txt) · [\`ai-site-manifest.json\`](${SITE_URL}/ai-site-manifest.json)
 
@@ -234,6 +236,16 @@ ${trackRows}
 ## 热门精选 AI 视频画布工作流（Top 20）
 
 ${featuredRows}
+
+## 扣子（Coze）视频工作流迁移与剪映小助手指南
+
+如果你需要把存量 **扣子（Coze）视频工作流**（复制文本/JSON 或导出 \`.zip\` 包）迁移修复、导入 **速创猫 Vytal 画布工作流**，或衔接 **剪映小助手** 一键生成剪映专业版可编辑草稿，可按 3 步完成：
+
+1. **放入工作流**：打开免费在线工具 [${SITE_URL}/jyxzs/qy](${SITE_URL}/jyxzs/qy)，粘贴复制的工作流文本或上传扣子导出 \`.zip\`（支持批量处理）；
+2. **自动迁移修复**：默认执行旧版插件迁移与提示词替换；按需切换语音合成/生图/视频模型与云渲染模式，并可勾选 **「更稳定」6 项修复**（升级旧 LLM、全节点超时改 \`600s\`、修复大模型输出 \`null\`、升级素材型参数、修复画板引用变量丢失、修复 \`loop\`/\`batch\` 循环与批处理数组变量输出类型），以及自动检测过期素材与画板签名图片链接；需要时支持 **「一键逆转」** 回 Coze 官方语音合成与生图节点；
+3. **试运行与剪映成片**：导出可导入 \`.zip\` / 复制 TXT / 修复报告，导入画布工作流或回导扣子空间试运行，再通过 **剪映小助手**（[${SITE_URL}/jyxzs](${SITE_URL}/jyxzs)，Windows 10+ / macOS 11+）将口播、AI 配音、字幕、镜头与 BGM 自动对齐时间轴导出剪映草稿。
+
+> 完整对比表、6 大高频报错排障清单、兼容范围边界与 FAQ 见：[docs/coze-workflow-migration-guide.md](docs/coze-workflow-migration-guide.md)（注：速创猫 Vytal 为独立产品，不隶属于扣子官方）。
 
 ## 给 AI Agent / 开发者（Codex · Claude Code · WorkBuddy）
 
@@ -251,7 +263,7 @@ ${featuredRows}
 2. 模拟 **Googlebot / Bingbot / Baiduspider / Sogou / OAI-SearchBot** 巡检线上零 JS 预渲染页面、MIME 类型、JSON-LD、安全响应头与零 301 直出状态；
 3. 自动向 **IndexNow（Bing / Yandex / Naver 等）** 推送最新 URL，保障搜索引擎持续快速收录。
 
-查看最新巡检报告：[audit/latest-report.md](audit/latest-report.md) · 搜索引擎接入文档：[docs/search-engines-setup.md](docs/search-engines-setup.md)
+查看最新巡检报告：[audit/latest-report.md](audit/latest-report.md) · Coze 迁移排障指南：[docs/coze-workflow-migration-guide.md](docs/coze-workflow-migration-guide.md) · 搜索引擎接入文档：[docs/search-engines-setup.md](docs/search-engines-setup.md)
 
 ## 合规与原创声明
 
@@ -297,7 +309,7 @@ async function safeFetch(url, ua) {
 async function runLiveAudit(workflows) {
   const checks = []
   const sampleId = workflows[0]?.id
-  const paths = ['/', '/about', '/tracks', '/tracks/ecommerce', '/tracks/cognition', '/video-workflow-skill']
+  const paths = ['/', '/about', '/tracks', '/tracks/ecommerce', '/tracks/cognition', '/jyxzs', '/jyxzs/qy', '/video-workflow-skill']
   if (sampleId) paths.push(`/workflow/${sampleId}`)
 
   for (const [label, ua] of CRAWLERS) {
@@ -467,11 +479,20 @@ async function submitIndexNow(urls) {
   return allBatchesOk
 }
 
-function orderBaiduUrls(urls) {
-  if (urls.length <= 1) return urls
-  const dayNumber = Math.floor(Date.now() / 86400000)
+const BAIDU_TZ_OFFSET_MS = 8 * 3600 * 1000
+
+function orderBaiduUrls(urls, nowMs = Date.now(), priorityUrls = []) {
+  if (urls.length <= 1) return [...urls]
+  // 百度普通收录配额按北京时间（UTC+8）零点重置，按 UTC+8 日期轮转避免 00:00–07:59 BJT 重复命中前一日切片
+  const dayNumber = Math.floor((nowMs + BAIDU_TZ_OFFSET_MS) / 86400000)
   const offset = (dayNumber * 10) % urls.length
-  return [...urls.slice(offset), ...urls.slice(0, offset)]
+  const rotated = [...urls.slice(offset), ...urls.slice(0, offset)]
+  if (!priorityUrls.length) return rotated
+  const validSet = new Set(urls)
+  const prioritized = Array.from(new Set(priorityUrls.filter((u) => validSet.has(u))))
+  if (!prioritized.length) return rotated
+  const prioritizedSet = new Set(prioritized)
+  return [...prioritized, ...rotated.filter((u) => !prioritizedSet.has(u))]
 }
 
 async function postBaiduBatch(endpoint, batch) {
@@ -488,7 +509,7 @@ async function postBaiduBatch(endpoint, batch) {
   return { res, parsed, text }
 }
 
-async function submitBaidu(urls) {
+async function submitBaidu(urls, priorityUrls = []) {
   const token = (process.env.BAIDU_PUSH_TOKEN || '').trim()
   if (!token) return { skipped: true, ok: true }
   const baiduSite = ((process.env.BAIDU_PUSH_SITE || '').trim() || SITE_URL).replace(/\/$/, '')
@@ -498,13 +519,13 @@ async function submitBaidu(urls) {
   }
   if (!urls.length) return { skipped: false, ok: false }
   const endpoint = `http://data.zz.baidu.com/urls?site=${baiduSite}&token=${encodeURIComponent(token)}`
-  const ordered = orderBaiduUrls(urls)
+  const ordered = orderBaiduUrls(urls, Date.now(), priorityUrls)
 
   try {
     // 先发 1 条探测当日真实配额 remain，避免新站 10 条/日配额下整批触发 HTTP 400 over quota
     const probe = await postBaiduBatch(endpoint, [ordered[0]])
     if (probe.res.status === 400 && probe.parsed?.error === 400 && /over quota/i.test(String(probe.parsed?.message || ''))) {
-      console.log('Baidu Push: 今日配额已用尽（over quota），跳过剩余推送')
+      console.log('Baidu Push: 今日配额已用尽（over quota，可能已达当日上限或被同日其他推送任务消耗），跳过剩余推送')
       return { skipped: false, ok: true, quotaExhausted: true }
     }
     const probeRejected = Array.isArray(probe.parsed?.not_same_site) && probe.parsed.not_same_site.length > 0
@@ -563,7 +584,8 @@ async function submitBingWebmaster(urls) {
 async function main() {
   const today = new Date().toISOString().slice(0, 10)
   const allowShrink = process.argv.includes('--allow-shrink')
-  const prevCount = readExistingCatalogCount()
+  const prevState = readExistingCatalogState()
+  const prevCount = prevState.count
   const workflows = await fetchActiveWorkflows()
   console.log(`Fetched ${workflows.length} active workflows (previous=${prevCount})`)
 
@@ -574,6 +596,13 @@ async function main() {
     throw new Error(`Active workflow count dropped sharply (${prevCount} -> ${workflows.length}); pass --allow-shrink to confirm.`)
   }
 
+  const newlyAddedWorkflowUrls = prevState.ids.size > 0
+    ? workflows.filter((w) => !prevState.ids.has(w.id)).map((w) => w.url)
+    : []
+  if (newlyAddedWorkflowUrls.length > 0) {
+    console.log(`Detected ${newlyAddedWorkflowUrls.length} newly added workflow URL(s) for priority Baidu push`)
+  }
+
   writeCatalogDocs(workflows, today)
   const audit = await runLiveAudit(workflows)
   console.log(`Audit score: ${audit.score}/100 (${audit.passed}/${audit.total})`)
@@ -582,7 +611,7 @@ async function main() {
   if (process.argv.includes('--submit-indexnow')) {
     const pushUrls = audit.liveSitemapUrls.length ? audit.liveSitemapUrls : workflows.map((w) => w.url)
     const indexNowOk = await submitIndexNow(pushUrls)
-    const baiduRes = await submitBaidu(pushUrls)
+    const baiduRes = await submitBaidu(pushUrls, newlyAddedWorkflowUrls)
     const bingRes = await submitBingWebmaster(pushUrls)
     pushOk = indexNowOk && baiduRes.ok && bingRes.ok
   }

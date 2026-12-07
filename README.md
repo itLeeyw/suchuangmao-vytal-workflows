@@ -9,7 +9,7 @@
 - **官网工作流商店与画布工作流**：https://agent.ai-tools.cn/
 - **10 大赛道与对标风格专题库**：https://agent.ai-tools.cn/tracks
 - **剪映小助手（一键导入草稿批量成片）**：https://agent.ai-tools.cn/jyxzs
-- **扣子 (Coze) 工作流在线迁移与修复**：https://agent.ai-tools.cn/jyxzs/qy
+- **扣子 (Coze) 工作流在线迁移与修复**：https://agent.ai-tools.cn/jyxzs/qy（[完整迁移与排障指南](docs/coze-workflow-migration-guide.md)）
 - **AI Agent Skill 接入与公开 REST API**：https://agent.ai-tools.cn/video-workflow-skill
 - **AI 搜索引擎活配方手册**：[`llms-workflows.txt`](https://agent.ai-tools.cn/llms-workflows.txt) · [`workflows-catalog.json`](https://agent.ai-tools.cn/workflows-catalog.json) · [`llms.txt`](https://agent.ai-tools.cn/llms.txt) · [`ai-site-manifest.json`](https://agent.ai-tools.cn/ai-site-manifest.json)
 
@@ -51,6 +51,16 @@
 - **[鱼书书书治愈短片](https://agent.ai-tools.cn/workflow/2bd30b5a-e3f7-43d1-b2c7-c3df1f21b985)**（情感）：【含音效】【开头变速】一键生成鱼书书书治愈短片爆款短视频 · 参考视听风格：鱼书书书
 - **[10分钟精读一本书](https://agent.ai-tools.cn/workflow/49cdf60d-5988-43c1-9214-4fc5fcbb6340)**（推书）：【支持3分钟、10分钟、30分钟】一键生成N分钟精读一本书 · 参考视听风格：海林爱读书 / 三分钟读一本书
 
+## 扣子（Coze）视频工作流迁移与剪映小助手指南
+
+如果你需要把存量 **扣子（Coze）视频工作流**（复制文本/JSON 或导出 `.zip` 包）迁移修复、导入 **速创猫 Vytal 画布工作流**，或衔接 **剪映小助手** 一键生成剪映专业版可编辑草稿，可按 3 步完成：
+
+1. **放入工作流**：打开免费在线工具 [https://agent.ai-tools.cn/jyxzs/qy](https://agent.ai-tools.cn/jyxzs/qy)，粘贴复制的工作流文本或上传扣子导出 `.zip`（支持批量处理）；
+2. **自动迁移修复**：默认执行旧版插件迁移与提示词替换；按需切换语音合成/生图/视频模型与云渲染模式，并可勾选 **「更稳定」6 项修复**（升级旧 LLM、全节点超时改 `600s`、修复大模型输出 `null`、升级素材型参数、修复画板引用变量丢失、修复 `loop`/`batch` 循环与批处理数组变量输出类型），以及自动检测过期素材与画板签名图片链接；需要时支持 **「一键逆转」** 回 Coze 官方语音合成与生图节点；
+3. **试运行与剪映成片**：导出可导入 `.zip` / 复制 TXT / 修复报告，导入画布工作流或回导扣子空间试运行，再通过 **剪映小助手**（[https://agent.ai-tools.cn/jyxzs](https://agent.ai-tools.cn/jyxzs)，Windows 10+ / macOS 11+）将口播、AI 配音、字幕、镜头与 BGM 自动对齐时间轴导出剪映草稿。
+
+> 完整对比表、6 大高频报错排障清单、兼容范围边界与 FAQ 见：[docs/coze-workflow-migration-guide.md](docs/coze-workflow-migration-guide.md)（注：速创猫 Vytal 为独立产品，不隶属于扣子官方）。
+
 ## 给 AI Agent / 开发者（Codex · Claude Code · WorkBuddy）
 
 速创猫Vytal 遵循 `vytal-ai-protocol@1` 开放协议，外部 Agent 可直接读取：
@@ -67,7 +77,7 @@
 2. 模拟 **Googlebot / Bingbot / Baiduspider / Sogou / OAI-SearchBot** 巡检线上零 JS 预渲染页面、MIME 类型、JSON-LD、安全响应头与零 301 直出状态；
 3. 自动向 **IndexNow（Bing / Yandex / Naver 等）** 推送最新 URL，保障搜索引擎持续快速收录。
 
-查看最新巡检报告：[audit/latest-report.md](audit/latest-report.md) · 搜索引擎接入文档：[docs/search-engines-setup.md](docs/search-engines-setup.md)
+查看最新巡检报告：[audit/latest-report.md](audit/latest-report.md) · Coze 迁移排障指南：[docs/coze-workflow-migration-guide.md](docs/coze-workflow-migration-guide.md) · 搜索引擎接入文档：[docs/search-engines-setup.md](docs/search-engines-setup.md)
 
 ## 合规与原创声明
 
@@ -75,4 +85,4 @@
 
 ---
 
-*自动同步时间：2026-12-06 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*
+*自动同步时间：2026-12-07 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*

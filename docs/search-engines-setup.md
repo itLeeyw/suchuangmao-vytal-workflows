@@ -29,3 +29,16 @@
 | **神马搜索** | 神马站长平台 (`zhanzhang.sm.cn`) | Variable: `VITE_SHENMA_SITE_VERIFICATION` | `https://agent.ai-tools.cn/sitemap-index.xml` |
 
 > 注：搜狐本身当前以「搜狐号 / 搜狐新闻」高权重内容分发和微信/搜狗搜索联动为主，无独立全网网页搜索引擎；建议在搜狐号、知乎、CSDN、掘金与本 GitHub 仓库持续同步发布「速创猫Vytal」各赛道工作流拆解文章，并附规范链接指向 `https://agent.ai-tools.cn/tracks/<slug>`，即可同时拉升百度、搜狗、搜狐站内、Bing、Google 与各大 AI 搜索引擎的引用权重。
+
+## 三、百度主动推送配额运维记录（2026-12-07 核查）
+
+1. **真实日配额基数**：经核查 `coze-plugin-fe` 生产发布日志（Run `47675505184`，`2026-12-06T16:59:26Z` 即北京时间 `2026-12-07 00:59:26`），百度 API 返回 `{"remain":9,"success":1}` 与 `{"remain":0,"success":9}`，确认当前 `agent.ai-tools.cn` 普通收录日配额仍为 **`10 条/天`**（尚未提额）。
+2. **历史 `over quota` 根因**：此前 `coze-plugin-fe/.github/workflows/deploy.yml` 每次发版均会触发 `baidu` 推送，凌晨（UTC+8 00:00 后）首次发版即耗尽当日 10 条配额，导致本仓每日巡检始终命中 `over quota`。
+3. **优化策略**：
+   - 配合 `coze-plugin-fe` 发版流程将推送参数调整为 `--engines=indexnow,bing`，将百度主动推送收口为**本仓每日巡检单点执行**，使每日巡检日志稳定反映真实 `remain` 提额变化；
+   - 轮转偏移量由 UTC 日期修正为**北京时间（UTC+8）零点**对齐百度配额重置时刻；
+   - 当检测到较上一次目录**新上架的工作流 URL** 时，自动排在当日推送队列最前，避免新页面等待整轮轮转；
+   - 后台待核验/提额后提交的 3 份子 Sitemap：
+     - `https://agent.ai-tools.cn/sitemap.xml`（基础核心页）
+     - `https://agent.ai-tools.cn/sitemap-tracks.xml`（10 大赛道专题页）
+     - `https://agent.ai-tools.cn/sitemap-workflows.xml`（全量活跃工作流详情页）
