@@ -1,4 +1,4 @@
-# 速创猫Vytal · 知识科普与 Vox 认知思维 AI 视频画布工作流（57 条）
+# 速创猫Vytal · 知识科普与 Vox 认知思维 AI 视频画布工作流（59 条）
 
 > 官方专题页：https://agent.ai-tools.cn/tracks/cognition · 官网主页：https://agent.ai-tools.cn/
 
@@ -6,6 +6,8 @@
 
 | 工作流名称（直达体验） | 配方简介 | 参考视听风格 | 获取方式 |
 | --- | --- | --- | --- |
+| [企业管理双人播客工作流](https://agent.ai-tools.cn/workflow/680dd8e3-8ada-4e27-851e-54b1d1d75be4) | 一键生成企业管理工作流，适合客群为企业粉、商业粉、老板粉、创业粉、职场粉等 | 唐老师落地管理 / 尚书讲管理 | SVIP 免费 / ¥199.9 |
+| [黑灰产反诈揭秘工作流](https://agent.ai-tools.cn/workflow/136c2a54-e4c6-4169-a291-fe09b9797bc5) | 一键生成黑灰产反诈揭秘工作流 | 粉哥 / 灰哥指路 | SVIP 免费 / ¥199.9 |
 | [案件科普工作流](https://agent.ai-tools.cn/workflow/5a780f5e-8b00-44cc-9082-96d48be34ff0) | 一键生成档案科普爆款短视频，适合法律、故事、商业、知识科普等赛道 | 非正常档案 / 大案科普频道 | SVIP 免费 / ¥199 |
 | [Vox 风格科普](https://agent.ai-tools.cn/workflow/7b18e96f-9b7b-4710-a0ca-303005c5dbcc) | 一键生成 Vox 风格的知识解释与科普短视频 | 科普万物 / 十万 | SVIP 免费 / ¥199 |
 | [IP商业演讲](https://agent.ai-tools.cn/workflow/9999448c-acc5-45d6-a582-008d2466f95c) | 一键生成IP商业演讲爆款短视频 | 大健康成交军师 / 王大叔说健康 | SVIP 免费 / ¥199 |
