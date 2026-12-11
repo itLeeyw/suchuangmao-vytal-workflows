@@ -1,4 +1,4 @@
-# 速创猫Vytal · 故事号、AI 动画与音乐 MV AI 视频画布工作流（25 条）
+# 速创猫Vytal · 故事号、AI 动画与音乐 MV AI 视频画布工作流（26 条）
 
 > 官方专题页：https://agent.ai-tools.cn/tracks/storytelling · 官网主页：https://agent.ai-tools.cn/
 
@@ -6,6 +6,7 @@
 
 | 工作流名称（直达体验） | 配方简介 | 参考视听风格 | 获取方式 |
 | --- | --- | --- | --- |
+| [外星人科普（可带货）](https://agent.ai-tools.cn/workflow/636ecfd8-ecee-4045-b583-36cc968e8aa8) |  | 小星科普宇宙 / 万象科普（艾斯） | SVIP 免费 / ¥199.9 |
 | [企业管理双人播客工作流](https://agent.ai-tools.cn/workflow/680dd8e3-8ada-4e27-851e-54b1d1d75be4) | 一键生成企业管理工作流，适合客群为企业粉、商业粉、老板粉、创业粉、职场粉等 | 唐老师落地管理 / 尚书讲管理 | SVIP 免费 / ¥199.9 |
 | [黑灰产反诈揭秘工作流](https://agent.ai-tools.cn/workflow/136c2a54-e4c6-4169-a291-fe09b9797bc5) | 一键生成黑灰产反诈揭秘工作流 | 粉哥 / 灰哥指路 | SVIP 免费 / ¥199.9 |
 | [案件科普工作流](https://agent.ai-tools.cn/workflow/5a780f5e-8b00-44cc-9082-96d48be34ff0) | 一键生成档案科普爆款短视频，适合法律、故事、商业、知识科普等赛道 | 非正常档案 / 大案科普频道 | SVIP 免费 / ¥199 |
