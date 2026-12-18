@@ -1,4 +1,4 @@
-# 速创猫Vytal · 故事号、AI 动画与音乐 MV AI 视频画布工作流（26 条）
+# 速创猫Vytal · 故事号、AI 动画与音乐 MV AI 视频画布工作流（27 条）
 
 > 官方专题页：https://agent.ai-tools.cn/tracks/storytelling · 官网主页：https://agent.ai-tools.cn/
 
@@ -6,6 +6,7 @@
 
 | 工作流名称（直达体验） | 配方简介 | 参考视听风格 | 获取方式 |
 | --- | --- | --- | --- |
+| [财税漫剧 · 3D皮克斯职场反转情景短剧](https://agent.ai-tools.cn/workflow/5a65e0b8-867b-4f56-8fcb-5c1af8521462) | 一键生成皮克斯 3D 职场财税反转情景短剧，适合财税代账、企服律所与中小微老板科普获客赛道。关联业务就能换赛道 | 金算珠代理记账服务 / 会计扇疯了-经略财税 | SVIP 免费 / ¥199.9 |
 | [外星人科普（可带货）](https://agent.ai-tools.cn/workflow/636ecfd8-ecee-4045-b583-36cc968e8aa8) |  | 小星科普宇宙 / 万象科普（艾斯） | SVIP 免费 / ¥199.9 |
 | [企业管理双人播客工作流](https://agent.ai-tools.cn/workflow/680dd8e3-8ada-4e27-851e-54b1d1d75be4) | 一键生成企业管理工作流，适合客群为企业粉、商业粉、老板粉、创业粉、职场粉等 | 唐老师落地管理 / 尚书讲管理 | SVIP 免费 / ¥199.9 |
 | [黑灰产反诈揭秘工作流](https://agent.ai-tools.cn/workflow/136c2a54-e4c6-4169-a291-fe09b9797bc5) | 一键生成黑灰产反诈揭秘工作流 | 粉哥 / 灰哥指路 | SVIP 免费 / ¥199.9 |
