@@ -1,4 +1,4 @@
-# 速创猫Vytal · 推书拆书与油画长视频 AI 视频画布工作流（31 条）
+# 速创猫Vytal · 推书拆书与油画长视频 AI 视频画布工作流（30 条）
 
 > 官方专题页：https://agent.ai-tools.cn/tracks/book-review · 官网主页：https://agent.ai-tools.cn/
 
@@ -16,7 +16,6 @@
 | [心理力量](https://agent.ai-tools.cn/workflow/be64921e-47f8-43cc-bc9d-0df1d3bf3b12) | 【全赛道｜封面帧｜改背景语录｜动态熊猫时间轴】一键生成心态变强工作流 | 心理力量 | SVIP 免费 / ¥199.9 |
 | [10分钟精读一本书](https://agent.ai-tools.cn/workflow/49cdf60d-5988-43c1-9214-4fc5fcbb6340) | 【支持3分钟、10分钟、30分钟】一键生成N分钟精读一本书 | 海林爱读书 / 三分钟读一本书 | SVIP 免费 / ¥199.9 |
 | [横版哲学主义](https://agent.ai-tools.cn/workflow/7e9e33a3-9b9e-4afa-b96c-d7832974043e) | 一键生成横版哲学主义短视频 | 尼采的胡子 | SVIP 免费 / ¥199.9 |
-| [书单分享](https://agent.ai-tools.cn/workflow/be461379-594a-4656-b3ea-339e7df6ebe4) | 一键生成书单分享爆款工作流 | 她读 | SVIP 免费 / ¥99.9 |
 | [竖版哲学主义](https://agent.ai-tools.cn/workflow/2ad8c573-2abd-460a-ac2d-07151c35e79c) | 一键生成竖版哲学主义爆款短视 | 南湘墨柳 | SVIP 免费 / ¥99.9 |
 | [曼波推书](https://agent.ai-tools.cn/workflow/a26ca829-cf89-4dd4-8bad-1ba0bf0f907c) | 一键生成曼波推书爆款短视频 | 曼波推书 | SVIP 免费 / ¥99.9 |
 | [假如书籍会说话](https://agent.ai-tools.cn/workflow/df801e4e-d836-4dbe-bd90-7fd0c7328ffa) | 一键生成假如书籍会说话短视频 | 假如书籍会说话 | SVIP 免费 / ¥99.9 |

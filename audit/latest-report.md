@@ -1,9 +1,9 @@
 # 速创猫Vytal 线上 GEO / SEO 巡检报告
 
 - **巡检站点**：https://agent.ai-tools.cn
-- **巡检时间**：2026-12-19T07:52:31.723Z
-- **线上活跃工作流**：254 条
-- **健康得分**：**95/100**（18/19 项通过）
+- **巡检时间**：2026-12-20T08:07:04.487Z
+- **线上活跃工作流**：253 条
+- **健康得分**：**100/100**（19/19 项通过）
 
 | 检查项 | 状态 | 详情 |
 | --- | --- | --- |
@@ -22,7 +22,7 @@
 | `sitemap:/sitemap-index.xml` | ✅ PASS | HTTP 200 (3 child sitemaps) |
 | `sitemap:/sitemap.xml` | ✅ PASS | HTTP 200 (12 urls) |
 | `sitemap:/sitemap-tracks.xml` | ✅ PASS | HTTP 200 (10 urls) |
-| `sitemap:/sitemap-workflows.xml` | ✅ PASS | HTTP 200 (256 urls) |
-| `sitemap:uniqueness` | ✅ PASS | 278 unique URLs across all sitemaps |
-| `freshness:drift` | ❌ FAIL | API=254, catalog=256, sitemap-workflows=256 |
+| `sitemap:/sitemap-workflows.xml` | ✅ PASS | HTTP 200 (253 urls) |
+| `sitemap:uniqueness` | ✅ PASS | 275 unique URLs across all sitemaps |
+| `freshness:drift` | ✅ PASS | API=253, catalog=253, sitemap-workflows=253 |
 | `prerender:workflow` | ✅ PASS | Product JSON-LD + 合规声明 + Vytal 标题完整 |
