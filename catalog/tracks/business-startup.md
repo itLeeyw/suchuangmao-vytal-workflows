@@ -12,18 +12,18 @@
 | [认知便利店](https://agent.ai-tools.cn/workflow/e84115cf-e7e9-4819-9fc5-dc610459b11e) | 一键生成认知便利店爆款短视频 | 认知便利店M! / 灰质迷宫 | SVIP 免费 / ¥199 |
 | [IP商业演讲](https://agent.ai-tools.cn/workflow/9999448c-acc5-45d6-a582-008d2466f95c) | 一键生成IP商业演讲爆款短视频 | 大健康成交军师 / 王大叔说健康 | SVIP 免费 / ¥199 |
 | [仙尊语录](https://agent.ai-tools.cn/workflow/53c4bb1c-5741-45c7-b944-0e81e0425399) | 一键生成仙尊语录爆款短视频，适合任何语录，可上传任何配音，情感 / 语录 / 狠话 / 葬系 / 清醒 / 创业 / 心理 | 江悸 / 花街 | SVIP 免费 / ¥119.9 |
-| [全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b) | 【0.003一张图，成本扣子的1/75】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 | 耶～ / 柠檬老师 | SVIP 免费 / ¥199 |
+| [全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b) | 【低成本高效出图】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 | 耶～ / 柠檬老师 | SVIP 免费 / ¥199 |
 | [【全赛道】一分钟学习一个法律知识](https://agent.ai-tools.cn/workflow/e33a9b46-9fb8-4752-b837-a4117fe3bf3c) | 【全赛道】一键生成一分钟学习一个法律知识爆款短视频，可一键生成全赛道视频，适合获客、教育、法律、心理学、认知、职场、商业等所有赛道 | 小法同学 | SVIP 免费 / ¥398 |
 | [黑白商业](https://agent.ai-tools.cn/workflow/99ea93a3-9909-420c-8571-0d5eef4878c2) | 【全赛道】一键生成黑白商业智能体爆款短视频 | 商业博主 | SVIP 免费 / ¥99.9 |
 | [心理力量](https://agent.ai-tools.cn/workflow/be64921e-47f8-43cc-bc9d-0df1d3bf3b12) | 【全赛道｜封面帧｜改背景语录｜动态熊猫时间轴】一键生成心态变强工作流 | 心理力量 | SVIP 免费 / ¥199.9 |
-| [GPT-IMAGE-2-通用版](https://agent.ai-tools.cn/workflow/3a394fd5-89f7-4411-9e9e-939b989e9d92) | 一键调用 GPT-IMAGE-2 生成高质量图片，支持填写文案、选择比例，也可上传参考图做融合生成，适合通用海报、图文封面、产品图和创意视觉。 | GPT-IMAGE-2-通用版 | SVIP 免费 / ¥49.9 |
-| [GPT-IMAGE-2 一键生成吃货暴走地图，美食号的流量密码](https://agent.ai-tools.cn/workflow/03644e35-805a-4583-87dd-a9e57461c147) | 一键生成 GPT-IMAGE-2 吃货暴走地图，支持填写目的城市和比例，生成适合美食号、探店号和本地生活内容的路线地图图文。 | GPT-IMAGE-2 一键生成吃货暴走地图，美食号的流量密码 | SVIP 免费 / ¥49.9 |
+| [通用商业海报与产品图文生成](https://agent.ai-tools.cn/workflow/3a394fd5-89f7-4411-9e9e-939b989e9d92) | 支持填写文案、选择比例并上传参考图融合出图，适合通用商业海报、图文封面、产品卖点图批量制作。 | — | SVIP 免费 / ¥49.9 |
+| [城市吃货暴走路线手绘地图图文](https://agent.ai-tools.cn/workflow/03644e35-805a-4583-87dd-a9e57461c147) | 输入目标城市与画面比例，一键生成吸睛吃货暴走路线手绘地图图文，适合美食探店号与本地生活种草。 | — | SVIP 免费 / ¥49.9 |
 | [窦娥学姐（简笔画/工笔画）](https://agent.ai-tools.cn/workflow/f5b73781-0ec0-4abe-acc8-51d2844fa2bf) | 一键生成窦娥学姐爆款短视频 | 窦娥学姐 | SVIP 免费 / ¥99.9 |
 | [木又三开课](https://agent.ai-tools.cn/workflow/c641858d-96f7-4271-a651-b6aafaf27e86) | 一键生成木又三开课爆款短视频 | 木又三 | SVIP 免费 / ¥49.9 |
 | [思维导图商业案例](https://agent.ai-tools.cn/workflow/69278bcf-701a-4e48-bd9e-e51d6d4fa81e) | 一键生成思维导图商业案例爆款短视频 | 在野-商业课 | SVIP 免费 / ¥49.9 |
 | [每天一个商业案例](https://agent.ai-tools.cn/workflow/e8d31f97-37ca-427b-8de4-948d423ad396) | 一键生成每天一个商业案例爆款短视频 | 在野商业课 | SVIP 免费 / ¥49.9 |
 | [书单带货](https://agent.ai-tools.cn/workflow/fa3307dd-df47-4fa9-b9cc-787f8c5a7e4b) | 一键生成书单带货爆款短视频 | 书单带货 | SVIP 免费 / ¥49.9 |
-| [sora2店铺宣传](https://agent.ai-tools.cn/workflow/bca4c57a-f43f-47cb-8701-56021179a8db) | 一键生成sora2店铺宣传爆款短视频 | 店铺宣传 | SVIP 免费 / ¥49.9 |
+| [实体门店形象宣传获客短视频](https://agent.ai-tools.cn/workflow/bca4c57a-f43f-47cb-8701-56021179a8db) | 一键代入自家门店环境与卖点生成实体店铺宣传短视频，适合同城商家引流与探店获客。 | — | SVIP 免费 / ¥49.9 |
 | [城市文旅](https://agent.ai-tools.cn/workflow/63f6d404-50f0-4716-948a-eaa6a7ccce5c) | 一键生成城市文旅爆款短视频 | 城市文旅 | SVIP 免费 / ¥49.9 |
 | [律师可爱动漫](https://agent.ai-tools.cn/workflow/a3899025-d43e-46c1-8900-df0ffc8a03d2) | 一键生成律师可爱动漫爆款短视频 | 律师可爱动漫 | SVIP 免费 / ¥49.9 |
 | [烘焙行业获客](https://agent.ai-tools.cn/workflow/93ad29ec-14b6-4b2e-9a1f-aaad5e5ca7cb) | 一键生成烘焙行业获客爆款短视频 | 烘焙行业获客 | SVIP 免费 / ¥49.9 |

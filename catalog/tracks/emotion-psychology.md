@@ -7,11 +7,11 @@
 | 工作流名称（直达体验） | 配方简介 | 参考视听风格 | 获取方式 |
 | --- | --- | --- | --- |
 | [S193视频工作流：人生副本](https://agent.ai-tools.cn/workflow/b8f9dd11-262d-4a99-9e52-66d3ba560564) | 人生副本，体验一万种人生。面向 8-9 分钟人生体验、社会观察、第一视角故事、职业处境和消费警示类长口播视频 | 赛博夫子 / 百变人生 | SVIP 免费 / ¥199 |
-| [微醺卡带AI音乐改编（Suno v5）+MV](https://agent.ai-tools.cn/workflow/a69dc56f-1c94-42b7-aac6-4f860e8e9e77) | 一键生成微醺卡带AI音乐改编（Suno v5）+MV爆款短视频 | 微醺卡带 | SVIP 免费 / ¥199.9 |
+| [微醺卡带AI音乐改编+MV](https://agent.ai-tools.cn/workflow/a69dc56f-1c94-42b7-aac6-4f860e8e9e77) | 一键生成微醺卡带风格音乐改编与氛围MV爆款短视频，适合情感音乐号、解压治愈号持续批量产出。 | 微醺卡带 | SVIP 免费 / ¥199.9 |
 | [情绪放大镜](https://agent.ai-tools.cn/workflow/caca8448-7cd6-4019-bfb2-51bc8cc31f55) | 一键生成情绪放大镜爆款短视频 | 情绪放大镜 | SVIP 免费 / ¥199 |
 | [仙尊语录](https://agent.ai-tools.cn/workflow/53c4bb1c-5741-45c7-b944-0e81e0425399) | 一键生成仙尊语录爆款短视频，适合任何语录，可上传任何配音，情感 / 语录 / 狠话 / 葬系 / 清醒 / 创业 / 心理 | 江悸 / 花街 | SVIP 免费 / ¥119.9 |
 | [葬经人](https://agent.ai-tools.cn/workflow/c8838a7b-fe2f-439f-a1c1-11cf225cc1ec) | 一键生成葬经人爆款短视频 | 葬经人 / 画经人 | SVIP 免费 / ¥199.9 |
-| [全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b) | 【0.003一张图，成本扣子的1/75】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 | 耶～ / 柠檬老师 | SVIP 免费 / ¥199 |
+| [全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b) | 【低成本高效出图】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 | 耶～ / 柠檬老师 | SVIP 免费 / ¥199 |
 | [灵魂手术刀](https://agent.ai-tools.cn/workflow/ef507886-0b8c-49de-831d-87f16f16dbae) | 一键生成灵魂手术刀爆款短视频 | 最新哲学赛道风格 / 灵魂手术刀 | SVIP 免费 / ¥199.99 |
 | [黑白商业](https://agent.ai-tools.cn/workflow/99ea93a3-9909-420c-8571-0d5eef4878c2) | 【全赛道】一键生成黑白商业智能体爆款短视频 | 商业博主 | SVIP 免费 / ¥99.9 |
 | [心理力量](https://agent.ai-tools.cn/workflow/be64921e-47f8-43cc-bc9d-0df1d3bf3b12) | 【全赛道｜封面帧｜改背景语录｜动态熊猫时间轴】一键生成心态变强工作流 | 心理力量 | SVIP 免费 / ¥199.9 |

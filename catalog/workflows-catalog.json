@@ -1,7 +1,7 @@
 {
   "protocol": "vytal-workflows-catalog@1",
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "brand": {
     "name": "速创猫Vytal",
     "productName": "Vytal",
@@ -105,7 +105,7 @@
           "handle": "海南德汇财税"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "636ecfd8-ecee-4045-b583-36cc968e8aa8",
@@ -118,7 +118,7 @@
       "trackSlugs": [
         "storytelling"
       ],
-      "description": "",
+      "description": "输选题或传自家商品图一键直出外星人双人科普短剧，一套反复复用可纯科普可带货，支持自定义主角和声线批量出片。",
       "priceCny": 199.9,
       "monetizationType": "paid_svip_free",
       "hot": false,
@@ -172,7 +172,7 @@
           "handle": "万物真相局"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "680dd8e3-8ada-4e27-851e-54b1d1d75be4",
@@ -223,7 +223,7 @@
           "handle": "阿阳聊AI"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "136c2a54-e4c6-4169-a291-fe09b9797bc5",
@@ -267,7 +267,7 @@
           "handle": "七晨"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "5a780f5e-8b00-44cc-9082-96d48be34ff0",
@@ -330,7 +330,7 @@
           "handle": "旧帧档案"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "7b18e96f-9b7b-4710-a0ca-303005c5dbcc",
@@ -361,7 +361,7 @@
           "handle": "万物老表科普"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "19e4ed22-11d9-40dc-99ed-d16163c1f15e",
@@ -385,19 +385,11 @@
           "handle": "毛孩养护官-KOKO"
         },
         {
-          "name": "毛孩养护官-多啦@1.6万粉丝，带货2万件",
-          "handle": "毛孩养护官-多啦"
-        },
-        {
-          "name": "毛孩养护官-YoYo@1.4万粉丝带货1万件",
-          "handle": "毛孩养护官-YoYo"
-        },
-        {
           "name": "狗狗执行官-Kiki@4.8万粉丝带货1万件",
           "handle": "狗狗执行官-Kiki"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "b8f9dd11-262d-4a99-9e52-66d3ba560564",
@@ -439,7 +431,7 @@
           "handle": "人生体验服"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "e84115cf-e7e9-4819-9fc5-dc610459b11e",
@@ -470,7 +462,7 @@
           "handle": "专捅窗户纸"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "3896d7ea-1bc4-41a8-b671-08617b7d6108",
@@ -501,7 +493,7 @@
           "handle": "赛博泥人张"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "dd123023-32f9-4e37-9cf5-0cff58564058",
@@ -514,7 +506,7 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "【即梦2.0】【5元25秒】【过关真人验证】【含展示视频】一键生成内容电商模特换装爆款短视频",
+      "description": "【5元25秒】【真人级自然出片】【含展示视频】一键生成内容电商模特换装爆款短视频，关联自家服装单品直接出片。",
       "priceCny": 199,
       "monetizationType": "paid_svip_free",
       "hot": false,
@@ -524,7 +516,7 @@
           "handle": "栗子抱爆"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "9999448c-acc5-45d6-a582-008d2466f95c",
@@ -560,11 +552,11 @@
           "handle": "An设计师集成店"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "a69dc56f-1c94-42b7-aac6-4f860e8e9e77",
-      "name": "微醺卡带AI音乐改编（Suno v5）+MV",
+      "name": "微醺卡带AI音乐改编+MV",
       "url": "https://agent.ai-tools.cn/workflow/a69dc56f-1c94-42b7-aac6-4f860e8e9e77",
       "category": "视频生成",
       "tracks": [
@@ -573,7 +565,7 @@
       "trackSlugs": [
         "emotion-psychology"
       ],
-      "description": "一键生成微醺卡带AI音乐改编（Suno v5）+MV爆款短视频",
+      "description": "一键生成微醺卡带风格音乐改编与氛围MV爆款短视频，适合情感音乐号、解压治愈号持续批量产出。",
       "priceCny": 199.9,
       "monetizationType": "paid_svip_free",
       "hot": false,
@@ -583,7 +575,7 @@
           "handle": "微醺卡带"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "caca8448-7cd6-4019-bfb2-51bc8cc31f55",
@@ -608,7 +600,7 @@
           "handle": "情绪放大镜"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "77270129-4be3-40c2-ad6e-b3a1ae33d499",
@@ -641,7 +633,7 @@
           "handle": "本草小药童"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "53c4bb1c-5741-45c7-b944-0e81e0425399",
@@ -694,7 +686,7 @@
           "handle": "酥酥✨"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "c8838a7b-fe2f-439f-a1c1-11cf225cc1ec",
@@ -756,7 +748,7 @@
         "tiktok-global",
         "parenting"
       ],
-      "description": "【0.003一张图，成本扣子的1/75】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道",
+      "description": "【低成本高效出图】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道",
       "priceCny": 199,
       "monetizationType": "paid_svip_free",
       "hot": true,
@@ -774,7 +766,7 @@
           "handle": "长成教育"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "cc12014a-2f91-4c49-b304-4c59d732bd8e",
@@ -811,7 +803,7 @@
     },
     {
       "id": "5aed8e93-e92f-4344-8245-c804d948cda9",
-      "name": "NanoBana2三个官方案例",
+      "name": "多场景商业视觉出图合集（电商拼图/建筑蓝图/示意图）",
       "url": "https://agent.ai-tools.cn/workflow/5aed8e93-e92f-4344-8245-c804d948cda9",
       "category": "图文生成",
       "tracks": [
@@ -824,17 +816,12 @@
         "book-review",
         "parenting"
       ],
-      "description": "电商拼图、建筑蓝图、流体力学示意图",
+      "description": "一套包含电商服装拼图、建筑正交蓝图与流体力学示意图3套视觉工作流，适合设计提案、电商素材与科普配图。",
       "priceCny": 1,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "NanoBana2三个官方案例",
-          "handle": "NanoBana2三个官方案例"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "e33a9b46-9fb8-4752-b837-a4117fe3bf3c",
@@ -860,7 +847,7 @@
           "handle": "小法同学"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "d852f4a6-8087-47bc-b504-32a896203c84",
@@ -1049,7 +1036,7 @@
           "handle": "心理力量"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "2bd30b5a-e3f7-43d1-b2c7-c3df1f21b985",
@@ -1072,7 +1059,7 @@
           "handle": "鱼书书书"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "49cdf60d-5988-43c1-9214-4fc5fcbb6340",
@@ -1103,7 +1090,7 @@
           "handle": "池恩读书"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "02e7a930-7e60-4101-a454-9cd4897b5557",
@@ -1130,7 +1117,7 @@
           "handle": "曼波情感语录"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "7e9e33a3-9b9e-4afa-b96c-d7832974043e",
@@ -1203,7 +1190,7 @@
           "handle": "神话人物的一生"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "14b36641-f177-4ee3-8c0e-a704bafb595c",
@@ -1253,7 +1240,7 @@
           "handle": "智慧童行"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "7d3049be-2e5c-4d6d-9106-36a736649255",
@@ -1276,7 +1263,7 @@
           "handle": "思维狮"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "cbf4ad08-1c04-4d0c-9fa1-07d7c80c2c32",
@@ -1368,7 +1355,7 @@
           "handle": "喵的心理学"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "99fd8974-a1c1-4e9e-8615-ed3fc0796021",
@@ -1414,7 +1401,7 @@
           "handle": "Q同学"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "b0bfa7eb-e987-4986-a727-362ed8e7434d",
@@ -1483,7 +1470,7 @@
           "handle": "饮食养生"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "b36d179e-c1be-473d-8b13-7d8e208211c2",
@@ -1506,7 +1493,7 @@
           "handle": "一条心理学"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "0891f86b-d7a0-493d-86e2-ebe4a3eca245",
@@ -1694,7 +1681,7 @@
     },
     {
       "id": "68ae9264-a6fa-4595-9eb3-ac78fea87e14",
-      "name": "动态漫 Banana2 一致性角色分镜图文",
+      "name": "动态漫一致性角色分镜图文",
       "url": "https://agent.ai-tools.cn/workflow/68ae9264-a6fa-4595-9eb3-ac78fea87e14",
       "category": "图文生成",
       "tracks": [
@@ -1703,17 +1690,12 @@
       "trackSlugs": [
         "storytelling"
       ],
-      "description": "一键生成动态漫 Banana2 一致性角色分镜图文，适合角色设定、漫画分镜、故事号配图和动态漫前期视觉素材。",
+      "description": "一键生成角色外观高度一致的动态漫分镜图文，适合角色设定、漫画分镜、故事号配图和动态漫前期视觉素材。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "动态漫 Banana2 一致性角色分镜图文",
-          "handle": "动态漫 Banana2 一致性角色分镜图文"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "bbeb61fd-8f87-4bf2-b5d3-2903cbd391db",
@@ -1736,7 +1718,7 @@
           "handle": "小红书旅行规划手绘图文"
         }
       ],
-      "updatedAt": "2026-12-19"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "692d9d80-7063-4f99-9e7d-6a2ce3b924a1",
@@ -1759,11 +1741,11 @@
           "handle": "电商详情页V2"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "f9cd3d13-f145-404a-aa8c-66e2a3e01649",
-      "name": "Banana 童装图文带货",
+      "name": "童装电商种草图文带货长图",
       "url": "https://agent.ai-tools.cn/workflow/f9cd3d13-f145-404a-aa8c-66e2a3e01649",
       "category": "图文生成",
       "tracks": [
@@ -1772,21 +1754,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 Banana 童装图文带货长图，适合童装上新、商品展示、详情页素材、小红书种草和电商带货内容。",
+      "description": "一键关联自家童装商品生成种草图文带货长图，适合童装上新、商品卖点展示、详情页素材与小红书电商带货。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Banana 童装图文带货",
-          "handle": "Banana 童装图文带货"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "027693a3-8293-4f60-9047-f7efbb474c90",
-      "name": "Seedance2.0 女装展示OOTD",
+      "name": "女装上新展示OOTD穿搭短视频",
       "url": "https://agent.ai-tools.cn/workflow/027693a3-8293-4f60-9047-f7efbb474c90",
       "category": "视频生成",
       "tracks": [
@@ -1795,21 +1772,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 Seedance2.0 女装展示 OOTD 短视频，适合女装上新、服饰种草、穿搭展示和电商带货内容。",
+      "description": "一键关联自家女装单品生成真人感OOTD穿搭展示短视频，适合女装上新、服饰种草与电商批量带货。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Seedance2.0 女装展示OOTD",
-          "handle": "Seedance2.0 女装展示OOTD"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "c7ce3687-706b-4191-936c-cf8b0e7b4feb",
-      "name": "GPT-IMAGE-2 通用电商详情页",
+      "name": "通用电商商品详情页长图",
       "url": "https://agent.ai-tools.cn/workflow/c7ce3687-706b-4191-936c-cf8b0e7b4feb",
       "category": "图文生成",
       "tracks": [
@@ -1818,21 +1790,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 GPT-IMAGE-2 通用电商详情页，适合商品卖点展示、详情页长图、主图延展和图文带货素材。",
+      "description": "一键套入自家商品卖点生成高转化通用电商详情页长图，适合商品主图延展、详情页批量出图与图文带货。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT-IMAGE-2 通用电商详情页",
-          "handle": "GPT-IMAGE-2 通用电商详情页"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "7973bb9c-f7b5-4809-abef-66211453a08e",
-      "name": "VEO男装展示OOTD",
+      "name": "男装上新展示OOTD穿搭短视频",
       "url": "https://agent.ai-tools.cn/workflow/7973bb9c-f7b5-4809-abef-66211453a08e",
       "category": "视频生成",
       "tracks": [
@@ -1841,21 +1808,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 VEO 男装展示 OOTD 短视频，适合男装上新、服饰种草、穿搭展示和电商带货内容。",
+      "description": "一键关联自家男装单品生成OOTD穿搭展示短视频，适合男装上新、服饰种草与电商日常批量带货。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "VEO男装展示OOTD",
-          "handle": "VEO男装展示OOTD"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "eed76311-40e0-49f6-ba82-12974e9538f9",
-      "name": "Seedance2.0 复刻图片生成视频",
+      "name": "电商主图一键转动态带货视频",
       "url": "https://agent.ai-tools.cn/workflow/eed76311-40e0-49f6-ba82-12974e9538f9",
       "category": "视频生成",
       "tracks": [
@@ -1864,21 +1826,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键把参考图片复刻生成 Seedance2.0 动态视频，适合电商主图动效、商品展示、种草素材和短视频广告内容。",
+      "description": "上传自家商品图与参考视觉，一键生成高质感电商动态展示短视频，适合主图动效、种草广告与商品推广。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Seedance2.0 复刻图片生成视频",
-          "handle": "Seedance2.0 复刻图片生成视频"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "c41a549c-8cf8-4f88-99d6-cfe4d488d4fc",
-      "name": "Seedance2.0 剧情带货",
+      "name": "商品卖点情景剧情带货短视频",
       "url": "https://agent.ai-tools.cn/workflow/c41a549c-8cf8-4f88-99d6-cfe4d488d4fc",
       "category": "视频生成",
       "tracks": [
@@ -1887,17 +1844,12 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 Seedance2.0 剧情带货短视频，适合商品卖点演绎、电商种草、品牌宣传和短视频带货内容。",
+      "description": "一键代入自家商品卖点生成情景剧情带货短视频，适合电商种草、品牌宣传与多品反复复用批量出片。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Seedance2.0 剧情带货",
-          "handle": "Seedance2.0 剧情带货"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "454c8846-89ef-4e3d-a03b-108c82d3248f",
@@ -1924,7 +1876,7 @@
     },
     {
       "id": "ce1aaf03-8b87-4bfa-be57-ce1678f79816",
-      "name": "Seedance2.0 猫粮创意宣传广告",
+      "name": "宠物猫粮创意宣传广告短视频",
       "url": "https://agent.ai-tools.cn/workflow/ce1aaf03-8b87-4bfa-be57-ce1678f79816",
       "category": "视频生成",
       "tracks": [
@@ -1933,21 +1885,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 Seedance2.0 猫粮创意宣传广告短视频，适合宠物食品、电商带货、品牌宣传和产品种草内容。",
+      "description": "一键替换自家宠物食品与卖点生成创意宣传广告短视频，适合宠物用品电商带货、品牌曝光与种草转化。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Seedance2.0 猫粮创意宣传广告",
-          "handle": "Seedance2.0 猫粮创意宣传广告"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "2ca15ca2-d76d-4864-8956-3943635e5a5a",
-      "name": "Banana 1:1复刻爆款电商图",
+      "name": "1:1复刻爆款电商商品图",
       "url": "https://agent.ai-tools.cn/workflow/2ca15ca2-d76d-4864-8956-3943635e5a5a",
       "category": "图文生成",
       "tracks": [
@@ -1956,17 +1903,12 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 Banana 1:1 复刻爆款电商图，适合根据参考图生成商品主图、详情页素材、带货封面和种草视觉。",
+      "description": "上传爆款参考图与自家商品图，一键1:1复刻同款高点击电商主图、详情页素材与种草带货封面。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Banana 1:1复刻爆款电商图",
-          "handle": "Banana 1:1复刻爆款电商图"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "88e55533-e60f-4ce1-91c9-9cf04f990d2b",
@@ -1989,11 +1931,11 @@
           "handle": "小红书图文美食制作教程"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "86dcdfb0-817c-4d2a-87ea-cece5de4f713",
-      "name": "Seedance2.0 电商带货主播介绍",
+      "name": "电商带货主播商品讲解短视频",
       "url": "https://agent.ai-tools.cn/workflow/86dcdfb0-817c-4d2a-87ea-cece5de4f713",
       "category": "视频生成",
       "tracks": [
@@ -2002,21 +1944,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 Seedance2.0 电商带货主播介绍短视频，适合商品讲解、主播口播、直播间导流和产品卖点展示。",
+      "description": "一键套入自家商品信息生成带货主播口播讲解短视频，适合商品卖点展示、直播间引流与日常批量测品。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Seedance2.0 电商带货主播介绍",
-          "handle": "Seedance2.0 电商带货主播介绍"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "cf4bde1a-60cb-4485-9c71-da841f755d90",
-      "name": "Seedance2.0 模特走秀卡点换装",
+      "name": "服饰模特走秀卡点换装短视频",
       "url": "https://agent.ai-tools.cn/workflow/cf4bde1a-60cb-4485-9c71-da841f755d90",
       "category": "视频生成",
       "tracks": [
@@ -2025,17 +1962,12 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 Seedance2.0 模特走秀卡点换装短视频，适合服饰电商展示、模特穿搭走秀、卡点换装和种草带货内容。",
+      "description": "一键上传多套服装单品生成模特走秀卡点换装短视频，适合服饰电商上新、穿搭种草与多款批量出片。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Seedance2.0 模特走秀卡点换装",
-          "handle": "Seedance2.0 模特走秀卡点换装"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "2073f66d-9101-44cd-8a11-94160bd69aee",
@@ -2062,7 +1994,7 @@
     },
     {
       "id": "77f596f5-82f9-4743-87f2-4cba46e58053",
-      "name": "GPT_IMAGE_2 直播封面",
+      "name": "高点击直播间封面与预告海报",
       "url": "https://agent.ai-tools.cn/workflow/77f596f5-82f9-4743-87f2-4cba46e58053",
       "category": "图文生成",
       "tracks": [
@@ -2071,21 +2003,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 GPT_IMAGE_2 直播封面和直播宣传图，支持上传图标、填写人物和宣传内容，生成适合直播间、带货预告和品牌宣传的封面视觉。",
+      "description": "支持上传品牌图标、填写主播人物与卖点文案，一键批量生成直播间封面、带货预告与活动宣传海报。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT_IMAGE_2 直播封面",
-          "handle": "GPT_IMAGE_2 直播封面"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "3a394fd5-89f7-4411-9e9e-939b989e9d92",
-      "name": "GPT-IMAGE-2-通用版",
+      "name": "通用商业海报与产品图文生成",
       "url": "https://agent.ai-tools.cn/workflow/3a394fd5-89f7-4411-9e9e-939b989e9d92",
       "category": "图文生成",
       "tracks": [
@@ -2094,21 +2021,16 @@
       "trackSlugs": [
         "business-startup"
       ],
-      "description": "一键调用 GPT-IMAGE-2 生成高质量图片，支持填写文案、选择比例，也可上传参考图做融合生成，适合通用海报、图文封面、产品图和创意视觉。",
+      "description": "支持填写文案、选择比例并上传参考图融合出图，适合通用商业海报、图文封面、产品卖点图批量制作。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT-IMAGE-2-通用版",
-          "handle": "GPT-IMAGE-2-通用版"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "03644e35-805a-4583-87dd-a9e57461c147",
-      "name": "GPT-IMAGE-2 一键生成吃货暴走地图，美食号的流量密码",
+      "name": "城市吃货暴走路线手绘地图图文",
       "url": "https://agent.ai-tools.cn/workflow/03644e35-805a-4583-87dd-a9e57461c147",
       "category": "图文生成",
       "tracks": [
@@ -2117,21 +2039,16 @@
       "trackSlugs": [
         "business-startup"
       ],
-      "description": "一键生成 GPT-IMAGE-2 吃货暴走地图，支持填写目的城市和比例，生成适合美食号、探店号和本地生活内容的路线地图图文。",
+      "description": "输入目标城市与画面比例，一键生成吸睛吃货暴走路线手绘地图图文，适合美食探店号与本地生活种草。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT-IMAGE-2 一键生成吃货暴走地图，美食号的流量密码",
-          "handle": "GPT-IMAGE-2 一键生成吃货暴走地图，美食号的流量密码"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "1e3ec2fc-3395-4a20-8332-93f2ee4b0279",
-      "name": "GPT-IMAGE-2：穿搭-活人感女装带货产品图文",
+      "name": "活人感女装穿搭带货图文",
       "url": "https://agent.ai-tools.cn/workflow/1e3ec2fc-3395-4a20-8332-93f2ee4b0279",
       "category": "图文生成",
       "tracks": [
@@ -2140,21 +2057,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 GPT-IMAGE-2 活人感女装带货产品图文，支持上传服装产品图并批量生成活人感穿搭展示图。",
+      "description": "上传自家服装产品图，一键批量生成自然活人感女装穿搭展示图文，适合小红书与抖音图文带货。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT-IMAGE-2：穿搭-活人感女装带货产品图文",
-          "handle": "GPT-IMAGE-2：穿搭-活人感女装带货产品图文"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "558687a2-014a-48e6-86d4-e01243b0f890",
-      "name": "GPT-IMAGE-2+seedance2.0 脱口秀",
+      "name": "主题脱口秀口播短视频",
       "url": "https://agent.ai-tools.cn/workflow/558687a2-014a-48e6-86d4-e01243b0f890",
       "category": "视频生成",
       "tracks": [
@@ -2163,21 +2075,16 @@
       "trackSlugs": [
         "storytelling"
       ],
-      "description": "一键生成 GPT-IMAGE-2+seedance2.0 脱口秀短视频，支持填写主题、脱口秀名字、比例和时长生成同类口播画面",
+      "description": "输入选题、节目名称、比例和时长，一键生成舞台感脱口秀口播短视频，适合观点输出与段子号持续更新。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT-IMAGE-2+seedance2.0 脱口秀",
-          "handle": "GPT-IMAGE-2+seedance2.0 脱口秀"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "62ba7e74-25a5-4670-ab80-919842d4a0bb",
-      "name": "Happyhorse 模特跳舞卡点换装",
+      "name": "服饰模特跳舞卡点换装短视频（动感版）",
       "url": "https://agent.ai-tools.cn/workflow/62ba7e74-25a5-4670-ab80-919842d4a0bb",
       "category": "视频生成",
       "tracks": [
@@ -2186,21 +2093,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 Happyhorse 模特跳舞卡点换装短视频，支持上传多套服装图生成带节奏的换装展示",
+      "description": "上传多套服装图，一键生成带音乐节奏的模特跳舞卡点换装短视频，适合服饰电商引流与爆款种草。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Happyhorse 模特跳舞卡点换装",
-          "handle": "Happyhorse 模特跳舞卡点换装"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "4aba3bf3-d394-453b-bcef-451fd58e8703",
-      "name": "Happyhorse一键生成电商带货口播视频",
+      "name": "电商带货种草口播短视频",
       "url": "https://agent.ai-tools.cn/workflow/4aba3bf3-d394-453b-bcef-451fd58e8703",
       "category": "视频生成",
       "tracks": [
@@ -2209,21 +2111,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 Happyhorse 电商带货口播视频，支持上传产品图片、产品名称和卖点生成种草口播短视频",
+      "description": "上传自家产品图、填写商品名与核心卖点，一键生成自然口播带货种草短视频，支持多品批量复用。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "Happyhorse一键生成电商带货口播视频",
-          "handle": "Happyhorse一键生成电商带货口播视频"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "954ed504-87dc-46a3-8bc0-4c5a684eb064",
-      "name": "GPT-IMAGE-2+seedance 2.0 一周车内穿搭",
+      "name": "一周七天车内穿搭换装短视频",
       "url": "https://agent.ai-tools.cn/workflow/954ed504-87dc-46a3-8bc0-4c5a684eb064",
       "category": "视频生成",
       "tracks": [
@@ -2232,21 +2129,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 GPT-IMAGE-2+seedance 2.0 一周车内穿搭短视频，支持上传 7 套服装图生成周一到周日车内换装效果",
+      "description": "上传7套自家服装图，一键生成周一到周日连续车内穿搭换装展示短视频，适合女装店高频上新带货。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT-IMAGE-2+seedance 2.0 一周车内穿搭",
-          "handle": "GPT-IMAGE-2+seedance 2.0 一周车内穿搭"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "390e431d-f463-4cc9-8356-4380a14343b2",
-      "name": "GPT-IMAGE-2+seedance2.0 制作3A游戏画面",
+      "name": "3A级游戏实机风格视觉短视频",
       "url": "https://agent.ai-tools.cn/workflow/390e431d-f463-4cc9-8356-4380a14343b2",
       "category": "视频生成",
       "tracks": [
@@ -2255,21 +2147,16 @@
       "trackSlugs": [
         "storytelling"
       ],
-      "description": "一键生成 GPT-IMAGE-2+seedance2.0 3A 游戏画面短视频，支持填写游戏名和角色生成同类画面",
+      "description": "输入游戏主题与角色设定，一键生成电影级3A游戏质感画面短视频，适合游戏解说、创意短片与视觉号。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT-IMAGE-2+seedance2.0 制作3A游戏画面",
-          "handle": "GPT-IMAGE-2+seedance2.0 制作3A游戏画面"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "78f4e5ef-a7e7-4d01-b406-b732cd6b2bcd",
-      "name": "GPT-IMAGE-2+seedance2.0=王炸 复刻视频",
+      "name": "上传主体图一键复刻爆款动态视频",
       "url": "https://agent.ai-tools.cn/workflow/78f4e5ef-a7e7-4d01-b406-b732cd6b2bcd",
       "category": "视频生成",
       "tracks": [
@@ -2278,21 +2165,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键用 GPT-IMAGE-2+seedance2.0 复刻视频效果，支持上传主体图生成同类动态短视频",
+      "description": "上传自家商品或人物主体图，一键复刻高完播动态短视频效果，适合电商测品与创意广告批量出片。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT-IMAGE-2+seedance2.0=王炸 复刻视频",
-          "handle": "GPT-IMAGE-2+seedance2.0=王炸 复刻视频"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "1891cb3e-f8c2-4fd7-8e4b-c3f476c3108c",
-      "name": "GPT-IMAGE-2+seedance2.0结合",
+      "name": "9/12/16宫格分镜联动故事短视频",
       "url": "https://agent.ai-tools.cn/workflow/1891cb3e-f8c2-4fd7-8e4b-c3f476c3108c",
       "category": "视频生成",
       "tracks": [
@@ -2301,21 +2183,16 @@
       "trackSlugs": [
         "storytelling"
       ],
-      "description": "一键生成 GPT-IMAGE-2+seedance2.0 结合短视频，支持 9/12/16 分镜图片",
+      "description": "支持自动规划9/12/16宫格连贯分镜并一键转为动态故事短视频，适合剧情号与视觉创意内容批量生产。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "GPT-IMAGE-2+seedance2.0结合",
-          "handle": "GPT-IMAGE-2+seedance2.0结合"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "2efcc524-75f5-43ab-bafd-c1173635ee06",
-      "name": "seedance 2.0 模特跳舞卡点换装",
+      "name": "服饰模特跳舞卡点换装短视频（节奏版）",
       "url": "https://agent.ai-tools.cn/workflow/2efcc524-75f5-43ab-bafd-c1173635ee06",
       "category": "视频生成",
       "tracks": [
@@ -2324,17 +2201,12 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成 seedance 2.0 模特跳舞卡点换装短视频",
+      "description": "一键生成服饰模特跳舞卡点换装短视频，适合服装上新、多款轮播展示与直播间短视频引流。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": true,
-      "benchmarkStyles": [
-        {
-          "name": "seedance 2.0 模特跳舞卡点换装",
-          "handle": "seedance 2.0 模特跳舞卡点换装"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "5bc4f82d-1e22-43ed-964c-4450130e6d8d",
@@ -2426,7 +2298,7 @@
           "handle": "古风育儿"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "01339c6a-0faf-494d-8516-03cbdba42e96",
@@ -2449,7 +2321,7 @@
           "handle": "TK美式卡通恐怖悬疑动画视频"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "94ba8cd0-64b0-46f7-b3b0-1df99de7f4e1",
@@ -2656,7 +2528,7 @@
           "handle": "曼波小人情感"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "4a7d330f-06c8-4b93-b3f8-a2567402383f",
@@ -2681,7 +2553,7 @@
           "handle": "心理叨叨兽"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "6b3fda30-14c2-422c-9d1b-9a92ca76b015",
@@ -2731,7 +2603,7 @@
           "handle": "猫粮案例"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "2b9e63b1-7f36-498a-981d-20c6c474d6fa",
@@ -2754,7 +2626,7 @@
           "handle": "宠物吃播"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "e8afb3d7-9390-43d4-9c06-50661777e024",
@@ -2777,7 +2649,7 @@
           "handle": "宠物带货"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "846d95ca-028e-4676-b8a7-d3ab08e166fc",
@@ -2800,7 +2672,7 @@
           "handle": "探店视频"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "f7638739-7f36-4ca5-8648-2990da6d55b3",
@@ -3026,7 +2898,7 @@
           "handle": "觉岸宝叔"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "5e3795e2-01d1-459d-adc3-5f65f633da02",
@@ -3049,7 +2921,7 @@
           "handle": "雨的读书屋"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "e8d31f97-37ca-427b-8de4-948d423ad396",
@@ -3074,7 +2946,7 @@
           "handle": "在野商业课"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "db084743-c13a-4f11-98ff-b3089e5a98ec",
@@ -3122,7 +2994,7 @@
           "handle": "简笔心理学"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "773ab431-eab5-43a0-9c87-b35f225798cc",
@@ -3195,7 +3067,7 @@
           "handle": "听故事学中药"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "6bde3f03-e60d-4e1f-9907-c0910e6bd268",
@@ -3218,7 +3090,7 @@
           "handle": "每天听懂一首歌"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "cbcb9752-456a-41d9-bd1b-c62274d088ee",
@@ -3316,7 +3188,7 @@
           "handle": "每天认识一朵花"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "16b288fe-8a5e-4f49-8cbb-c435a439939c",
@@ -3362,7 +3234,7 @@
           "handle": "酷炫书单"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "e3d9cd8e-7799-46e0-b4ee-08b8a99a4d92",
@@ -3387,7 +3259,7 @@
           "handle": "每天认识一包香烟"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "fa3307dd-df47-4fa9-b9cc-787f8c5a7e4b",
@@ -3412,7 +3284,7 @@
           "handle": "书单带货"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "2a1511e1-da9e-4ebf-84b7-7927b4c5ad2b",
@@ -3552,7 +3424,7 @@
           "handle": "女生心眼子训练"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "dd32884b-891e-46ed-b92a-ff0bfb5bc043",
@@ -3690,7 +3562,7 @@
           "handle": "动物奥运会"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "e839cc3a-dd60-4283-9ef8-0d314fb59c56",
@@ -3713,7 +3585,7 @@
           "handle": "微观立体"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "3f82d0a4-1fc8-42b3-9ff4-3e8e75803e42",
@@ -3736,7 +3608,7 @@
           "handle": "橘猫"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "3e96c86f-f41e-4842-a975-668e5edbdc2e",
@@ -3761,7 +3633,7 @@
           "handle": "书单分享（铅笔画）"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "db1bf0f5-128f-4f99-ae17-b0af9735dfbb",
@@ -3807,7 +3679,7 @@
           "handle": "小人国"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "664dd571-6ae2-45cc-b5bd-b2496c7addc1",
@@ -3926,7 +3798,7 @@
           "handle": "第一人称"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "1d05560b-40ee-4ccc-93d0-fe2ad0374377",
@@ -3949,7 +3821,7 @@
           "handle": "萌宠"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "d44f8e01-3810-4a86-9c00-0abf22ffbf65",
@@ -4027,7 +3899,7 @@
     },
     {
       "id": "562f8a17-1560-42a0-8630-e4e08a796cff",
-      "name": "sora2音频和视频一致性",
+      "name": "多镜头音画同步人物一致性短视频",
       "url": "https://agent.ai-tools.cn/workflow/562f8a17-1560-42a0-8630-e4e08a796cff",
       "category": "视频生成",
       "tracks": [
@@ -4036,17 +3908,12 @@
       "trackSlugs": [
         "tiktok-global"
       ],
-      "description": "一键生成sora2音频和视频一致性爆款短视频",
+      "description": "一键生成音画同步且主角外观稳定的叙事短视频，适合海外短视频账号与创意短剧。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": false,
-      "benchmarkStyles": [
-        {
-          "name": "人物一致性",
-          "handle": "人物一致性"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "695eb7eb-5ea3-4980-bcfb-835c51a1792b",
@@ -4094,11 +3961,11 @@
           "handle": "雨桐(一心二门)"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "73efed91-2c80-4006-bed1-bd01f2985ae5",
-      "name": "veo3.1爆炸盒",
+      "name": "创意开箱爆炸盒视觉特效短视频",
       "url": "https://agent.ai-tools.cn/workflow/73efed91-2c80-4006-bed1-bd01f2985ae5",
       "category": "视频生成",
       "tracks": [
@@ -4107,21 +3974,16 @@
       "trackSlugs": [
         "tiktok-global"
       ],
-      "description": "一键生成veo3.1爆炸盒爆款短视频",
+      "description": "一键生成高吸睛开箱爆炸盒创意特效短视频，适合海外猎奇视觉号与品牌创意展示。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": false,
-      "benchmarkStyles": [
-        {
-          "name": "爆炸盒",
-          "handle": "爆炸盒"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "9034a9dc-5fa9-489c-a398-f4ae5efbebc9",
-      "name": "veo3.1食材合成食物",
+      "name": "趣味食材变身美食创意短视频",
       "url": "https://agent.ai-tools.cn/workflow/9034a9dc-5fa9-489c-a398-f4ae5efbebc9",
       "category": "视频生成",
       "tracks": [
@@ -4130,21 +3992,16 @@
       "trackSlugs": [
         "tiktok-global"
       ],
-      "description": "一键生成veo3.1食材合成食物爆款短视频",
+      "description": "一键生成原料食材瞬间合成成品美食的创意视觉短视频，适合美食视觉号与海外短视频账号。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": false,
-      "benchmarkStyles": [
-        {
-          "name": "食材合成",
-          "handle": "食材合成"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "cf6dc188-91a0-413c-b625-cf958207a014",
-      "name": "sora2哲学主义",
+      "name": "哲学思辨金句视觉短视频",
       "url": "https://agent.ai-tools.cn/workflow/cf6dc188-91a0-413c-b625-cf958207a014",
       "category": "视频生成",
       "tracks": [
@@ -4153,7 +4010,7 @@
       "trackSlugs": [
         "cognition"
       ],
-      "description": "一键生成sora2哲学主义爆款短视频",
+      "description": "一键生成哲学观点与深度金句视觉短视频，适合认知成长、人文思辨类账号持续更新。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": false,
@@ -4163,11 +4020,11 @@
           "handle": "@尼采的胡子"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "8e4fe3fc-ec0a-40d1-a4d6-964d74c6825a",
-      "name": "sora2女士大衣",
+      "name": "秋冬女士大衣穿搭展示短视频",
       "url": "https://agent.ai-tools.cn/workflow/8e4fe3fc-ec0a-40d1-a4d6-964d74c6825a",
       "category": "视频生成",
       "tracks": [
@@ -4176,21 +4033,16 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成sora2女士大衣爆款短视频",
+      "description": "一键生成秋冬女士大衣实穿质感展示短视频，适合女装电商种草与应季单品推广。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": false,
-      "benchmarkStyles": [
-        {
-          "name": "女士大衣",
-          "handle": "女士大衣"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "bca4c57a-f43f-47cb-8701-56021179a8db",
-      "name": "sora2店铺宣传",
+      "name": "实体门店形象宣传获客短视频",
       "url": "https://agent.ai-tools.cn/workflow/bca4c57a-f43f-47cb-8701-56021179a8db",
       "category": "视频生成",
       "tracks": [
@@ -4199,21 +4051,16 @@
       "trackSlugs": [
         "business-startup"
       ],
-      "description": "一键生成sora2店铺宣传爆款短视频",
+      "description": "一键代入自家门店环境与卖点生成实体店铺宣传短视频，适合同城商家引流与探店获客。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": false,
-      "benchmarkStyles": [
-        {
-          "name": "店铺宣传",
-          "handle": "店铺宣传"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "549cd6c7-696f-469f-a938-a08fed5e7047",
-      "name": "sora2创意广告",
+      "name": "电商爆品创意广告片短视频",
       "url": "https://agent.ai-tools.cn/workflow/549cd6c7-696f-469f-a938-a08fed5e7047",
       "category": "视频生成",
       "tracks": [
@@ -4222,17 +4069,12 @@
       "trackSlugs": [
         "ecommerce"
       ],
-      "description": "一键生成sora2创意广告爆款短视频",
+      "description": "一键代入自家商品核心卖点生成吸睛创意广告短视频，适合电商品牌宣传与信息流测品。",
       "priceCny": 49.9,
       "monetizationType": "paid_svip_free",
       "hot": false,
-      "benchmarkStyles": [
-        {
-          "name": "创意广告",
-          "handle": "创意广告"
-        }
-      ],
-      "updatedAt": "2026-12-21"
+      "benchmarkStyles": [],
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "ca087319-3563-400d-93d6-41dcbf1ef9d3",
@@ -4278,7 +4120,7 @@
           "handle": "像素"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "788bbbcc-b7f4-4f39-b895-49ac7a39d957",
@@ -4324,7 +4166,7 @@
           "handle": "美女跳舞"
         }
       ],
-      "updatedAt": "2026-12-19"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "f397cb6a-93ae-41bd-a2b4-7af1f46c806b",
@@ -4470,7 +4312,7 @@
           "handle": "宠物科普"
         }
       ],
-      "updatedAt": "2026-12-19"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "d1dde432-a9a1-4934-9ba5-46bb6ef87fc2",
@@ -4518,7 +4360,7 @@
           "handle": "古诗词"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "6dda6341-6435-4060-83a0-9870de99b196",
@@ -4541,7 +4383,7 @@
           "handle": "裸眼3D"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "a3899025-d43e-46c1-8900-df0ffc8a03d2",
@@ -4587,7 +4429,7 @@
           "handle": "动漫人物进入现实"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "c1a3f5a3-584e-4252-9797-2f7e9ef66511",
@@ -4752,7 +4594,7 @@
           "handle": "TK西班牙语"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "1507b169-ec49-49d5-a3ef-45c422526122",
@@ -4798,7 +4640,7 @@
           "handle": "波普艺术故事"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "f8b75424-2f97-4e14-9f4b-a6af5709a4b0",
@@ -4848,7 +4690,7 @@
           "handle": "复古风格故事"
         }
       ],
-      "updatedAt": "2026-12-17"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "0b7c8541-050a-4363-bd39-1e876be0377e",
@@ -5208,7 +5050,7 @@
           "handle": "涂鸦艺术风格"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "2bf90a42-0506-4d58-8745-9ad1d7f899df",
@@ -5231,7 +5073,7 @@
           "handle": "谚语故事"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "47a87db7-79b4-44d3-94da-d821bf254096",
@@ -5254,7 +5096,7 @@
           "handle": "赛博朋克风格故事"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "c3a1e099-afaf-4a32-adcf-b59d6eebfbb4",
@@ -5519,7 +5361,7 @@
           "handle": "-16故事"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "a366478e-eab3-4997-922d-5377d812f545",
@@ -5542,7 +5384,7 @@
           "handle": "电商出图工作流"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "249f370f-e30f-43b8-ada8-d1dd8c348048",
@@ -5612,7 +5454,7 @@
           "handle": "宠物批量出图"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "f1490386-2a82-4001-b784-d57385633727",
@@ -5709,7 +5551,7 @@
           "handle": "艺术巨型手办批量出图"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "c87409a5-9974-4b88-8096-e7406fe148e0",
@@ -5757,7 +5599,7 @@
           "handle": "成语故事图批量出图"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "35064da9-5603-4c5c-abd9-b34f8a8b4913",
@@ -6242,7 +6084,7 @@
           "handle": "书籍推荐官行业批量出图"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "9a8023a8-d71f-41a9-ab49-2b139dab1d0f",
@@ -6265,7 +6107,7 @@
           "handle": "谚语故事图批量出图"
         }
       ],
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "f07b835d-81ab-4191-81f9-362f005d854c",
@@ -6388,7 +6230,7 @@
           "handle": "自媒体运营出图"
         }
       ],
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     },
     {
       "id": "dd23c361-a8e7-43e2-ab0d-80c8b8437d6a",

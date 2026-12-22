@@ -6,7 +6,7 @@
 
 | 工作流名称（直达体验） | 配方简介 | 参考视听风格 | 获取方式 |
 | --- | --- | --- | --- |
-| [全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b) | 【0.003一张图，成本扣子的1/75】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 | 耶～ / 柠檬老师 | SVIP 免费 / ¥199 |
+| [全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b) | 【低成本高效出图】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 | 耶～ / 柠檬老师 | SVIP 免费 / ¥199 |
 | [黑白商业](https://agent.ai-tools.cn/workflow/99ea93a3-9909-420c-8571-0d5eef4878c2) | 【全赛道】一键生成黑白商业智能体爆款短视频 | 商业博主 | SVIP 免费 / ¥99.9 |
 | [单词滑入大脑](https://agent.ai-tools.cn/workflow/99fd8974-a1c1-4e9e-8615-ed3fc0796021) | 一键生成单词滑入大脑爆款短视频 | 单词滑入大脑 | SVIP 免费 / ¥79.9 |
 | [每日英语](https://agent.ai-tools.cn/workflow/bb91d4f3-3f96-450f-b2fa-f90e2f26aec2) | 一键生成每日英语工作流 | 每日英语 | SVIP 免费 / ¥79.9 |
@@ -19,9 +19,9 @@
 | [美女健身视频](https://agent.ai-tools.cn/workflow/6b6245db-1eda-4b1e-8068-bb120c8928fa) | 一键生成美女健身视频爆款短视频 | 美女健身视频 | SVIP 免费 / ¥49.9 |
 | [TK3D英文动画](https://agent.ai-tools.cn/workflow/6de70377-6039-4f4f-b58e-4d71a2861362) | 一键生成TK3D英文动画爆款短视频 | TK3D英文动画 | SVIP 免费 / ¥49.9 |
 | [TK暗黑英文悬疑故事](https://agent.ai-tools.cn/workflow/dadaef13-6bef-468f-9220-7a4c0cbb1b12) | 一键生成TK暗黑英文悬疑故事爆款短视频 | TK视频工作流 | SVIP 免费 / ¥49.9 |
-| [sora2音频和视频一致性](https://agent.ai-tools.cn/workflow/562f8a17-1560-42a0-8630-e4e08a796cff) | 一键生成sora2音频和视频一致性爆款短视频 | 人物一致性 | SVIP 免费 / ¥49.9 |
-| [veo3.1爆炸盒](https://agent.ai-tools.cn/workflow/73efed91-2c80-4006-bed1-bd01f2985ae5) | 一键生成veo3.1爆炸盒爆款短视频 | 爆炸盒 | SVIP 免费 / ¥49.9 |
-| [veo3.1食材合成食物](https://agent.ai-tools.cn/workflow/9034a9dc-5fa9-489c-a398-f4ae5efbebc9) | 一键生成veo3.1食材合成食物爆款短视频 | 食材合成 | SVIP 免费 / ¥49.9 |
+| [多镜头音画同步人物一致性短视频](https://agent.ai-tools.cn/workflow/562f8a17-1560-42a0-8630-e4e08a796cff) | 一键生成音画同步且主角外观稳定的叙事短视频，适合海外短视频账号与创意短剧。 | — | SVIP 免费 / ¥49.9 |
+| [创意开箱爆炸盒视觉特效短视频](https://agent.ai-tools.cn/workflow/73efed91-2c80-4006-bed1-bd01f2985ae5) | 一键生成高吸睛开箱爆炸盒创意特效短视频，适合海外猎奇视觉号与品牌创意展示。 | — | SVIP 免费 / ¥49.9 |
+| [趣味食材变身美食创意短视频](https://agent.ai-tools.cn/workflow/9034a9dc-5fa9-489c-a398-f4ae5efbebc9) | 一键生成原料食材瞬间合成成品美食的创意视觉短视频，适合美食视觉号与海外短视频账号。 | — | SVIP 免费 / ¥49.9 |
 | [每天学习英语](https://agent.ai-tools.cn/workflow/ca087319-3563-400d-93d6-41dcbf1ef9d3) | 一键生成每天学习英语爆款短视频 | 每天学习英语 | SVIP 免费 / ¥49.9 |
 | [英语教学](https://agent.ai-tools.cn/workflow/6d5a069c-733b-46bd-863f-bb35c2c4a2a5) | 一键生成英语教学爆款短视频 | 英语教学 | SVIP 免费 / ¥49.9 |
 | [TK西班牙语](https://agent.ai-tools.cn/workflow/f88a6738-6ddd-4291-b67d-4d41e6e8cb8f) | 一键生成TK西班牙语爆款短视频 | TK西班牙语 | SVIP 免费 / ¥49.9 |

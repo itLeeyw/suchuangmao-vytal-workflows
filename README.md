@@ -20,28 +20,28 @@
 | [电商带货与宠物好物](catalog/tracks/ecommerce.md) | 30 | 黑灰产反诈揭秘工作流、治愈系宠物科普带货（支持中途插商品）、技术分享/卖课/搞钱副业 | 粉哥 / 灰哥指路 / 野格的野路子 / 七晨 | [官网专题](https://agent.ai-tools.cn/tracks/ecommerce) |
 | [知识科普与 Vox 认知思维](catalog/tracks/cognition.md) | 59 | 企业管理双人播客工作流、黑灰产反诈揭秘工作流、案件科普工作流 | 唐老师落地管理 / 尚书讲管理 / 老板必修管理课 / 驭象 | [官网专题](https://agent.ai-tools.cn/tracks/cognition) |
 | [商业创业与职场 IP](catalog/tracks/business-startup.md) | 57 | 企业管理双人播客工作流、黑灰产反诈揭秘工作流、案件科普工作流 | 唐老师落地管理 / 尚书讲管理 / 老板必修管理课 / 驭象 | [官网专题](https://agent.ai-tools.cn/tracks/business-startup) |
-| [情感治愈与心理学口播](catalog/tracks/emotion-psychology.md) | 53 | S193视频工作流：人生副本、微醺卡带AI音乐改编（Suno v5）+MV、情绪放大镜 | 赛博夫子 / 百变人生 / 人生模拟员 / 赛博观察员 | [官网专题](https://agent.ai-tools.cn/tracks/emotion-psychology) |
-| [推书拆书与油画长视频](catalog/tracks/book-review.md) | 30 | 全赛道矢量图玩法@默认减肥赛道、梦核物语、NanoBana2三个官方案例 | 耶～ / 柠檬老师 / 长成教育 / 柏物语 | [官网专题](https://agent.ai-tools.cn/tracks/book-review) |
+| [情感治愈与心理学口播](catalog/tracks/emotion-psychology.md) | 53 | S193视频工作流：人生副本、微醺卡带AI音乐改编+MV、情绪放大镜 | 赛博夫子 / 百变人生 / 人生模拟员 / 赛博观察员 | [官网专题](https://agent.ai-tools.cn/tracks/emotion-psychology) |
+| [推书拆书与油画长视频](catalog/tracks/book-review.md) | 30 | 全赛道矢量图玩法@默认减肥赛道、梦核物语、多场景商业视觉出图合集（电商拼图/建筑蓝图/示意图） | 耶～ / 柠檬老师 / 长成教育 / 柏物语 | [官网专题](https://agent.ai-tools.cn/tracks/book-review) |
 | [历史故事与国学文化](catalog/tracks/history-culture.md) | 41 | 听故事学中药_最新版、全赛道矢量图玩法@默认减肥赛道、黑白商业 | 药嬢嬢 / 望叔 / 本草小药童 / 耶～ | [官网专题](https://agent.ai-tools.cn/tracks/history-culture) |
 | [中医养生与大健康科普](catalog/tracks/health-wellness.md) | 31 | IP商业演讲、听故事学中药_最新版、全赛道矢量图玩法@默认减肥赛道 | 大健康成交军师 / 王大叔说健康 / An设计师集成店 / 药嬢嬢 | [官网专题](https://agent.ai-tools.cn/tracks/health-wellness) |
 | [跨境 TikTok 与英语出海](catalog/tracks/tiktok-global.md) | 21 | 全赛道矢量图玩法@默认减肥赛道、黑白商业、单词滑入大脑 | 耶～ / 柠檬老师 / 长成教育 / 商业博主 | [官网专题](https://agent.ai-tools.cn/tracks/tiktok-global) |
 | [故事号、AI 动画与音乐 MV](catalog/tracks/storytelling.md) | 27 | 财税漫剧 · 3D皮克斯职场反转情景短剧、外星人科普（可带货）、企业管理双人播客工作流 | 金算珠代理记账服务 / 会计扇疯了-经略财税 / 海南德汇财税 / 小星科普宇宙 | [官网专题](https://agent.ai-tools.cn/tracks/storytelling) |
-| [育儿早教与家庭教育](catalog/tracks/parenting.md) | 14 | 全赛道矢量图玩法@默认减肥赛道、NanoBana2三个官方案例、黑白商业 | 耶～ / 柠檬老师 / 长成教育 / NanoBana2三个官方案例 | [官网专题](https://agent.ai-tools.cn/tracks/parenting) |
+| [育儿早教与家庭教育](catalog/tracks/parenting.md) | 14 | 全赛道矢量图玩法@默认减肥赛道、多场景商业视觉出图合集（电商拼图/建筑蓝图/示意图）、黑白商业 | 耶～ / 柠檬老师 / 长成教育 / 商业博主 | [官网专题](https://agent.ai-tools.cn/tracks/parenting) |
 
 ## 热门精选 AI 视频画布工作流（Top 20）
 
 - **[案件科普工作流](https://agent.ai-tools.cn/workflow/5a780f5e-8b00-44cc-9082-96d48be34ff0)**（故事号/知识科普/法律）：一键生成档案科普爆款短视频，适合法律、故事、商业、知识科普等赛道 · 参考视听风格：非正常档案 / 大案科普频道
 - **[Vox 风格科普](https://agent.ai-tools.cn/workflow/7b18e96f-9b7b-4710-a0ca-303005c5dbcc)**（知识科普）：一键生成 Vox 风格的知识解释与科普短视频 · 参考视听风格：科普万物 / 十万
-- **[治愈系宠物科普带货（支持中途插商品）](https://agent.ai-tools.cn/workflow/19e4ed22-11d9-40dc-99ed-d16163c1f15e)**（电商/宠物）：一键生成治愈系宠物科普带货短视频 · 参考视听风格：毛孩养护官-KOKO / 毛孩养护官-多啦
+- **[治愈系宠物科普带货（支持中途插商品）](https://agent.ai-tools.cn/workflow/19e4ed22-11d9-40dc-99ed-d16163c1f15e)**（电商/宠物）：一键生成治愈系宠物科普带货短视频 · 参考视听风格：毛孩养护官-KOKO / 狗狗执行官-Kiki
 - **[S193视频工作流：人生副本](https://agent.ai-tools.cn/workflow/b8f9dd11-262d-4a99-9e52-66d3ba560564)**（故事号/口播视频/视频生成）：人生副本，体验一万种人生。面向 8-9 分钟人生体验、社会观察、第一视角故事、职业处境和消费警示类长口播视频 · 参考视听风格：赛博夫子 / 百变人生
 - **[认知便利店](https://agent.ai-tools.cn/workflow/e84115cf-e7e9-4819-9fc5-dc610459b11e)**（财经）：一键生成认知便利店爆款短视频 · 参考视听风格：认知便利店M! / 灰质迷宫
 - **[情绪放大镜](https://agent.ai-tools.cn/workflow/caca8448-7cd6-4019-bfb2-51bc8cc31f55)**（认知/情感）：一键生成情绪放大镜爆款短视频 · 参考视听风格：情绪放大镜
 - **[听故事学中药_最新版](https://agent.ai-tools.cn/workflow/77270129-4be3-40c2-ad6e-b3a1ae33d499)**（历史/养生）：【封面帧】一键生成听故事学中药\_最新版爆款短视频 · 参考视听风格：药嬢嬢 / 望叔
 - **[仙尊语录](https://agent.ai-tools.cn/workflow/53c4bb1c-5741-45c7-b944-0e81e0425399)**（认知/心理学/情感/创业/商业）：一键生成仙尊语录爆款短视频，适合任何语录，可上传任何配音，情感 / 语录 / 狠话 / 葬系 / 清醒 / 创业 / 心理 · 参考视听风格：江悸 / 花街
 - **[葬经人](https://agent.ai-tools.cn/workflow/c8838a7b-fe2f-439f-a1c1-11cf225cc1ec)**（认知/情感）：一键生成葬经人爆款短视频 · 参考视听风格：葬经人 / 画经人
-- **[全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b)**（推书/育儿/历史/英语/认知/养生/心理学/情感/创业/玄学/职场/法律/商业/TK）：【0.003一张图，成本扣子的1/75】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 · 参考视听风格：耶～ / 柠檬老师
+- **[全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b)**（推书/育儿/历史/英语/认知/养生/心理学/情感/创业/玄学/职场/法律/商业/TK）：【低成本高效出图】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 · 参考视听风格：耶～ / 柠檬老师
 - **[梦核物语](https://agent.ai-tools.cn/workflow/cc12014a-2f91-4c49-b304-4c59d732bd8e)**（推书/认知）：一键生成梦核物语爆款短视频 · 参考视听风格：柏物语 / 子奕西游
-- **[NanoBana2三个官方案例](https://agent.ai-tools.cn/workflow/5aed8e93-e92f-4344-8245-c804d948cda9)**（电商/育儿/推书）：电商拼图、建筑蓝图、流体力学示意图 · 参考视听风格：NanoBana2三个官方案例
+- **[多场景商业视觉出图合集（电商拼图/建筑蓝图/示意图）](https://agent.ai-tools.cn/workflow/5aed8e93-e92f-4344-8245-c804d948cda9)**（电商/育儿/推书）：一套包含电商服装拼图、建筑正交蓝图与流体力学示意图3套视觉工作流，适合设计提案、电商素材与科普配图。
 - **[【全赛道】一分钟学习一个法律知识](https://agent.ai-tools.cn/workflow/e33a9b46-9fb8-4752-b837-a4117fe3bf3c)**（法律/商业/职场/创业）：【全赛道】一键生成一分钟学习一个法律知识爆款短视频，可一键生成全赛道视频，适合获客、教育、法律、心理学、认知、职场、商业等所有赛道 · 参考视听风格：小法同学
 - **[睡前阅读喵](https://agent.ai-tools.cn/workflow/d852f4a6-8087-47bc-b504-32a896203c84)**（推书/认知）：【可生成25分钟视频】一键生成睡前阅读喵爆款短视频 · 参考视听风格：睡前阅读喵 / 月亮在听书
 - **[灵魂手术刀](https://agent.ai-tools.cn/workflow/ef507886-0b8c-49de-831d-87f16f16dbae)**（推书/认知/心理学/情感）：一键生成灵魂手术刀爆款短视频 · 参考视听风格：最新哲学赛道风格 / 灵魂手术刀
@@ -85,4 +85,4 @@
 
 ---
 
-*自动同步时间：2026-12-21 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*
+*自动同步时间：2026-12-22 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*

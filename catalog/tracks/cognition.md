@@ -14,7 +14,7 @@
 | [情绪放大镜](https://agent.ai-tools.cn/workflow/caca8448-7cd6-4019-bfb2-51bc8cc31f55) | 一键生成情绪放大镜爆款短视频 | 情绪放大镜 | SVIP 免费 / ¥199 |
 | [仙尊语录](https://agent.ai-tools.cn/workflow/53c4bb1c-5741-45c7-b944-0e81e0425399) | 一键生成仙尊语录爆款短视频，适合任何语录，可上传任何配音，情感 / 语录 / 狠话 / 葬系 / 清醒 / 创业 / 心理 | 江悸 / 花街 | SVIP 免费 / ¥119.9 |
 | [葬经人](https://agent.ai-tools.cn/workflow/c8838a7b-fe2f-439f-a1c1-11cf225cc1ec) | 一键生成葬经人爆款短视频 | 葬经人 / 画经人 | SVIP 免费 / ¥199.9 |
-| [全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b) | 【0.003一张图，成本扣子的1/75】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 | 耶～ / 柠檬老师 | SVIP 免费 / ¥199 |
+| [全赛道矢量图玩法@默认减肥赛道](https://agent.ai-tools.cn/workflow/7ee1133d-ecab-4c82-9224-f09957eb199b) | 【低成本高效出图】【封面帧】一键生成全赛道矢量图短视频，适合大健康、获客、教育、法律、心理学、认知、职场、商业等所有赛道 | 耶～ / 柠檬老师 | SVIP 免费 / ¥199 |
 | [梦核物语](https://agent.ai-tools.cn/workflow/cc12014a-2f91-4c49-b304-4c59d732bd8e) | 一键生成梦核物语爆款短视频 | 柏物语 / 子奕西游 | SVIP 免费 / ¥119.9 |
 | [睡前阅读喵](https://agent.ai-tools.cn/workflow/d852f4a6-8087-47bc-b504-32a896203c84) | 【可生成25分钟视频】一键生成睡前阅读喵爆款短视频 | 睡前阅读喵 / 月亮在听书 | SVIP 免费 / ¥199.9 |
 | [灵魂手术刀](https://agent.ai-tools.cn/workflow/ef507886-0b8c-49de-831d-87f16f16dbae) | 一键生成灵魂手术刀爆款短视频 | 最新哲学赛道风格 / 灵魂手术刀 | SVIP 免费 / ¥199.99 |
@@ -42,7 +42,7 @@
 | [孙子兵法](https://agent.ai-tools.cn/workflow/2c903abe-1220-49bc-a74b-e07236140d30) | 一键生成孙子兵法爆款短视频 | 孙子兵法 | SVIP 免费 / ¥49.9 |
 | [灵魂画手](https://agent.ai-tools.cn/workflow/695eb7eb-5ea3-4980-bcfb-835c51a1792b) | 一键生成灵魂画手爆款短视频 | 灵魂画手 | SVIP 免费 / ¥49.9 |
 | [小和尚与师傅](https://agent.ai-tools.cn/workflow/2f3f0cc2-4ace-42fd-885a-eb4cb3575b1e) | 一键生成小和尚与师傅爆款短视频 | 雨桐(一心二门) | SVIP 免费 / ¥49.9 |
-| [sora2哲学主义](https://agent.ai-tools.cn/workflow/cf6dc188-91a0-413c-b625-cf958207a014) | 一键生成sora2哲学主义爆款短视频 | @尼采的胡子 | SVIP 免费 / ¥49.9 |
+| [哲学思辨金句视觉短视频](https://agent.ai-tools.cn/workflow/cf6dc188-91a0-413c-b625-cf958207a014) | 一键生成哲学观点与深度金句视觉短视频，适合认知成长、人文思辨类账号持续更新。 | @尼采的胡子 | SVIP 免费 / ¥49.9 |
 | [英语教学](https://agent.ai-tools.cn/workflow/6d5a069c-733b-46bd-863f-bb35c2c4a2a5) | 一键生成英语教学爆款短视频 | 英语教学 | SVIP 免费 / ¥49.9 |
 | [古诗词](https://agent.ai-tools.cn/workflow/066fe5d6-e4a9-4fe6-8431-d411a7f7c0a4) | 一键生成古诗词爆款短视频 | 古诗词 | SVIP 免费 / ¥49.9 |
 | [手绘水彩风格](https://agent.ai-tools.cn/workflow/f0433aac-d488-4174-9a54-d7894197a639) | 一键生成手绘水彩风格爆款短视频 | 手绘水彩风格 | SVIP 免费 / ¥49.9 |
