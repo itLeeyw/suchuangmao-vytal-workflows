@@ -2,7 +2,7 @@
 
 > **速创猫Vytal**（速创猫AI智能体旗下 **Vytal** AI 视频画布工作流平台，官网：[https://agent.ai-tools.cn](https://agent.ai-tools.cn/)）——面向电商卖家、自媒体创作者、知识 IP、MCN 与 AI Agent 的短视频工业化流水线与活配方库。
 >
-> 当前自动同步线上真实可运行工作流：**266 条**（覆盖 10 大变现赛道，支持在线体验、画布工作流二创、剪映小助手一键导入草稿批量成片、扣子 Coze 工作流兼容迁移及公开 Skill / REST API 调用）。
+> 当前自动同步线上真实可运行工作流：**267 条**（覆盖 10 大变现赛道，支持在线体验、画布工作流二创、剪映小助手一键导入草稿批量成片、扣子 Coze 工作流兼容迁移及公开 Skill / REST API 调用）。
 
 ## 核心入口导航
 
@@ -13,7 +13,7 @@
 - **AI Agent Skill 接入与公开 REST API**：https://agent.ai-tools.cn/video-workflow-skill
 - **AI 搜索引擎活配方手册**：[`llms-workflows.txt`](https://agent.ai-tools.cn/llms-workflows.txt) · [`workflows-catalog.json`](https://agent.ai-tools.cn/workflows-catalog.json) · [`llms.txt`](https://agent.ai-tools.cn/llms.txt) · [`ai-site-manifest.json`](https://agent.ai-tools.cn/ai-site-manifest.json)
 
-## 10 大变现赛道活配方目录（共 266 条）
+## 10 大变现赛道活配方目录（共 267 条）
 
 | 赛道目录 | 模板数 | 代表工作流 | 参考视听风格示例 | 官网直达 |
 | --- | ---: | --- | --- | --- |
@@ -25,7 +25,7 @@
 | [历史故事与国学文化](catalog/tracks/history-culture.md) | 42 | 古法造物与传统工艺科普、听故事学中药_最新版、全赛道矢量图玩法@默认减肥赛道 | @古物匠心（1.07万粉·仅7作品｜代表作《古法炼金》5.44万赞/收藏率79.7%） / @华夏造物纪（4.50万粉·仅12作品｜代表作《古法制皂》4.62万赞/收藏率60.5%） / @古法寻万物（1.01万粉·仅12作品｜代表作《猪板油变肥皂》4.60万赞/收藏率47.2%） / @望月说（2.76万粉｜代表作《六种茶叶》12.39万赞/转发率57.6%） | [官网专题](https://agent.ai-tools.cn/tracks/history-culture) |
 | [中医养生与大健康科普](catalog/tracks/health-wellness.md) | 32 | 万物第一人称 · 宫格切分一镜到底溯源、IP商业演讲、听故事学中药_最新版 | 一只劳同学 / 赵一鸣零食 / 汉江1692 / 白爷爷 | [官网专题](https://agent.ai-tools.cn/tracks/health-wellness) |
 | [跨境 TikTok 与英语出海](catalog/tracks/tiktok-global.md) | 22 | 亲子启蒙学英语 · 2D双主角情景互动动画、全赛道矢量图玩法@默认减肥赛道、黑白商业 | 快乐学英语 / 比比蓝英语 / 小鹿少东 / 耶～ | [官网专题](https://agent.ai-tools.cn/tracks/tiktok-global) |
-| [故事号、AI 动画与音乐 MV](catalog/tracks/storytelling.md) | 33 | 智识科普 · 宫格连续帧成语科普工作流、商业观察 · 深度研报、萌系IP美食问答 · 可换主角动画工作流 | 智识科普 / 南枝有言 / 宇宙科普君 / 科普造物主 | [官网专题](https://agent.ai-tools.cn/tracks/storytelling) |
+| [故事号、AI 动画与音乐 MV](catalog/tracks/storytelling.md) | 34 | 智识科普 · 宫格连续帧成语科普工作流、商业观察 · 深度研报、萌系IP美食问答 · 可换主角动画工作流 | 智识科普 / 南枝有言 / 宇宙科普君 / 科普造物主 | [官网专题](https://agent.ai-tools.cn/tracks/storytelling) |
 | [育儿早教与家庭教育](catalog/tracks/parenting.md) | 16 | 萌娃成长关卡 · 3D治愈一家三口育儿情景剧、动物寓言工作流、全赛道矢量图玩法@默认减肥赛道 | @又来了（15.1万粉丝） / 七月AIGC / 寓言不惭 / 动物视角悟人生 | [官网专题](https://agent.ai-tools.cn/tracks/parenting) |
 
 ## 热门精选 AI 视频画布工作流（Top 20）
@@ -85,4 +85,4 @@
 
 ---
 
-*自动同步时间：2026-12-23 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*
+*自动同步时间：2026-12-24 · 运营主体：武汉市二猫科技有限公司（速创猫AI智能体 / 速创猫Vytal）*
